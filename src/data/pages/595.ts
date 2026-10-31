@@ -125,24 +125,10 @@ export const page: PageData = {
 <li style="text-align: right;">מחיר שכפול שלט חכם מיצובישי: <strong>750 - 1000 ש”ח</strong></li>
 </ul>
 <p> </p>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -166,42 +152,42 @@ export const page: PageData = {
 <li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p><a tabindex="0">שכפול מפתח למיצובישי אקליפס 2006-2012</a></p>
-<ul style="text-align: right;" data-sourcepos="27:1-29:0">
-<li data-sourcepos="27:1-27:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="28:1-29:0"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p><a tabindex="0">שכפול מיצובישי לנסר</a></p>
-<ul style="text-align: right;" data-sourcepos="32:1-33:38">
-<li data-sourcepos="32:1-32:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="33:1-33:38"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="34:1-35:0"><strong>שלט חכם:</strong> שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li><strong>שלט חכם:</strong> שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
 <p><a tabindex="0">שכפול מפתח אטראז’</a></p>
-<ul style="text-align: right;" data-sourcepos="38:1-40:0">
-<li data-sourcepos="38:1-38:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="39:1-40:0"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p><a tabindex="0">שכפול מיצובישי האוטלנדר</a></p>
-<ul style="text-align: right;" data-sourcepos="43:1-46:0">
-<li data-sourcepos="43:1-43:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="44:1-44:79"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="45:1-46:0"><strong>שלט חכם:</strong> שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li><strong>שלט חכם:</strong> שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
 <p><a tabindex="0">שכפול מפתח מיצובישי פאג’רו</a></p>
-<ul style="text-align: right;" data-sourcepos="49:1-52:0">
-<li data-sourcepos="49:1-49:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="50:1-50:79"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="51:1-52:0"><strong>שלט חכם:</strong> שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li><strong>שלט חכם:</strong> שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
 <p><a tabindex="0">שכפול מפתח מיצובישי ספייס סטאר</a></p>
-<ul style="text-align: right;" data-sourcepos="55:1-57:0">
-<li data-sourcepos="55:1-55:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="56:1-57:0"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p><a tabindex="0">שכפול מפתח מיצובישי כריזמה</a></p>
-<ul style="text-align: right;" data-sourcepos="60:1-62:0">
-<li data-sourcepos="60:1-60:48"><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="61:1-62:0"><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul style="text-align: right;">
+<li><strong>מפתח פשוט:</strong> מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li><strong>מפתח עם אימובילייזר:</strong> מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p> </p>
 <h2 style="text-align: right;">סוגי שירות שונים</h2>
@@ -342,13 +328,13 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>
@@ -358,8 +344,8 @@ export const page: PageData = {
 <h2>שלושת השלבים לשכפול מפתח לרכב מיצובישי</h2>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/שלבי-שכפול-מפתח-לרכב-1.webp" data-lazy-sizes="(max-width: 400px) 100vw, 400px" alt="שלבי שכפול מפתח לרכב" width="400" height="600" loading="lazy"></p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב מיצובישי?</h4><div class="faq-answer"><p>זה תלוי בסוג ברכב, לרוב המחיר הממוצע למפתח שלט הוא 400 ש"ח. בדגמים החדשים הוא יכול להיות משמעותית יותר יקר.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב מיצובישי?</h4><div class="faq-answer"><p>בין 10 ל 30 דק</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div></div>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב מיצובישי?</h4><div class="faq-answer"><p>מחיר שכפול מפתח למיצובישי נע בין 300 ל-1,000 ש"ח: מפתח פשוט הכולל צ'יפ עולה 300-450 ש"ח, מפתח עם שלט רגיל כ-450 ש"ח, ומפתח או שלט חכם 750-1,000 ש"ח (ראו את הפירוט המלא בטבלה למעלה). בכל מקרה תקבלו מאיתנו מחיר סגור מראש בטלפון.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב מיצובישי?</h4><div class="faq-answer"><p>בין 10 ל 30 דק</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div></div>
 <p> </p>
-<h2>שירותים​ רלוונטים</h2>
+<h2>שירותים רלוונטיים</h2>
 <div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-10-6293" class="qw-carousel slick-carousel"><a href="/קידוד-שלט-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>קידוד שלט לרכב החל מ 300 ש”ח !</h3></div></a><a href="/שחזור-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>שחזור מפתחות לרכב - מה התהליך וכמה עולה?</h3></div></a><a href="/תיקון-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/09/Untitled-600-×-400-px-6-300x200.webp" class="attachment-medium size-medium wp-post-image" alt="מנעולן מטעם KEY4ME" loading="lazy"></div><div class="overlay-content"><h3>תיקון מפתח לרכב</h3></div></a></div><div id="qw-grid-carousel-10-6293-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>`,
 };

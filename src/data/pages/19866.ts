@@ -58,6 +58,12 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+
 <p> </p>
 <h2>ניתוק קודן לרכב, האם כדאי לבד או עם בעל מקצוע ?</h2>
 <p>אם אתם רוצים לבטל את קודן הרכב בתל אביב לבדכם זה משהו שאתם יכולים לעשות בעזרת סרטוני הדרכה כאלה או אחרים ביוטיוב אבל פעולה כזאת ללא השגחה של מנעולן רכב מוסמך כרוכה בסיכון רב.</p>

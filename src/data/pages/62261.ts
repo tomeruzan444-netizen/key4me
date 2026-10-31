@@ -31,201 +31,203 @@ export const page: PageData = {
 
 <p>בעידן שבו גניבות רכב מתרחשות בכל אזור בארץ, קודן לרכב בראש העין הוא אחד האמצעים הבטיחותיים והחכמים ביותר להגנה על הרכב שלך. חברת קי פור מי מנעולן מתמחה בהתקנת קודנים מתקדמים לכל סוגי הרכבים - פרטיים, מסחריים וציי רכבים - עם הקפדה על אמינות, אחריות ושירות מקצועי עד הבית.</p>
 <p> </p>
-<h2 class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0">מחירון קודנים לרכב בראש העין</h2>
-<div class="group relative">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<h2>מחירון קודנים לרכב בראש העין</h2>
+<div>
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">סוג השירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">תיאור השירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">טווח מחירים (₪)</th>
+<th>סוג השירות</th>
+<th>תיאור השירות</th>
+<th>טווח מחירים (₪)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן בסיסי</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קודן דיגיטלי בעל קוד מספרי פשוט</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">350-450</td>
+<td>התקנת קודן בסיסי</td>
+<td>קודן דיגיטלי בעל קוד מספרי פשוט</td>
+<td>350-450</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן מתקדם</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל תצוגת תאורה וחיווי קולי</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">450-600</td>
+<td>התקנת קודן מתקדם</td>
+<td>כולל תצוגת תאורה וחיווי קולי</td>
+<td>450-600</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן משולב אזעקה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מערכת קודן עם אינטגרציית אזעקה חכמה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600-850</td>
+<td>התקנת קודן משולב אזעקה</td>
+<td>מערכת קודן עם אינטגרציית אזעקה חכמה</td>
+<td>600-850</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תיקון או החלפת קודן קיים</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">בהתאם לסוג התקלה או החלפת לוח לחצנים</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250-400</td>
+<td>תיקון או החלפת קודן קיים</td>
+<td>בהתאם לסוג התקלה או החלפת לוח לחצנים</td>
+<td>250-400</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">שירות התקנה נייד עד בית הלקוח</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל הגעה עד בית/מקום עבודה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כלול במחיר</td>
+<td>שירות התקנה נייד עד בית הלקוח</td>
+<td>כולל הגעה עד בית/מקום עבודה</td>
+<td>כלול במחיר</td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
-</div>
+
 </div>
 </div>
 <div class="flex"></div>
-<div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e"></div>
-<h2 class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0">מהו קודן לרכב ולמה הוא חשוב?</h2>
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">קודן רכב הוא מערכת אלקטרונית פשוטה לשימוש אך מתוחכמת מבחינת ביטחון. לפני כל התנעה, הנהג נדרש להקליד קוד אישי המפעיל את המערכת החשמלית ומאפשר התנעה רק למורשה ההפעלה.<br>
+<div></div>
+<h2>מהו קודן לרכב ולמה הוא חשוב?</h2>
+<p>קודן רכב הוא מערכת אלקטרונית פשוטה לשימוש אך מתוחכמת מבחינת ביטחון. לפני כל התנעה, הנהג נדרש להקליד קוד אישי המפעיל את המערכת החשמלית ומאפשר התנעה רק למורשה ההפעלה.<br>
 יתרונות מרכזיים:</p>
-<ul class="marker:text-quiet list-disc">
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">הגנה אפקטיבית מפני גניבות והתנעה לא מורשית.</p>
+<ul>
+<li>
+<p>הגנה אפקטיבית מפני גניבות והתנעה לא מורשית.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">התאמה מלאה לסוג הרכב והמערכת החשמלית הקיימת.</p>
+<li>
+<p>התאמה מלאה לסוג הרכב והמערכת החשמלית הקיימת.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">התקנה נקייה ומוסמכת ללא פגיעה באחריות היצרן.</p>
+<li>
+<p>התקנה נקייה ומוסמכת ללא פגיעה באחריות היצרן.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">אפשרות לבחירת מערכות עם תאורה, ביפ גרפי או תצוגת נוחות.</p>
+<li>
+<p>אפשרות לבחירת מערכות עם תאורה, ביפ גרפי או תצוגת נוחות.</p>
 </li>
 </ul>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2></h2>
-<h2 class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0">התקנת קודן מקצועית בראש העין</h2>
+<h2>התקנת קודן מקצועית בראש העין</h2>
 <p>שירות ההתקנה של קי פור מי מנעולן ניתן על ידי מנעולנים מוסמכים בעלי ניסיון רב בשוק הרכב. ההגעה מתבצעת עד אליך - בבית, בעבודה או בכל נקודה בראש העין והסביבה.</p>
 <p>ההתקנה אורכת לרוב בין 30 ל־60 דקות בלבד ומתבצעת ברמה גבוהה תוך שמירה מלאה על המערכת החשמלית של הרכב.</p>
 <p> </p>
 <h2>טבלת מחירים עדכנית לפי סוג רכב ודגם (ניתוק רגיל)</h2>
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">רכב / דגם</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">מחיר</th>
+<th>רכב / דגם</th>
+<th>מחיר</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קיא פיקנטו / ריו</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>קיא פיקנטו / ריו</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">יונדאי i10 / i20</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>יונדאי i10 / i20</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">טויוטה יאריס / קורולה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>טויוטה יאריס / קורולה</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מאזדה 2 / 3</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>מאזדה 2 / 3</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניסאן מיקרה / ג'וק</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>ניסאן מיקרה / ג'וק</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מיצובישי לנסר / אאוטלנדר</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>מיצובישי לנסר / אאוטלנדר</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">רנו קליאו / מגאן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>רנו קליאו / מגאן</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פיג'ו 208 / 308</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>פיג'ו 208 / 308</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">סיטרואן C3 / C4</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>סיטרואן C3 / C4</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פורד פיאסטה / פוקוס</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>פורד פיאסטה / פוקוס</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">שברולט ספארק / קרוז</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>שברולט ספארק / קרוז</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">סוזוקי סוויפט / ויטרה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>סוזוקי סוויפט / ויטרה</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">הונדה ג'אז / סיוויק</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>הונדה ג'אז / סיוויק</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">יונדאי i30 / אלנטרה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>יונדאי i30 / אלנטרה</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קיא סיד / סראטו</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>קיא סיד / סראטו</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">יונדאי Tucson / Santa Fe</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>יונדאי Tucson / Santa Fe</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קיא ספורטאז' / סורנטו</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>קיא ספורטאז' / סורנטו</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">טויוטה קמרי / RAV4</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>טויוטה קמרי / RAV4</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מאזדה CX-3 / CX-5</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>מאזדה CX-3 / CX-5</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניסאן קשקאי / X-Trail</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>ניסאן קשקאי / X-Trail</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">סקודה פאביה / אוקטביה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>סקודה פאביה / אוקטביה</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">סובארו אימפרזה / פורסטר</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>סובארו אימפרזה / פורסטר</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מרצדס A / C Class</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>מרצדס A / C Class</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">BMW סדרה 1 / 3</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>BMW סדרה 1 / 3</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פולקסווגן פולו / גולף</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪850 (כולל כספת)</td>
+<td>פולקסווגן פולו / גולף</td>
+<td>₪850 (כולל כספת)</td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
+
 </div>
+
 </div>
 <p> </p>
-<p class="whitespace-normal break-words"><strong>הערות חשובות:</strong></p>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words">המחיר הבסיסי: 450 ₪ לניתוק אחד</li>
-<li class="whitespace-normal break-words">רכבים עם כספת במנוע: תוספת 300 ₪</li>
+<p><strong>הערות חשובות:</strong></p>
+<ul>
+<li>המחיר הבסיסי: 450 ₪ לניתוק אחד</li>
+<li>רכבים עם כספת במנוע: תוספת 300 ₪</li>
 </ul>
 <p> </p>
 <h2>מחיר ביטול קודן לרכב בראש העין</h2>

@@ -4,7 +4,7 @@ export const page: PageData = {
   id: 62011,
   slug: `/שכפול-מפתח-לרכב-מיני-קופר/`,
   kind: `service`,
-  metaTitle: `שכפול מפתח לרכב מיני קופר - צפו מחירון מעודכן 2026`,
+  metaTitle: `שכפול מפתח לרכב מיני קופר - צפו במחירון מעודכן 2026`,
   metaDesc: `מאמר מקצועי לשכפול מפתח מיני קופר, מחירון מפורט, השוואת סוגי מפתחות, טיפים לבחירת מנעולן.`,
   canonical: `https://www.keyforme.co.il/%d7%a9%d7%9b%d7%a4%d7%95%d7%9c-%d7%9e%d7%a4%d7%aa%d7%97-%d7%9c%d7%a8%d7%9b%d7%91-%d7%9e%d7%99%d7%a0%d7%99-%d7%a7%d7%95%d7%a4%d7%a8/`,
   h1: `שכפול מפתח לרכב מיני קופר - מידע מקצועי ומחירים`,
@@ -35,32 +35,32 @@ export const page: PageData = {
 <p><img decoding="async" src="/wp-content/uploads/2024/02/צוות-KEY4ME.webp" alt="צוות קי פור מי" width="730" height="483" loading="lazy"></p>
 <h2></h2>
 <h2>מחירון מפורט לשכפול מפתחות מיני קופר</h2>
-<p class="font-claude-response-body whitespace-normal break-words">להלן טבלת מחירים מקיפה המבוססת על נתונים עדכניים:</p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טווח מחירים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגמים רלוונטיים</th>
+<p>להלן טבלת מחירים מקיפה המבוססת על נתונים עדכניים:</p>
+<table>
+<thead>
+<tr>
+<th>סוג מפתח</th>
+<th>טווח מחירים</th>
+<th>דגמים רלוונטיים</th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח רגיל + אימובילייזר</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,200</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיני קופר 2002-2006</td>
+<tr>
+<td><strong>מפתח רגיל + אימובילייזר</strong></td>
+<td>₪800-1,200</td>
+<td>מיני קופר 2002-2006</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח סוויץ' (חצי-חכם)</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,400</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיני קופר 2007-2016<br>
+<tr>
+<td><strong>מפתח סוויץ' (חצי-חכם)</strong></td>
+<td>₪900-1,400</td>
+<td>מיני קופר 2007-2016<br>
 מיני קלאבמן 2008-2015<br>
 מיני קאנטרימן 2011-2016</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>שלט חכם Comfort Access</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,200-1,800</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיני קופר 2017 ואילך<br>
+<tr>
+<td><strong>שלט חכם Comfort Access</strong></td>
+<td>₪1,200-1,800</td>
+<td>מיני קופר 2017 ואילך<br>
 מיני קופר החשמלית<br>
 מיני קלאבמן החדש<br>
 מיני קאנטרימן החדש</td>
@@ -68,104 +68,90 @@ export const page: PageData = {
 </tbody>
 </table>
 <h2></h2>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
 <p> </p>
-<h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">תהליך שכפול מפתח לרכב מיני קופר</h2>
-<p class="font-claude-response-body whitespace-normal break-words">תהליך שכפול מפתח למיני קופר כולל מספר שלבים: קידוד השבב האלקטרוני בציוד מיוחד וידע בקידוד, חיתוך המפתח הפיזי במכונה מיוחדת בהתאם למפתח המקורי, ובדיקת המפתח על הרכב כדי לוודא שהוא פועל כשורה.</p>
-<p class="font-claude-response-body whitespace-normal break-words"><strong>שלבי העבודה המפורטים:</strong></p>
-<ol class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-decimal space-y-2.5 pl-7">
-<li class="whitespace-normal break-words"><strong>אבחון ראשוני</strong> - בדיקת דגם הרכב, שנת ייצור וסוג מערכת האבטחה</li>
-<li class="whitespace-normal break-words"><strong>חיתוך מכני</strong> - שימוש במכונת חיתוך ממוחשבת לחיתוך מדויק של להב המפתח</li>
-<li class="whitespace-normal break-words"><strong>תכנות אלקטרוני</strong> - קידוד השבב למערכת האבטחה (CAS3/BDC)</li>
-<li class="whitespace-normal break-words"><strong>סנכרון מערכות</strong> - התאמת המפתח למחשב הרכב ומערכות נוספות</li>
-<li class="whitespace-normal break-words"><strong>בדיקות תקינות</strong> - ניסיון פתיחה, נעילה, התנעה ובדיקת כל הפונקציות</li>
+<h2>תהליך שכפול מפתח לרכב מיני קופר</h2>
+<p>תהליך שכפול מפתח למיני קופר כולל מספר שלבים: קידוד השבב האלקטרוני בציוד מיוחד וידע בקידוד, חיתוך המפתח הפיזי במכונה מיוחדת בהתאם למפתח המקורי, ובדיקת המפתח על הרכב כדי לוודא שהוא פועל כשורה.</p>
+<p><strong>שלבי העבודה המפורטים:</strong></p>
+<ol>
+<li><strong>אבחון ראשוני</strong> - בדיקת דגם הרכב, שנת ייצור וסוג מערכת האבטחה</li>
+<li><strong>חיתוך מכני</strong> - שימוש במכונת חיתוך ממוחשבת לחיתוך מדויק של להב המפתח</li>
+<li><strong>תכנות אלקטרוני</strong> - קידוד השבב למערכת האבטחה (CAS3/BDC)</li>
+<li><strong>סנכרון מערכות</strong> - התאמת המפתח למחשב הרכב ומערכות נוספות</li>
+<li><strong>בדיקות תקינות</strong> - ניסיון פתיחה, נעילה, התנעה ובדיקת כל הפונקציות</li>
 </ol>
-<p class="font-claude-response-body whitespace-normal break-words"><strong>ציוד נדרש:</strong></p>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-2.5 pl-7">
-<li class="whitespace-normal break-words">מכונת חיתוך ממוחשבת (Condor, Dolphin או דומה)</li>
-<li class="whitespace-normal break-words">מכשיר קידוד מתקדם (VVDI, KD-X2 או דומה)</li>
-<li class="whitespace-normal break-words">מתאמים ייעודיים למיני/BMW</li>
-<li class="whitespace-normal break-words">תוכנות עדכניות לתכנות</li>
+<p><strong>ציוד נדרש:</strong></p>
+<ul>
+<li>מכונת חיתוך ממוחשבת (Condor, Dolphin או דומה)</li>
+<li>מכשיר קידוד מתקדם (VVDI, KD-X2 או דומה)</li>
+<li>מתאמים ייעודיים למיני/BMW</li>
+<li>תוכנות עדכניות לתכנות</li>
 </ul>
-<h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5"></h2>
-<div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
-<h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">סוגי מפתחות למיני קופר - טבלת השוואה</h2>
+<h2></h2>
+<div>
+<div>
+<h2>סוגי מפתחות למיני קופר - טבלת השוואה</h2>
 </div>
 </div>
-<div data-rocket-location-hash="0eb160e43d67796e3766a430925107c8">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנות ייצור ומאפיינים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">יתרונות</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">חסרונות</th>
+<div>
+<div>
+<table>
+<thead>
+<tr>
+<th>סוג מפתח</th>
+<th>שנות ייצור ומאפיינים</th>
+<th>יתרונות</th>
+<th>חסרונות</th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח מכני + אימובילייזר</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• 2002-2006<br>
+<tr>
+<td><strong>מפתח מכני + אימובילייזר</strong></td>
+<td>• 2002-2006<br>
 • חיתוך מכני HU92<br>
 • שבב PCF7945<br>
 • אין שלט רחוק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• מחיר שכפול נמוך<br>
+<td>• מחיר שכפול נמוך<br>
 • תהליך פשוט יחסית<br>
 • עמידות גבוהה<br>
 • אין תלות בסוללה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• אין פתיחה מרחוק<br>
+<td>• אין פתיחה מרחוק<br>
 • טכנולוגיה מיושנת<br>
 • פחות נוח לשימוש</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח סוויץ' חצי-חכם</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• 2007-2016<br>
+<tr>
+<td><strong>מפתח סוויץ' חצי-חכם</strong></td>
+<td>• 2007-2016<br>
 • 3 לחצנים<br>
 • מערכת CAS3<br>
 • תדר 868MHz<br>
 • עיצוב מתקפל</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• פתיחה/נעילה מרחוק<br>
+<td>• פתיחה/נעילה מרחוק<br>
 • קומפקטי ונוח<br>
 • מחיר סביר<br>
 • אמינות גבוהה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• דורש החלפת סוללה<br>
+<td>• דורש החלפת סוללה<br>
 • יקר משכפול רגיל<br>
 • עלול להישבר בקיפול</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>שלט חכם Comfort Access</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• 2017 ואילך<br>
+<tr>
+<td><strong>שלט חכם Comfort Access</strong></td>
+<td>• 2017 ואילך<br>
 • 3 לחצנים<br>
 • מערכת BDC<br>
 • שבב ID49<br>
 • תדר 434MHz</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• פתיחה ללא מגע<br>
+<td>• פתיחה ללא מגע<br>
 • התנעה בכפתור<br>
 • מפתח דיגיטלי באפליקציה<br>
 • שליטה על חלונות ותא מטען</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">• מחיר שכפול גבוה<br>
+<td>• מחיר שכפול גבוה<br>
 • תלות בסוללה<br>
 • טכנולוגיה מורכבת<br>
 • דורש ציוד מתקדם</td>
@@ -174,9 +160,9 @@ export const page: PageData = {
 </table>
 </div>
 </div>
-<div data-rocket-location-hash="1d9818a179fefb9698cfc053b739ced2">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
-<h3 class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"></h3>
+<div>
+<div>
+<h3></h3>
 </div>
 </div>
 <h2>לסיכום</h2>
@@ -201,7 +187,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="513" height="591" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/review.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="a7dab295679f9a70bc6ae1d4bb637287"><strong>איתמר שלו</strong></div>
+          <div><strong>איתמר שלו</strong></div>
         </div>
         <p>שירות מקצועי ואדיב, הגיעו עד אלי תוך חצי שעה ושכפלו לי את המפתח במקום. גם המחיר היה ממש זול</p>
       </div>
@@ -216,7 +202,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="670" height="327" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195815.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="26bc12e381defed1a481d0665a2c2e99"><strong>שירה פרקש</strong></div>
+          <div><strong>שירה פרקש</strong></div>
         </div>
         <p>
           לאחר שאיבדתי את המפתחות לרכב מצאתי את KEY4ME דרך גוגל והטכנאים שלהם נפלו עלי משמיים.
@@ -235,7 +221,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="602" height="447" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195738.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="ea45c63819744f0e5a402a138ae3103b"><strong>דניאל ש</strong></div>
+          <div><strong>דניאל ש</strong></div>
         </div>
         <p>
           אחלה חברה, אחלה שירות, מחירים זולים, ממליץ לכולם בחום!
@@ -253,7 +239,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="465" height="359" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195629.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="7abf6da8ab30fc3714e7c5fad2ef04ca"><strong>שלומי כהן</strong></div>
+          <div><strong>שלומי כהן</strong></div>
         </div>
         <p>
           הייתי צריך לשכפל מפתח לרכב ותוך שעה מהרגע שהתקשרתי הגיע אלי מנעולן מקצועי,
@@ -272,7 +258,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="646" height="357" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-201120.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="053b7bed6c512267d9c66da2aa94e981"><strong>דולב אביב</strong></div>
+          <div><strong>דולב אביב</strong></div>
         </div>
         <p>
           חבורה של מקצוענים, מהשיחת טלפון הראשונה ועד שהמנעולן הגיע עד אלי ושיחזר לי מפתח במקום.
@@ -291,7 +277,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="683" height="348" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-201145.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="c88b04ee4d229349bd5c07142a8e55f1"><strong>נתנאל ברלב</strong></div>
+          <div><strong>נתנאל ברלב</strong></div>
         </div>
         <p>
           ממליץ בחום על חברת KEY4ME פשוט חבורה של תותחים. באו לקראתי המון במחיר. מעריך מאוד!
@@ -327,18 +313,21 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>
 
 <p> </p>
 <h2>מאמרים שעשויים לעניין אותך:</h2>
-<div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-5-8635" class="qw-carousel slick-carousel"><a href="/איך-לשכפל-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/09/Untitled-600-×-400-px-9-300x200.webp" class="attachment-medium size-medium wp-post-image" alt="מכונה לחיתוך מפתחות" loading="lazy"></div><div class="overlay-content"><h3>איך לשכפל מפתח לרכב - כל מה שאתם צריכים לדעת</h3></div></a><a href="/איך-לפרוץ-רכב-נעול/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="232" src="/wp-content/uploads/2023/07/פורץ-רכבים-בנשר-חתוך-300x232.webp" class="attachment-medium size-medium wp-post-image" alt loading="lazy"></div><div class="overlay-content"><h3>פריצת רכב נעול - איך פותחים רכב שננעל?</h3></div></a><a href="/קידוד-שלט-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>קידוד שלט לרכב החל מ 300 ש”ח</h3></div></a></div><div id="qw-grid-carousel-5-8635-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>`,
+<div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-5-8635" class="qw-carousel slick-carousel"><a href="/איך-לשכפל-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/09/Untitled-600-×-400-px-9-300x200.webp" class="attachment-medium size-medium wp-post-image" alt="מכונה לחיתוך מפתחות" loading="lazy"></div><div class="overlay-content"><h3>איך לשכפל מפתח לרכב - כל מה שאתם צריכים לדעת</h3></div></a><a href="/איך-לפרוץ-רכב-נעול/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="232" src="/wp-content/uploads/2023/07/פורץ-רכבים-בנשר-חתוך-300x232.webp" class="attachment-medium size-medium wp-post-image" alt loading="lazy"></div><div class="overlay-content"><h3>פריצת רכב נעול - איך פותחים רכב שננעל?</h3></div></a><a href="/קידוד-שלט-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>קידוד שלט לרכב החל מ 300 ש”ח</h3></div></a></div><div id="qw-grid-carousel-5-8635-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח למיני קופר?</h4><div class="faq-answer"><p>שכפול מפתח למיני קופר נע לרוב בין 800 ל-1,800 ש"ח, תלוי בסוג המפתח ובשנת הרכב. מפתח מכני ישן זול יותר, בעוד שלט חכם Comfort Access יקר יותר. תקבלו מחיר מדויק בטלפון 03-556-0638.</p></div></div><div class="faq-item"><h4 class="faq-question">למה שכפול מפתח למיני קופר יקר יותר מרכבים אחרים?</h4><div class="faq-answer"><p>מיני קופר משתמשת במערכות האבטחה של BMW, החברה האם, שהן מורכבות במיוחד. הקידוד דורש ציוד מתקדם וידע ייעודי, ולכן המחיר גבוה יותר משכפול מפתח לרכב סטנדרטי.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח למיני קופר?</h4><div class="faq-answer"><p>התהליך אצלנו אורך בין כחצי שעה לשעתיים, תלוי בדגם ובמורכבות המפתח. מפתחות חכמים מתקדמים כמו של הדגמים החדשים עשויים לדרוש מעט יותר זמן קידוד.</p></div></div><div class="faq-item"><h4 class="faq-question">אפשר לשכפל מפתח למיני קופר בלי המפתח המקורי?</h4><div class="faq-answer"><p>כן, אבל זה תהליך מורכב ויקר יותר שדורש שחזור מהמספר הסידורי של הרכב. במקרים כאלה העלות יכולה להיות פי 2 עד 3 משכפול רגיל, ואנחנו נסביר לכם את זה מראש.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מתאימים איזה סוג מפתח למיני קופר שלי?</h4><div class="faq-answer"><p>אנחנו מתחילים באבחון של שנת הרכב וסוג מערכת האבטחה - מפתח מכני, סוויץ' חצי-חכם או שלט Comfort Access. לפי זה אנחנו יודעים בדיוק איזה מפתח וקידוד נדרשים לרכב שלכם.</p></div></div><div class="faq-item"><h4 class="faq-question">האם מפתח לא מקורי יפגע ברכב או באחריות?</h4><div class="faq-answer"><p>לא, כל עוד המפתח מתוכנת נכון עם ציוד מקצועי הוא לא פוגע ברכב ולא באחריות היצרן. אנחנו משתמשים ברכיבים תואמי איכות, וממליצים לשמור חשבונית לתיעוד.</p></div></div><div class="faq-item"><h4 class="faq-question">כדאי לשכפל מפתח נוסף למיני קופר גם אם לא איבדתי?</h4><div class="faq-answer"><p>בהחלט מומלץ. עדיף לשכפל מפתח רזרבי מראש בזמן שהמפתח המקורי קיים, כי כך השכפול פשוט וזול יותר. אם תישארו עם מפתח אחד בלבד ותאבדו אותו, התהליך יהיה מורכב ויקר בהרבה.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מגיעים אליי או שאני צריך להביא את הרכב?</h4><div class="faq-answer"><p>אנחנו שירות נייד ומגיעים אליכם עם המעבדה הניידת וכל הציוד. תוכלו לשכפל את המפתח למיני קופר במקום, בלי לגרור את הרכב לשום מקום.</p></div></div><div class="faq-item"><h4 class="faq-question">המפתח של המיני קופר שלי נשבר, אפשר לתקן במקום לשכפל?</h4><div class="faq-answer"><p>לעיתים כן. אם הבעיה היא בקליפה או בלחצנים, ייתכן שנוכל לתקן במקום לשכפל ולחסוך לכם. נבדוק את המפתח ונאמר לכם מה משתלם יותר.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם עובדים על כל דגמי מיני - קלאבמן, קאנטרימן והחשמלית?</h4><div class="faq-answer"><p>כן, אנחנו מטפלים בכל משפחת מיני - קופר, קלאבמן, קאנטרימן וגם הדגמים החשמליים החדשים. לכל דגם יש מערכת אבטחה משלו, ואנחנו מעודכנים בכולן.</p></div></div></div>
+`,
 };

@@ -31,10 +31,20 @@ export const page: PageData = {
 
 <p>שלום לכם, כאן הצוות של קי פור מי (Key For Me). אם אתם תושבי חדרה והסביבה ומצאתם את עצמכם עומדים מול רכב שלא מניע בגלל קודן תקול, או שאתם פשוט רוצים לשדרג את מערכת המיגון שלכם - הגעתם למקום הנכון.</p>
 <p>עם ניסיון של שנים בשטח, פריצות של אלפי רכבים ושירות יומיומי לתושבי חדרה (מהלל יפה ועד עין הים), אנחנו מכירים כל תקלה אפשרית במערכות המיגון הישראליות. אנחנו לא רק &quot;מתקינים&quot;, אנחנו מבינים את מערכת החשמל של הרכב שלכם לעומק טיכולים לעזור לכם בניתוק קודן לרכב בחדרה והתקנת קודן כאחד.</p>
+<div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-62665" class="qw-carousel slick-carousel">
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt="קודן לרכב מותקן בלוח הרכב" loading="lazy"></div><div class="overlay-content"><h3>קודן לרכב מותקן בלוח הרכב</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2024/01/ניתוק-קודן-לרכב.webp" alt="ניתוק קודן לרכב מקצועי" loading="lazy"></div><div class="overlay-content"><h3>ניתוק קודן לרכב מקצועי</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/אימובילייזר-1.webp" alt="מודול אימובילייזר מחובר לרכב" loading="lazy"></div><div class="overlay-content"><h3>מודול אימובילייזר מחובר לרכב</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/מנעולן-אמין.webp" alt="רכב השירות שלנו יוצא לקריאה" loading="lazy"></div><div class="overlay-content"><h3>רכב השירות שלנו יוצא לקריאה</h3></div></div>
+    </div><div id="qw-grid-carousel-62665-arrows" class="qw-arrows">
+      <button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button>
+      <button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button>
+    </div></div>
+
 <p>&nbsp;</p>
-<div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e">
-<div class="standard-markdown grid-cols-1 grid gap-4 [&amp;_&gt;_*]:min-w-0">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">למה הקודן עושה בעיות דווקא עכשיו?</h2>
+<div>
+<div>
+<h2>למה הקודן עושה בעיות דווקא עכשיו?</h2>
 </div>
 </div>
 <p>הקודן הוא שומר הסף של הרכב, אבל כמו כל רכיב אלקטרוני, הוא חשוף לבלאי. בחדרה, הקרבה לים והלחות הגבוהה גורמים לא פעם לקורוזיה במגעים של לוח המקשים.</p>
@@ -45,45 +55,48 @@ export const page: PageData = {
 <li>הקודן מקבל את הקוד, אבל הרכב עדיין לא מניע (תקלה בעלוקה/ניתוק).</li>
 </ul>
 <p>&nbsp;</p>
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">מחירי ניתוק קודן</h2>
+<h2>מחירי ניתוק קודן</h2>
 <div class="container">
-<div id="model-response-message-contentr_86e4282902a82598" class="markdown markdown-main-panel enable-updated-hr-color" dir="rtl" aria-live="polite" aria-busy="false">
-<ul data-path-to-node="1">
+<div class="markdown markdown-main-panel enable-updated-hr-color" dir="rtl" aria-live="polite" aria-busy="false">
+<ul>
 <li>
-<p data-path-to-node="1,1,0"><b data-path-to-node="1,1,0" data-index-in-node="0">ניתוק קודן קיים:</b> ביטול מלא של המערכת, מעקף ושיחזור צמת החשמל המקורית - <b data-path-to-node="1,1,0" data-index-in-node="71">400 - 650 ₪</b>.</p>
+<p><b>ניתוק קודן קיים:</b> ביטול מלא של המערכת, מעקף ושיחזור צמת החשמל המקורית - <b>400 - 650 ₪</b>.</p>
 </li>
-<li><strong>ניתוק קודן כולל ביטול כספת: 750 - 1200 <b data-path-to-node="1,2,0" data-index-in-node="65">₪</b></strong></li>
+<li><strong>ניתוק קודן כולל ביטול כספת: 750 - 1200 <b>₪</b></strong></li>
 <li>
-<p data-path-to-node="1,2,0"><b data-path-to-node="1,2,0" data-index-in-node="0">התקנת קודן חדש סטנדרטי:</b> מערכת מיגון איכותית כולל עבודה ואחריות - <b data-path-to-node="1,2,0" data-index-in-node="65">450 - 650 ₪</b>.</p>
-</li>
-<li>
-<p data-path-to-node="1,3,0"><b data-path-to-node="1,3,0" data-index-in-node="0">תיקון או החלפת &quot;עלוקה&quot; (ניתוק אלחוטי):</b> טיפול ברכיב הניתוק הפנימי של המערכת - <b data-path-to-node="1,3,0" data-index-in-node="77">400 - 600 ₪</b>.</p>
+<p><b>התקנת קודן חדש סטנדרטי:</b> מערכת מיגון איכותית כולל עבודה ואחריות - <b>450 - 650 ₪</b>.</p>
 </li>
 <li>
-<p data-path-to-node="1,4,0"><b data-path-to-node="1,4,0" data-index-in-node="0">התקנת קודן עם &quot;כספת&quot;:</b> מיגון מוגבר הכולל כיסוי פלדה למחשב הרכב - <b data-path-to-node="1,4,0" data-index-in-node="64">700 - 1,200 ₪</b> (תלוי בסוג הרכב).</p>
+<p><b>תיקון או החלפת &quot;עלוקה&quot; (ניתוק אלחוטי):</b> טיפול ברכיב הניתוק הפנימי של המערכת - <b>400 - 600 ₪</b>.</p>
 </li>
 <li>
-<p data-path-to-node="1,5,0"><b data-path-to-node="1,5,0" data-index-in-node="0">קריאת שירות דחופה בחדרה:</b> הגעה מהירה לפתרון תקלות בשטח/בבית הלקוח - <b data-path-to-node="1,5,0" data-index-in-node="67">תוספת של 150 - 250 ₪ למחיר התיקון</b> (בהתאם לשעות הפעילות).</p>
+<p><b>התקנת קודן עם &quot;כספת&quot;:</b> מיגון מוגבר הכולל כיסוי פלדה למחשב הרכב - <b>700 - 1,200 ₪</b> (תלוי בסוג הרכב).</p>
+</li>
+<li>
+<p><b>קריאת שירות דחופה בחדרה:</b> הגעה מהירה לפתרון תקלות בשטח/בבית הלקוח - <b>תוספת של 150 - 250 ₪ למחיר התיקון</b> (בהתאם לשעות הפעילות).</p>
 </li>
 </ul>
-<p data-path-to-node="2"><b data-path-to-node="2" data-index-in-node="0">חשוב לזכור:</b> המחיר הסופי נקבע בהתאם למורכבות מערכת החשמל ברכב הספציפי שלכם ולדרישות חברת הביטוח. אנחנו בקי פור מי מקפידים על מחיר הוגן ושקיפות מלאה מול כל לקוח.</p>
+<p><b>חשוב לזכור:</b> המחיר הסופי נקבע בהתאם למורכבות מערכת החשמל ברכב הספציפי שלכם ולדרישות חברת הביטוח. אנחנו בקי פור מי מקפידים על מחיר הוגן ושקיפות מלאה מול כל לקוח.</p>
 </div>
 </div>
 <p>&nbsp;</p>
-<div data-rocket-location-hash="0eb160e43d67796e3766a430925107c8">
-<div class="standard-markdown grid-cols-1 grid gap-4 [&amp;_&gt;_*]:min-w-0">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">ניתוק קודן בחדרה: מתי זה הכרחי?</h2>
+<div>
+<div>
+<h2>ניתוק קודן בחדרה: מתי זה הכרחי?</h2>
 </div>
 </div>
 <p>לפעמים, התיקון הטוב ביותר הוא פשוט לבטל. ניתוק קודן הוא פעולה כירורגית במערכת החשמל של הרכב.</p>
 <p>אזהרה מהמומחים של קי פור מי: אל תנסו לנתק קודן לבד! חיתוך חוט לא נכון עלול לשרוף את מחשב הרכב או להשבית את מערכת האימובילייזר המקורית.</p>
 <p>אנחנו ב&quot;קי פור מי&quot; מבצעים מעקף קודן (Bypass) מקצועי שמשחזר את צמת החשמל המקורית של היצרן, כך שהרכב יניע בנגיעה, ללא צורך בהקשת קוד. זהו פתרון מצוין לרכבים ישנים שבהם הביטוח כבר לא דורש מיגון אקטיבי.</p>
 <p>&nbsp;</p>
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">התקנת קודן חדש: הגנה מקסימלית לרכב שלכם</h2>
+<h2>התקנת קודן חדש: הגנה מקסימלית לרכב שלכם</h2>
 <p>אם רכשתם רכב חדש או שחברת הביטוח מחייבת אתכם במיגון, אנחנו מציעים התקנה של קודנים מהדור החדש - עמידים יותר, מעוצבים יותר ואמינים יותר.</p>
 <ul>
 <li>התקנת קודן כפתורי סיליקון: נוח לשימוש ועמיד לאורך זמן.</li>
 <li>קודן עם עלוקה אלחוטית: רמת מיגון גבוהה המקשה מאוד על גנבים לעקוף את המערכת.</li>
 <li>התקנה בבית הלקוח: אנחנו מגיעים אליכם לכל שכונה בחדרה, חוסכים לכם זמן יקר וגרירה מיותרת.</li>
-</ul>`,
+</ul>
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה ניתוק קודן לרכב בחדרה?</h4><div class="faq-answer"><p>ניתוק קודן קיים נע אצלנו בדרך כלל בטווח של כ-400 עד 650 ש"ח, וניתוק הכולל ביטול כספת יכול להגיע לכ-750 עד 1200 ש"ח. המחיר תלוי במורכבות מערכת החשמל ברכב - תתקשרו ל-03-556-0638 להצעה מדויקת.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה התקנת קודן חדש בחדרה?</h4><div class="faq-answer"><p>התקנת קודן חדש סטנדרטי עולה אצלנו בדרך כלל כ-450 עד 650 ש"ח, וקודן עם כספת מוגברת יכול להגיע לכ-700 עד 1200 ש"ח לפי סוג הרכב. נשמח לתת לכם מחיר מדויק לפי הדגם שלכם.</p></div></div><div class="faq-item"><h4 class="faq-question">למה הקודן שלי עושה בעיות דווקא עכשיו בחדרה?</h4><div class="faq-answer"><p>בחדרה הקרבה לים והלחות הגבוהה גורמות לא פעם לקורוזיה במגעים של לוח המקשים. זו אחת הסיבות הנפוצות שהקודן מפסיק להגיב או דורש לחיצה חזקה על המקשים.</p></div></div><div class="faq-item"><h4 class="faq-question">איך אני יודע שהקודן שלי בדרך להתקלקל?</h4><div class="faq-answer"><p>סימנים אופייניים הם צורך ללחוץ חזק מאוד על המקשים, צפצוף ללא הפסקה או היעדר צפצוף, ורכב שמקבל את הקוד אבל עדיין לא מניע. אם אתם מזהים אחד מהם, כדאי לבדוק את המערכת.</p></div></div><div class="faq-item"><h4 class="faq-question">אפשר לנתק קודן לבד?</h4><div class="faq-answer"><p>אנחנו ממליצים בחום שלא. חיתוך חוט לא נכון עלול לשרוף את מחשב הרכב או להשבית את מערכת האימובילייזר המקורית. אנחנו מבצעים מעקף מקצועי שמשחזר את צמת החשמל המקורית של היצרן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה זה בעצם ניתוק קודן ומתי הוא הכרחי?</h4><div class="faq-answer"><p>ניתוק קודן הוא ביטול המערכת ומעקף שלה, כך שהרכב יניע בנגיעה בלי הקשת קוד. זה פתרון מצוין לרכבים ישנים שבהם הביטוח כבר לא דורש מיגון אקטיבי, או כשהקודן התקלקל.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מגיעים עד הבית בחדרה או שאני צריך לגרור את הרכב?</h4><div class="faq-answer"><p>אנחנו מגיעים אליכם לכל שכונה בחדרה, מהלל יפה ועד עין הים, ומבצעים את העבודה במקום. זה חוסך לכם גרירה מיותרת וזמן יקר.</p></div></div><div class="faq-item"><h4 class="faq-question">מה זו עלוקה ומתי צריך לתקן אותה?</h4><div class="faq-answer"><p>העלוקה היא רכיב הניתוק האלחוטי הפנימי של מערכת המיגון. כשהיא מתקלקלת הרכב עלול לא להניע. תיקון או החלפת עלוקה עולה אצלנו בדרך כלל כ-400 עד 600 ש"ח.</p></div></div><div class="faq-item"><h4 class="faq-question">יש תוספת מחיר לקריאה דחופה בחדרה?</h4><div class="faq-answer"><p>כן, קריאת שירות דחופה בשטח או בבית הלקוח כוללת בדרך כלל תוספת של כ-150 עד 250 ש"ח בהתאם לשעה. אנחנו תמיד אומרים לכם את המחיר המלא מראש בלי הפתעות.</p></div></div><div class="faq-item"><h4 class="faq-question">איזה סוגי קודנים אתם מתקינים?</h4><div class="faq-answer"><p>אנחנו מתקינים קודנים מהדור החדש, כולל קודן כפתורי סיליקון נוח ועמיד וקודן עם עלוקה אלחוטית ברמת מיגון גבוהה. נתאים לכם את הפתרון לפי דרישות הביטוח ותקציב.</p></div></div><div class="faq-item"><h4 class="faq-question">האם המחיר תלוי בדרישות חברת הביטוח?</h4><div class="faq-answer"><p>כן, המחיר הסופי נקבע גם לפי מורכבות מערכת החשמל ברכב הספציפי וגם לפי דרישות המיגון של חברת הביטוח שלכם. אנחנו מקפידים על מחיר הוגן ושקיפות מלאה.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם עובדים בחדרה גם בלילה ובסופי שבוע?</h4><div class="faq-answer"><p>כן, אנחנו זמינים באזור חדרה 24 שעות ביממה כולל לילות וסופי שבוע. תתקשרו ונגיע לפתור לכם את תקלת הקודן במהירות.</p></div></div></div>
+`,
 };

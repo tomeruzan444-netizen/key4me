@@ -61,23 +61,12 @@ export const page: PageData = {
 <p>&nbsp;</p>
 <h2>מחיר פריצת מנעול אופניים</h2>
 <p>אם תהיתם כמה עולה להזמין פורץ מנעולי אופניים אתם מיד הולכים לגלות. המחיר הממוצע בשוק עבור פריצת מנעול אופניים כולל קריפטונייט הוא <strong>350 ש&quot;ח</strong>. אך אם אתם זקוקים לשירות בשעות הלילה המאוחרות המחיר יכול לקפוץ ל <strong>450 ש&quot;ח</strong>.</p>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
-</div>`,
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תגיעו לפרוץ לי מנעול אופניים?</h4><div class="faq-answer"><p>אנחנו מגיעים במהירות, לרוב בדרך כלל בתוך 20-40 דקות לאזור שלכם. אנחנו יודעים שבדרך כלל אתם ממהרים למקום כלשהו ונתקעתם בלי מפתח, ולכן נותנים לזה עדיפות.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה פריצת מנעול אופניים?</h4><div class="faq-answer"><p>פריצת מנעול אופניים פשוט נעה בטווח של כ-250 עד 350 ש"ח, ומנעול מורכב כמו קריפטונייט נע סביב כ-300 עד 450 ש"ח. בשעות לילה, סופ"ש או חג יש תוספת של כ-50 עד 100 ש"ח, ואפשר לברר בטלפון 03-556-0638.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם פורצים גם מנעול קריפטונייט?</h4><div class="faq-answer"><p>כן, אנחנו פורצים גם מנעולי קריפטונייט וסוגי מנעולים מורכבים אחרים. אלה דורשים כלים וטכניקה מתאימים, ויש לנו את הציוד והניסיון לפתוח אותם ביעילות.</p></div></div><div class="faq-item"><h4 class="faq-question">האם הפריצה תגרום נזק לאופניים שלי?</h4><div class="faq-answer"><p>אנחנו עובדים בשיטות מקצועיות שמצמצמות נזק למינימום, ובמנעולים רבים אפשר לפרוץ בלי לפגוע באופניים כלל. פריצה פיזית גסה עלולה להזיק, ולכן דווקא כדאי לקרוא למנעולן מיומן ולא לנסות לשבור לבד.</p></div></div><div class="faq-item"><h4 class="faq-question">האם זה חוקי לפרוץ מנעול אופניים?</h4><div class="faq-answer"><p>בישראל אסור לפרוץ מנעול ללא רשות מפורשת מהבעלים של החפץ הנעול. לכן לפני שאנחנו פורצים, חשוב שתוכלו להראות שאתם הבעלים החוקיים של האופניים - פריצה ללא הוכחת בעלות עלולה להוביל להאשמות פליליות.</p></div></div><div class="faq-item"><h4 class="faq-question">אבד לי המפתח למנעול, יש פתרון חוץ מפריצה?</h4><div class="faq-answer"><p>לפעמים כן - אם מדובר במנעול עם קוד או שיש דרך לשחזר מפתח, נבדוק את זה קודם. אבל ברוב המקרים של מפתח אבוד, פריצה מקצועית היא הפתרון המהיר והמשתלם להחזיר אתכם לדרך.</p></div></div><div class="faq-item"><h4 class="faq-question">אילו שיטות אתם משתמשים כדי לפרוץ מנעול אופניים?</h4><div class="faq-answer"><p>אנחנו משתמשים בכמה שיטות לפי סוג המנעול - כלי פריצה ייעודיים, טכניקות מניפולציה עדינות, ובמנעולים העמידים ביותר שיטת דיסק שהיא היעילה ביותר. אנחנו בוחרים את השיטה שתפתח מהר עם הכי פחות נזק.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מגיעים לכל מקום או רק לכתובת קבועה?</h4><div class="faq-answer"><p>אנחנו מגיעים עד אליכם לא משנה היכן אתם - בבית, ליד העבודה, בתחנת רכבת או בכל מקום שהאופניים נעולים. פשוט תגידו לנו איפה אתם ואנחנו נצא לדרך.</p></div></div><div class="faq-item"><h4 class="faq-question">למה עדיף לקרוא לכם במקום לנסות לפרוץ לבד?</h4><div class="faq-answer"><p>ניסיון עצמי לפרוץ מנעול לרוב מסתיים בנזק לאופניים או במנעול שנתקע עוד יותר, ובזבוז זמן. אנחנו מגיעים עם הכלים הנכונים ופותחים את המנעול מהר ובצורה מבוקרת, וזה יוצא לכם זול יותר בסוף.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם זמינים גם בלילה ובסופי שבוע?</h4><div class="faq-answer"><p>כן, אנחנו זמינים גם בשעות לא שגרתיות כולל לילה, סופי שבוע וחגים. שימו לב שבשעות אלה יש תוספת קטנה למחיר, אבל אנחנו כאן בשבילכם מסביב לשעון.</p></div></div><div class="faq-item"><h4 class="faq-question">איך מזמינים אתכם לפריצת מנעול אופניים?</h4><div class="faq-answer"><p>פשוט מתקשרים אלינו למספר 03-556-0638, אומרים לנו איזה סוג מנעול יש לכם ואיפה אתם נמצאים, ואנחנו יוצאים אליכם. נשמח לתת לכם הערכת מחיר וזמן הגעה כבר בשיחה.</p></div></div></div>
+`,
 };

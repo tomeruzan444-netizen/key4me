@@ -53,7 +53,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="513" height="591" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/review.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e"><strong>איתמר שלו</strong></div>
+          <div><strong>איתמר שלו</strong></div>
         </div>
         <p>שירות מקצועי ואדיב, הגיעו עד אלי תוך חצי שעה ושכפלו לי את המפתח במקום. גם המחיר היה ממש זול</p>
       </div>
@@ -68,7 +68,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="670" height="327" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195815.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="0eb160e43d67796e3766a430925107c8"><strong>שירה פרקש</strong></div>
+          <div><strong>שירה פרקש</strong></div>
         </div>
         <p>
           לאחר שאיבדתי את המפתחות לרכב מצאתי את KEY4ME דרך גוגל והטכנאים שלהם נפלו עלי משמיים.
@@ -87,7 +87,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="602" height="447" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195738.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="1d9818a179fefb9698cfc053b739ced2"><strong>דניאל ש</strong></div>
+          <div><strong>דניאל ש</strong></div>
         </div>
         <p>
           אחלה חברה, אחלה שירות, מחירים זולים, ממליץ לכולם בחום!
@@ -105,7 +105,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="465" height="359" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195629.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="a7dab295679f9a70bc6ae1d4bb637287"><strong>שלומי כהן</strong></div>
+          <div><strong>שלומי כהן</strong></div>
         </div>
         <p>
           הייתי צריך לשכפל מפתח לרכב ותוך שעה מהרגע שהתקשרתי הגיע אלי מנעולן מקצועי,
@@ -124,7 +124,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="646" height="357" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-201120.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="26bc12e381defed1a481d0665a2c2e99"><strong>דולב אביב</strong></div>
+          <div><strong>דולב אביב</strong></div>
         </div>
         <p>
           חבורה של מקצוענים, מהשיחת טלפון הראשונה ועד שהמנעולן הגיע עד אלי ושיחזר לי מפתח במקום.
@@ -143,7 +143,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="683" height="348" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-201145.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="ea45c63819744f0e5a402a138ae3103b"><strong>נתנאל ברלב</strong></div>
+          <div><strong>נתנאל ברלב</strong></div>
         </div>
         <p>
           ממליץ בחום על חברת KEY4ME פשוט חבורה של תותחים. באו לקראתי המון במחיר. מעריך מאוד!
@@ -163,7 +163,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           
-          <div data-rocket-location-hash="7abf6da8ab30fc3714e7c5fad2ef04ca"><strong>דניאל ש</strong></div>
+          <div><strong>דניאל ש</strong></div>
         </div>
         <p>
           אחלה חברה, אחלה שירות, מחירים זולים, ממליץ לכולם בחום!
@@ -179,13 +179,13 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>
@@ -213,7 +213,7 @@ export const page: PageData = {
 </tr>
 <tr>
 <td data-label="סוג עבודה">שכפול מפתח חכם כולל קידוד</td>
-<td data-label="טווח מחירים">₪550-3200</td>
+<td data-label="טווח מחירים">₪550-1,800</td>
 </tr>
 <tr>
 <td data-label="סוג עבודה">שחזור מפתח לרכב</td>
@@ -229,24 +229,10 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -257,7 +243,7 @@ export const page: PageData = {
 <p>האפשרות הראשונה היא שקניתם מפתח חדש דרך האינטרנט ואתם תצטרכו לבצע קידוד מפתח לרכב. במקרה כזה תצטרכו להיעזר באחד המנעולנים של <a href="/">KEY4ME</a> שיגיע עד אליכם עם מחשב מיוחד לקידוד שלטים לרכב ויתחבר למערכת האבטחה של רכבכם ויבצע את הקידוד. ישנה גם אופציה לקנות שלט אוניברסלי לרכב ולבצע קידוד שלו. פעולת הקידוד נקראת גם איפוס שלט לרכב או העתקת שלט. אם תצטרכו <a href="/תיקון-שלט-לרכב/" rel="noopener">תיקון שלט לרכב</a> גם את זה נוכל לבצע!</p>
 <h2></h2>
 <h2>אבד השלט/ מפתח לרכב? התקשרו אלינו לשחזור וקידוד</h2>
-<p>אם אבד לכם המפתח לרכב אז כנראה תצטרכו <a href="/שחזור-מפתח-לרכב/">לשחזר את המפתח</a> ולאחר מכן לקודד אותו לרכבכם.אז איך מקודדים שלט לרכב בכלל? ישנם מספר סוגי שלטים לרכבים. ראשית המנעולן יצטרך לבצע חיתוך למפתח כדי שיתאים לרכבכם ולאחר החיתוך המנעולן יתכנת את המפתח לרכב פעולה זו נקראת גם קידוד שלט לרכב.</p>
+<p>אם אבד לכם המפתח לרכב אז כנראה תצטרכו <a href="/שחזור-מפתח-לרכב/">לשחזר את המפתח</a> ולאחר מכן לקודד אותו לרכבכם. אז איך מקודדים שלט לרכב בכלל? ישנם מספר סוגי שלטים לרכבים. ראשית המנעולן יצטרך לבצע חיתוך למפתח כדי שיתאים לרכבכם ולאחר החיתוך המנעולן יתכנת את המפתח לרכב פעולה זו נקראת גם קידוד שלט לרכב.</p>
 <p> </p>
 <p>המנעולנים שלנו מקצועיים ואמינים ביותר ויכולים לקודד שלט לכל סוגי הרכבים הקיימים. אז אם אתם צריכים <a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-יונדאי/" rel="noopener">קידוד שלט לרכב יונדאי</a> או כל סוג רכב אחר, קידוד שלט אוניברסלי לרכב אל תהססו להתקשר אלינו! אנחנו יכולים לקודד את כל סוגי השלטים כולל קידוד שלט אוניברסלי.</p>
 <p> </p>
@@ -301,7 +287,7 @@ export const page: PageData = {
 <p>ישנם אנשים שחושבים שטכנאי מחשבים הוא בעל מקצוע שיכול לקודד שלט לרכב אך הדבר אינו נכון. כדי לקודד שלט לרכב צריך להיעזר בשירותיו של מנעולן רכב מוסמך בלבד שיודע לבצע את העבודה.</p>
 <p> </p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לקודד שלט לרכב?</h4><div class="faq-answer"><p>בממוצע 350 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לקודד שלט לרכב?</h4><div class="faq-answer"><p>כמה דקות בודדות</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לקודד?</h4><div class="faq-answer"><p>כמובן!</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">איפה אתם עובדים בארץ?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים בכל רחבי הארץ</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אקודד שלט דווקא אצלכם?</h4><div class="faq-answer"><p>משום שאנחנו פשוט הכי טובים בתחום. אם תחפשו עלינו בגוגל תוכלו לקרוא המון ביקורות חיוביות.</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו KEY4ME! החברה המובילה בארץ בתחום מנעולנות רכב, עם מאות לקוחות מרוצים ברחבי הארץ.</p></div></div></div>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לקודד שלט לרכב?</h4><div class="faq-answer"><p>בממוצע 350 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לקודד שלט לרכב?</h4><div class="faq-answer"><p>כמה דקות בודדות</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לקודד?</h4><div class="faq-answer"><p>כמובן!</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">איפה אתם עובדים בארץ?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים בכל רחבי הארץ</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אקודד שלט דווקא אצלכם?</h4><div class="faq-answer"><p>משום שאנחנו פשוט הכי טובים בתחום. אם תחפשו עלינו בגוגל תוכלו לקרוא המון ביקורות חיוביות.</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו KEY4ME! החברה המובילה בארץ בתחום מנעולנות רכב, עם מאות לקוחות מרוצים ברחבי הארץ.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל שלט לרכב?</h4><div class="faq-answer"><p>שכפול שלט לרכב שונה מקידוד שלט קיים, כי כאן יוצרים שלט חדש מאפס. שכפול שלט חכם (Keyless) עולה בדרך כלל בין 550 ל-1,800 ש"ח, בהתאם ליצרן ולדגם הרכב. שלט רגיל בשילוב עם מפתח זול יותר ועולה בממוצע 350-600 ש"ח. בשיחת הטלפון נשמח לתת לכם הצעת מחיר מדויקת לפי הדגם שלכם.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה שכפול מפתח ושלט לרכב?</h4><div class="faq-answer"><p>שכפול מפתח ושלט רגיל יחד (לא שלט חכם) עולה בממוצע 350-600 ש"ח, תלוי ביצרן ובדגם הרכב. העבודה כוללת חיתוך ברזל המפתח וקידוד השלט למערכת הרכב באותה פנייה. אם מדובר בשלט חכם (Keyless) המחיר גבוה יותר ונע בין 550 ל-1,800 ש"ח. נשמח לתת לכם מחיר מדויק כבר בשיחת הטלפון.</p></div></div></div>
 <p> </p>
 <h2>לכל מקום שתצטרכו!</h2>
 <p><img width="401" height="389" decoding="async" class="alignnone" src="/wp-content/uploads/2024/07/hand.webp" alt loading="lazy"></p>

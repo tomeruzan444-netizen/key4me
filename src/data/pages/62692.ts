@@ -31,75 +31,79 @@ export const page: PageData = {
 
 <p>בקי פור מי מנעולן, אנחנו כאן כדי להציל אותך כשהקודן ברכב שלך מסרב לשתף פעולה. כבר טיפלנו באלפי מקרים בחיפה והקריות, ממש כמו שלך. אנחנו מבינים את התסכול כשהרכב לא נדלק באמצע יום עמוס.</p>
 <p> </p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מחירון שירותי קודן - טווח מחירים בחיפה (כולל התקנה ותיקון)</h2>
-<div class="group relative">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<h2 id="">מחירון שירותי קודן - טווח מחירים בחיפה (כולל התקנה ותיקון)</h2>
+<div>
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">שירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">טווח מחירים (ש"ח)</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">הערות</th>
+<th>שירות</th>
+<th>טווח מחירים (ש"ח)</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן רגיל</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">400 - 550</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">נקודת ניתוק אחת ​</td>
+<td>ניתוק קודן רגיל</td>
+<td>400 - 550</td>
+<td>נקודת ניתוק אחת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן עם כספת</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">650 - 950</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">גישה מורכבת ​</td>
+<td>ניתוק קודן עם כספת</td>
+<td>650 - 950</td>
+<td>גישה מורכבת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק רגיל כולל התקנה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600 - 800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קודן חדש בסיסי ​</td>
+<td>ניתוק רגיל כולל התקנה</td>
+<td>600 - 800</td>
+<td>קודן חדש בסיסי </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ביקור מנעולן / אבחון</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מתקזז בעבודה ​</td>
+<td>ביקור מנעולן / אבחון</td>
+<td>250</td>
+<td>מתקזז בעבודה </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תיקון קודן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250 - 600</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת מקשים או חיווט ​</td>
+<td>תיקון קודן</td>
+<td>250 - 600</td>
+<td>החלפת מקשים או חיווט </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן חדש סטנדרטי</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">450 - 900</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל קידוד​</td>
+<td>התקנת קודן חדש סטנדרטי</td>
+<td>450 - 900</td>
+<td>כולל קידוד</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת קודן מלאה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">550 - 1,000</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פירוק + התקנה ​</td>
+<td>החלפת קודן מלאה</td>
+<td>550 - 1,000</td>
+<td>פירוק + התקנה </td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
+
 </div>
+
 </div>
 </div>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מהו קודן לרכב?</h2>
+<h2 id="">מהו קודן לרכב?</h2>
 <p>קודן לרכב הוא לוח מקשים פשוט שמחובר למערכת ההצתה או הדלק. רק קוד נכון מאפשר התנעה, והוא דרישת חובה מחברות הביטוח נגד גניבות. אחרי שנים, הוא מתקלקל - ואנחנו מתקנים את זה במהירות.</p>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">בעיות נפוצות בקודן</h2>
+<h2 id="">בעיות נפוצות בקודן</h2>
 <p>נעילה זמנית: 3 קודים שגויים? המערכת ננעלת ל-15-30 דקות. אל תלחץ, תמתין או תתקשר אלינו.</p>
 <p>לא מגיב: מים, לכלוך או סוללה חלשה. ניקוי פשוט לפעמים פותר, אבל אנחנו בודקים חשמל ועלוקות.</p>
 <p>תקלה במחשב הרכב: חיבור לכספת או עלוקה פגום - דורש מקצוען כמו שלנו.</p>
 <p>אנחנו רואים את זה כל יום: נהגים תקועים בחניה בחיפה. התחלנו כמנעולנים קטנים, ועכשיו אנחנו המובילים עם דירוג 5 כוכבים.</p>
 <p> </p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">למה לבחור בנו?</h2>
+<h2 id="">למה לבחור בנו?</h2>
 <p>אנחנו לא סתם מנעולנים - אנחנו קי פור מי, עם עקרונות: שקיפות, מהירות, ללא פגיעה. לקוחות חוזרים כי אנחנו מטפלים גם בשכפול מפתחות ואזעקות. בחיפה, אין כמו השירות שלנו.</p>
 <p> </p>
 <h2>שאלות ותשובות</h2>

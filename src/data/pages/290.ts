@@ -39,58 +39,41 @@ export const page: PageData = {
 <p>כשמדובר במחיר <a href="/שכפול-מפתחות-לרכב/" data-fontsize="20">שכפול מפתחות לרכב</a>, דבר זה תלוי אם מדובר במפתחות ישנים או מפתחות חכמים לרכב טויוטה. טווח המחירים למפתחות ישנים נע בין 350 - 500 ש”ח בעוד מפתח חכם עולה בין 700 - 900 ש”ח.</p>
 <p> </p>
 <h2>מחירון עדכני</h2>
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
+<div>
+<div>
+<table>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח ישן (ללא צ'יפ)</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">350-500</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לדגמים ישנים כמו קורולה 90s ​</td>
+<td>מפתח ישן (ללא צ'יפ)</td>
+<td>350-500</td>
+<td>לדגמים ישנים כמו קורולה 90s </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח עם צ'יפ</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">450-700</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל קידוד אימובילייזר ​</td>
+<td>מפתח עם צ'יפ</td>
+<td>450-700</td>
+<td>כולל קידוד אימובילייזר </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח חכם (Keyless)</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">700-900</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לדגמים מודרניים כמו RAV4 ​</td>
+<td>מפתח חכם (Keyless)</td>
+<td>700-900</td>
+<td>לדגמים מודרניים כמו RAV4 </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">שחזור מלא לאחר אובדן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">1,000-1,800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל תכנות מחדש מלא ​</td>
+<td>שחזור מלא לאחר אובדן</td>
+<td>1,000-1,800</td>
+<td>כולל תכנות מחדש מלא </td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
-<div class="flex"></div>
-</div>
+
 </div>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/08/averageprice-new-image.png" alt width="615" height="158" loading="lazy"></p>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -107,108 +90,108 @@ export const page: PageData = {
 <p>אם יש לכם רכב טויוטה מדגם מסוים ואתם לא בטוחים אם אנחנו יכולים לשכפל עבורו מפתח אז תדעו שאנחנו יכולים לשכפל מפתח לכל סוגי הטויוטה.</p>
 <p style="text-align: right;"><strong>בין הרכבים שאנחנו יודעים לשכפל עבורם מפתח הם:</strong></p>
 <p style="text-align: right;"><strong><a>טויוטה פריוס פלוס</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:47">
-<li data-sourcepos="5:1-5:47">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="6:1-6:65">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="7:1-7:58">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה ורסו</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:47">
-<li data-sourcepos="5:1-5:47">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="6:1-6:65">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="7:1-7:58">שלט חכם: שלט הכולל לחצנים</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה אייגו</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="11:1-13:0">
-<li data-sourcepos="11:1-11:48">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="12:1-13:0">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה קורולה</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:47">
-<li data-sourcepos="5:1-5:47">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="6:1-6:65">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="7:1-7:58">שלט חכם: שלט הכולל לחצנים</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה קאמרי</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:47">
-<li data-sourcepos="5:1-5:47">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="6:1-6:65">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="7:1-7:58">שלט חכם: שלט הכולל לחצנים</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה אוריס</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="11:1-13:0">
-<li data-sourcepos="11:1-11:48">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="12:1-13:0">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה פריוס</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:47">
-<li data-sourcepos="5:1-5:47">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="6:1-6:65">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="7:1-7:58">שלט חכם: שלט הכולל לחצנים</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה אוונסיס</a></strong></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:47">
-<li data-sourcepos="5:1-5:47">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li data-sourcepos="6:1-6:65">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li data-sourcepos="7:1-7:58">שלט חכם: שלט הכולל לחצנים</li>
+<ul style="text-align: right;">
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים</li>
 </ul>
 <p style="text-align: right;"><strong><a>טויוטה יאריס</a></strong></p>
-<ul data-sourcepos="11:1-13:0">
-<li style="text-align: right;" data-sourcepos="11:1-11:48">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li style="text-align: right;" data-sourcepos="12:1-13:0">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<ul>
+<li style="text-align: right;">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li style="text-align: right;">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
 </ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>טויוטה RAV4</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1.5 [li_&amp;]:gap-1.5 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-2 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li class="whitespace-normal break-words pl-2">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li class="whitespace-normal break-words pl-2">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<p><strong>טויוטה RAV4</strong></p>
+<ul>
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
-<div data-test-render-count="1">
-<div class="group">
-<div class="group relative relative pb-3" data-is-streaming="false">
-<div class="font-claude-response relative leading-[1.65rem] [&amp;_pre&gt;div]:bg-bg-000/50 [&amp;_pre&gt;div]:border-0.5 [&amp;_pre&gt;div]:border-border-400 [&amp;_.ignore-pre-bg&gt;div]:bg-transparent [&amp;_.standard-markdown_:is(p,blockquote,h1,h2,h3,h4,h5,h6)]:pl-2 [&amp;_.standard-markdown_:is(p,blockquote,ul,ol,h1,h2,h3,h4,h5,h6)]:pr-8 [&amp;_.progressive-markdown_:is(p,blockquote,h1,h2,h3,h4,h5,h6)]:pl-2 [&amp;_.progressive-markdown_:is(p,blockquote,ul,ol,h1,h2,h3,h4,h5,h6)]:pr-8">
 <div>
-<div class="standard-markdown grid-cols-1 grid gap-4 [&amp;_&gt;_*]:min-w-0 standard-markdown">
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>טויוטה C-HR</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1.5 [li_&amp;]:gap-1.5 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-2 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li class="whitespace-normal break-words pl-2">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li class="whitespace-normal break-words pl-2">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<div class="group">
+<div>
+<div>
+<div>
+<div>
+<p><strong>טויוטה C-HR</strong></p>
+<ul>
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>טויוטה הייאייס</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1.5 [li_&amp;]:gap-1.5 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-2 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li class="whitespace-normal break-words pl-2">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li class="whitespace-normal break-words pl-2">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<p><strong>טויוטה הייאייס</strong></p>
+<ul>
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>טויוטה היילקס</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1.5 [li_&amp;]:gap-1.5 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-2 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li class="whitespace-normal break-words pl-2">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li class="whitespace-normal break-words pl-2">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<p><strong>טויוטה היילקס</strong></p>
+<ul>
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>טויוטה לנד קרוזר</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1.5 [li_&amp;]:gap-1.5 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-2 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li class="whitespace-normal break-words pl-2">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li class="whitespace-normal break-words pl-2">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<p><strong>טויוטה לנד קרוזר</strong></p>
+<ul>
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>טויוטה הייילנדר</strong></p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1.5 [li_&amp;]:gap-1.5 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-2 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
-<li class="whitespace-normal break-words pl-2">מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
-<li class="whitespace-normal break-words pl-2">שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
+<p><strong>טויוטה הייילנדר</strong></p>
+<ul>
+<li>מפתח פשוט: מפתח מתכת בסיסי עם חריץ להתנעה.</li>
+<li>מפתח עם אימובילייזר: מפתח מתכת הכולל שבב אלקטרוני למניעת התנעה לא מורשית.</li>
+<li>שלט חכם: שלט הכולל לחצנים לפתיחה וסגירה של הדלתות, התנעה מרחוק ועוד.</li>
 </ul>
 </div>
 </div>
 </div>
 </div>
 <div class="flex justify-start" role="group" aria-label="Message actions">
-<div class="text-text-300">
-<div class="text-text-300 flex items-stretch justify-between">
-<div class="w-fit" data-state="closed">
-<div class="relative text-text-500 group-hover/btn:text-text-100">
-<div class="flex items-center justify-center absolute top-0 left-0 transition-all opacity-0 scale-50"></div>
+<div>
+<div>
+<div class="w-fit">
+<div>
+<div></div>
 </div>
 </div>
 </div>
@@ -368,18 +351,18 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>
 
-<p>;</p>
+
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב טויוטה?</h4><div class="faq-answer"><p>זה תלוי בסוג ברכב, לרוב המחיר הממוצע למפתח שלט הוא 450 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>בין 10 ל 30 דק</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם.</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div></div>`,
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב טויוטה?</h4><div class="faq-answer"><p>זה תלוי בסוג המפתח: מפתח ישן (ללא צ'יפ) עולה בין 350 ל-500 ש"ח, מפתח עם צ'יפ נע בין 450 ל-700 ש"ח, ומפתח חכם (Keyless) נע בין 700 ל-900 ש"ח - ראו את הפירוט המלא בטבלה למעלה. בכל מקרה תקבלו מאיתנו מחיר סגור מראש בטלפון.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>בין 10 ל 30 דק</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם.</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div></div>`,
 };

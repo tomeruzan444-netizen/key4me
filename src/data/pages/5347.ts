@@ -48,12 +48,12 @@ export const page: PageData = {
 <li style="text-align: right;">מספר המפתחות הקיימים</li>
 </ul>
 <section data-id="3f509a5" data-element_type="section">
-<p data-sourcepos="21:1-21:148">אם אתם מחזיקים במפתח המקורי, תוכלו להקל על התהליך על ידי הגשתו לחנות המפתחות. החנות תוכל להשתמש במפתח המקורי כדי לשכפל את הקוד החשמלי של המפתח החדש.</p>
-<p data-sourcepos="21:1-21:148">
+<p>אם אתם מחזיקים במפתח המקורי, תוכלו להקל על התהליך על ידי הגשתו לחנות המפתחות. החנות תוכל להשתמש במפתח המקורי כדי לשכפל את הקוד החשמלי של המפתח החדש.</p>
+<p>
 </p></section>
 <h2>מחיר שכפול מפתח לרכב ביואיק</h2>
 <section data-id="3f509a5" data-element_type="section">
-<p data-sourcepos="21:1-21:148">מחיר שכפול מפתח לרכב ביואיק תלוי בסוג המפתח. שכפול מפתח רגיל יהיה זול יותר משכפול מפתח חכם.<br>
+<p>מחיר שכפול מפתח לרכב ביואיק תלוי בסוג המפתח. שכפול מפתח רגיל יהיה זול יותר משכפול מפתח חכם.<br>
 בדרך כלל, מחיר שכפול מפתח רגיל לרכב ביואיק עולה בממוצע 450 ש"ח אך המחיר עלול להשתנות מדגם לדגם, לפי סוג מפתח והאם <a href="/אבד-מפתח-לרכב/">אבד מפתח יחיד לרכב</a> או שמדובר בשכפול. מחיר שכפול מפתח חכם לרכב ביואיק נע בין 550 ל-1100 ש"ח.</p>
 </section>
 <p><img decoding="async" src="/wp-content/uploads/2024/08/averageprice-new-image.png" data-lazy-sizes="(max-width: 615px) 100vw, 615px" alt width="615" height="158" loading="lazy"></p>
@@ -99,24 +99,10 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -271,18 +257,18 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>
 
 <p> </p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>זה תלוי בסוג הרכב, לרוב המחיר הממוצע למפתח שלט הוא 450 ש"ח. אם אתם רוצים להזמין מפתח מקורי המחיר יכול לקפוץ גם ל 1000 ש"ח תלוי בסוג הרכב.</p><p><br></p><p><br></p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>בין 10 ל 30 דק, תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div><div class="faq-item"><h4 class="faq-question">אני יכול לשכפל את המפתח לרכב לבד?</h4><div class="faq-answer"><p>בעקרון כן אבל אתה או את צריכים לקנות את המפתח עצמו וגם צריכים להשיג מחשב מיוחד שרק בעזרתו ניתן להתחבר לרכב ולשכפל. עדיף כמובן להזמין מנעולן רכב מוסמך שיבצע את העבודה. </p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם גם מתקנים שלטים לרכב?</h4><div class="faq-answer"><p>כן אנחנו יכולים לתקן את השלט שלך אבל צריך לראות קודם מה הבעיה. לרוב פשוט נגמרה הבטריה. אם זה לא המקרה אז לרוב אנחנו ממליצים פשוט לקודד שלט חדש מאשר לתקן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה משפיע על מחיר שכפול מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השכפול יכול להיות מושפע מכמה פרמטרים כמו:</p><ul><li>אם אתם צריכים מפתח ברזל או שלט </li><li>סוג הרכב שלכם (דגם חדש או ישן)</li><li>סוג השלט (מקורי או אוניברסלי)</li></ul><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על שכפול מפתח?</h4><div class="faq-answer"><p>נהוג לקבל אחריות של שנה.</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אשכפל דווקא אצלכם ולא אצל אחרים??</h4><div class="faq-answer"><p>אז למה לשכפל דווקא אצלינו? דבר ראשון אנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות שנמצאים בתחום שנים רבות. בנוסף לזה שאנחנו סופר מקצועיים במה שאנחנו עושים, המחירים שלנו משתלמים לכל כיס! </p></div></div></div>`,
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>מחיר שכפול מפתח רגיל לרכב ביואיק הוא בממוצע כ-450 ש"ח, ומפתח חכם נע בין 550 ל-1,100 ש"ח בהתאם לדגם - מאנקור הזול יחסית ועד אנקלייב ולקרוס בטווח היקר יותר. הפירוט המלא בטבלה למעלה. בכל מקרה תקבלו מאיתנו מחיר סגור מראש בטלפון.</p><p><br></p><p><br></p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>בין 10 ל 30 דק, תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div><div class="faq-item"><h4 class="faq-question">אני יכול לשכפל את המפתח לרכב לבד?</h4><div class="faq-answer"><p>בעקרון כן אבל אתה או את צריכים לקנות את המפתח עצמו וגם צריכים להשיג מחשב מיוחד שרק בעזרתו ניתן להתחבר לרכב ולשכפל. עדיף כמובן להזמין מנעולן רכב מוסמך שיבצע את העבודה. </p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם גם מתקנים שלטים לרכב?</h4><div class="faq-answer"><p>כן אנחנו יכולים לתקן את השלט שלך אבל צריך לראות קודם מה הבעיה. לרוב פשוט נגמרה הבטריה. אם זה לא המקרה אז לרוב אנחנו ממליצים פשוט לקודד שלט חדש מאשר לתקן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה משפיע על מחיר שכפול מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השכפול יכול להיות מושפע מכמה פרמטרים כמו:</p><ul><li>אם אתם צריכים מפתח ברזל או שלט </li><li>סוג הרכב שלכם (דגם חדש או ישן)</li><li>סוג השלט (מקורי או אוניברסלי)</li></ul><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על שכפול מפתח?</h4><div class="faq-answer"><p>נהוג לקבל אחריות של שנה.</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אשכפל דווקא אצלכם ולא אצל אחרים??</h4><div class="faq-answer"><p>אז למה לשכפל דווקא אצלנו? דבר ראשון אנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות שנמצאים בתחום שנים רבות. בנוסף לזה שאנחנו סופר מקצועיים במה שאנחנו עושים, המחירים שלנו משתלמים לכל כיס! </p></div></div></div>`,
 };

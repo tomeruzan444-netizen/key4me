@@ -31,12 +31,12 @@ export const page: PageData = {
 
 <p>הקודן התחיל לצפצף בלי הפסקה ונלחצתם? כאן תוכלו לקרוא באילו מקרים קודן לרכב מצפצף ולמה זה בכלל קורה? מה זה קודן מהבהב אדום? (בתור אוהד של מכבי חיפה לא אתן שיהבהב שום אדום) מה המחיר של תיקון הקודן המצפצף, אילו תקלות קודן יש כמו קודן מהבהב בצבע אדום, ואיך באמצעות יצירת קשר עם קי פור מי, מנעולן רכב יוכל להגיע עד אליכם תוך חצי שעה.</p>
 <p> </p>
-<h2>השוואת מחירים בין מנעולנים לתיקון קודן מצפצף</h2>
-<p>קודן מצפצף בנסיעה, אז זה קרה וקודן הרכב שלכם מצפצף ללא הפסקה? לא בטוחים למי לפנות וכמה זה הולך לעלות? בפורטל KEY4ME תוכלו למצוא מאות מנעולני רכב  מומלצים שיוכלו לסייע לכם לפתור את התקלה. כל שנותר לכם הוא רק להתקשר אלינו ומנעולן רכב אמין ומקצועי יגיע עד אליכם ויספק לכם את השירות הכי טוב שאפשר לספק במחיר הוגן!</p>
+<h2>מחיר הוגן ושקוף לתיקון קודן מצפצף</h2>
+<p>קודן מצפצף בנסיעה, אז זה קרה וקודן הרכב שלכם מצפצף ללא הפסקה? לא בטוחים למי לפנות וכמה זה הולך לעלות? הצוות של KEY4ME מתמחה בדיוק בבעיה הזו ויודע לפתור אותה במהירות. כל שנותר לכם הוא רק להתקשר אלינו ומנעולן רכב אמין ומקצועי מהצוות שלנו יגיע עד אליכם ויספק לכם את השירות הכי טוב שאפשר לספק במחיר הוגן!</p>
 <p> </p>
 <p><img decoding="async" class="alignnone" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="428" height="226" loading="lazy"></p>
 <h2>למה הקודן לרכב מצפצף?</h2>
-<p>כמעט בכל רכב כיום נוכל למצוא מערכת נעילה באמצעות קודן וכל מי אשר מחזיק בקודן לרכב מודע לציפצוף מסויים בעת הפתיחה והנעילה של הרכב,רבים חושבים שהקודן לרכב מצפצף בגלל ש<a href="/קידוד-שלט-לרכב/" rel="noopener">קידוד השלט לרכב</a> נעשה בצורה לא תקינה אך זה לא נכון. קיימים מקרים שקודן הרכב מצפצף בצורה לא נורמטיבית וזה יכול לקרות מכמה <strong><u>סיבות שנציין 2 מהן בהמשך</u>:</strong></p>
+<p>כמעט בכל רכב כיום נוכל למצוא מערכת נעילה באמצעות קודן וכל מי אשר מחזיק בקודן לרכב מודע לציפצוף מסויים בעת הפתיחה והנעילה של הרכב, רבים חושבים שהקודן לרכב מצפצף בגלל ש<a href="/קידוד-שלט-לרכב/" rel="noopener">קידוד השלט לרכב</a> נעשה בצורה לא תקינה אך זה לא נכון. קיימים מקרים שקודן הרכב מצפצף בצורה לא נורמטיבית וזה יכול לקרות מכמה <strong><u>סיבות שנציין 2 מהן בהמשך</u>:</strong></p>
 <ul>
 <li style="text-align: right;"><strong>בטרייה חלשה </strong>- קודן לרכב יכול לצפצף במקרים בהם הבטרייה עומדת להיגמר ובשלב כזה יש להזעיק מנעולן רכב שיחליף בטרייה או  יתקין קודן חדש.</li>
 </ul>
@@ -77,24 +77,10 @@ export const page: PageData = {
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/08/averageprice-new-image.png" data-lazy-sizes="(max-width: 615px) 100vw, 615px" alt width="615" height="158" loading="lazy"></p>
 <h2></h2>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 

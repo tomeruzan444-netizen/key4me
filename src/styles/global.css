@@ -24,13 +24,15 @@
   --white: #ffffff;
   --amber: #f59e0b;
   --star: #fbbf24;
+  --coral-600: #e8542e;
+  --coral-700: #c7401f;
 
   /* Typography */
   --font: 'Assistant', 'Rubik', -apple-system, 'Segoe UI', system-ui, sans-serif;
   --h-font: 'Rubik', 'Assistant', system-ui, sans-serif;
 
   /* Layout */
-  --container: 1200px;
+  --container: 1320px;
   --radius: 14px;
   --radius-sm: 9px;
   --radius-lg: 22px;
@@ -40,6 +42,7 @@
   --shadow: 0 8px 24px rgba(15, 37, 64, 0.1);
   --shadow-lg: 0 18px 50px rgba(15, 37, 64, 0.16);
   --shadow-green: 0 10px 26px rgba(22, 163, 74, 0.32);
+  --shadow-coral: 0 10px 26px rgba(232, 84, 46, 0.35);
 
   --header-h: 116px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -119,14 +122,16 @@ h3 { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
 .btn--ghost:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
 .btn--navy { background: var(--navy-800); color: #fff; }
 .btn--navy:hover { background: var(--navy-700); color: #fff; transform: translateY(-2px); }
+.btn--urgent { background: var(--coral-600); color: #fff; box-shadow: var(--shadow-coral); }
+.btn--urgent:hover { background: var(--coral-700); color: #fff; transform: translateY(-2px); }
 .btn--block { width: 100%; }
 .btn--lg { padding: 17px 34px; font-size: 1.1rem; }
 
 /* ---------- Prose (page content) ---------- */
 .prose { font-size: 1.06rem; color: var(--ink-soft); line-height: 1.85; }
-.prose > * + * { margin-top: 1.1em; }
-.prose h2 { margin-top: 1.7em; margin-bottom: 0.2em; color: var(--navy-800); }
-.prose h3 { margin-top: 1.4em; margin-bottom: 0.2em; color: var(--navy-700); }
+.prose > * + * { margin-top: 1.5em; }
+.prose h2 { margin-top: 1.9em; margin-bottom: 0.2em; color: var(--navy-800); }
+.prose h3 { margin-top: 1.5em; margin-bottom: 0.2em; color: var(--navy-700); }
 .prose h2 span[style*="color"] { color: var(--green-700) !important; }
 .prose p { margin: 0; }
 .prose a { color: var(--green-700); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
@@ -134,7 +139,7 @@ h3 { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
 .prose ul, .prose ol { padding-inline-start: 1.4em; }
 .prose li { margin-block: 0.45em; }
 .prose ul li::marker { color: var(--green-600); }
-.prose img { border-radius: var(--radius); margin-block: 1.4em; box-shadow: var(--shadow-sm); }
+.prose img { border-radius: var(--radius); margin-block: 1.4em; }
 .prose strong { color: var(--ink); font-weight: 700; }
 .prose blockquote {
   border-inline-start: 4px solid var(--green-600); background: var(--bg-soft);
@@ -317,9 +322,19 @@ h3 { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
 .qw-overlay-wrap .overlay-content { position: absolute; inset: auto 0 0 0; padding: 12px 14px; background: linear-gradient(transparent, rgba(8,20,36,0.82)); }
 .qw-overlay-wrap .overlay-content h3 { color: #fff; margin: 0; font-size: 0.98rem; line-height: 1.35; }
 
-/* Arrow buttons (markup already present with inline styles; wired by JS) */
+/* Arrow buttons. Some markup carries its own inline styles (inline always
+   wins); these are base/fallback styles for markup that doesn't, so every
+   .qw-arrows button renders as a real round arrow, not a bare unstyled button. */
 .qw-arrows { display: flex; justify-content: center; gap: 16px; margin-top: 16px; }
-.qw-arrows button { transition: background 0.2s, color 0.2s; }
+.qw-arrows button {
+  width: 48px; height: 48px; border-radius: 999px;
+  border: 2px solid var(--green-600); background: transparent;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0; cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.qw-arrows svg { width: 18px; height: 18px; }
+.qw-arrows svg path { fill: none; stroke: var(--green-600); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .qw-arrows button:hover { background: var(--green-600) !important; }
 .qw-arrows button:hover svg path { stroke: #fff !important; }
 
@@ -347,4 +362,56 @@ h3 { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
 @media (max-width: 380px) {
   .qw-grid-item { width: 100px !important; }
   .qw-grid-item .image-wrapper { height: 66px; }
+}
+
+/* ── Live search box (long per-model price tables, e.g. by-manufacturer pricing) ── */
+.price-search { margin: 22px 0 30px; }
+.price-search__label { display: block; font-family: var(--h-font); font-weight: 700; font-size: 0.95rem; color: var(--navy-800); margin-bottom: 8px; }
+.price-search__box { position: relative; }
+.price-search__icon { position: absolute; inset-inline-start: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: var(--ink-soft); pointer-events: none; }
+.price-search__box input {
+  width: 100%; box-sizing: border-box; padding: 14px 16px; padding-inline-start: 46px;
+  border: 2px solid var(--line); border-radius: var(--radius); font-size: 1rem; font-family: inherit;
+  background: #fff; box-shadow: var(--shadow-sm); transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+.price-search__box input:focus { outline: none; border-color: var(--green-600); box-shadow: var(--shadow); }
+.price-search__empty { margin-top: 14px; padding: 14px 18px; background: var(--bg-soft); border-radius: var(--radius); color: var(--ink-soft); text-align: center; }
+
+/* ── Price-check note (under price tables) ─────────────────────────── */
+.price-note {
+  margin: 26px 0;
+  padding: 16px 18px;
+  border: 1px solid #e6e8ec;
+  border-radius: 14px;
+  background: #fff;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  direction: rtl;
+  text-align: right;
+}
+.price-note p { margin: 0; }
+.price-note__muted { color: #6b7280; }
+.price-note__muted + .price-note__muted { margin-top: 3px; }
+.price-note__checked {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eef0f2;
+  color: #15803d;
+  font-weight: 600;
+}
+/* ✓ badge flows inline with the RTL text (not a flex row, so Hebrew
+   words never get split/jumbled on narrow screens). */
+.price-note__check {
+  display: inline-flex;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #16a34a;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+  vertical-align: middle;
+  margin-inline-end: 7px;
 }

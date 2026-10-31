@@ -58,6 +58,12 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+
 <h2></h2>
 <h2>קודן לרכב ברמת השרון - למה זה חשוב?</h2>
 <p>קודן לרכב הוא אחד מאמצעי המיגון הפשוטים והיעילים ביותר נגד גניבת רכב, והוא נפוץ במיוחד באזורי מגורים כמו רמת השרון שבהם יש שילוב של רכבים חדשים וישנים בחניה פתוחה. מעבר להגנה, קודן תקין נותן לנהג שקט נפשי בכל יציאה מהבית - לחניה מתחת לבניין, לרחוב צדדי או לחניון פתוח בעיר.</p>
@@ -65,33 +71,33 @@ export const page: PageData = {
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2></h2>
-<h2 class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">התקנת קודן לרכב ברמת השרון</h2>
+<h2>התקנת קודן לרכב ברמת השרון</h2>
 <p>התקנת קודן לרכב ברמת השרון מתאימה במיוחד לבעלי רכבים ללא מערכת מיגון מספקת, לרכבים ישנים יותר או לרכבים שמבלים שעות ארוכות בחניה פתוחה. בזמן התקנה מקצועית, החשמלאי או מנעולן הרכב מתחבר למערכת החשמל של הרכב, בודק נקודות ניתוק נכונות, ומתאים את סוג הקודן לאופי הרכב ולצרכים של הנהג.</p>
 <p>חשוב מאוד שההתקנה תתבצע לפי התקנים ודרישות חברות הביטוח, כדי שלא תאבד זכויות במקרה של גניבה. בעל מקצוע מנוסה יידע להסביר לך את ההשלכות הביטוחיות ולוודא שהמסמך המתאים יוצא בסיום העבודה.</p>
 <p> </p>
-<h2 class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">סוגי קודנים ונקודות שכדאי להכיר</h2>
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2"><strong>ברכבים ברמת השרון ניתן למצוא כמה סוגי קודנים נפוצים:</strong></p>
-<ul class="marker:text-quiet list-disc">
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">קודן בסיסי עם לוח מקשים פשוט, שמפסיק את אספקת הדלק או החשמל עד הקשת הקוד.</p>
+<h2>סוגי קודנים ונקודות שכדאי להכיר</h2>
+<p><strong>ברכבים ברמת השרון ניתן למצוא כמה סוגי קודנים נפוצים:</strong></p>
+<ul>
+<li>
+<p>קודן בסיסי עם לוח מקשים פשוט, שמפסיק את אספקת הדלק או החשמל עד הקשת הקוד.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">קודן עם עלוקה (אימובילייזר), שמוסיף שכבת מיגון ומקשה עוד יותר על גנבים לעקוף את המערכת.</p>
+<li>
+<p>קודן עם עלוקה (אימובילייזר), שמוסיף שכבת מיגון ומקשה עוד יותר על גנבים לעקוף את המערכת.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">קודן משולב עם אזעקה או מערכת איתור, לרכב יקר ערך או לחניונים ציבוריים הומי אדם.</p>
+<li>
+<p>קודן משולב עם אזעקה או מערכת איתור, לרכב יקר ערך או לחניונים ציבוריים הומי אדם.</p>
 </li>
 </ul>
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2"><strong>בבחירת קודן חדש, כדאי לבדוק:</strong></p>
-<ul class="marker:text-quiet list-disc">
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">רמת האמינות של המותג.</p>
+<p><strong>בבחירת קודן חדש, כדאי לבדוק:</strong></p>
+<ul>
+<li>
+<p>רמת האמינות של המותג.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">תקופת האחריות.</p>
+<li>
+<p>תקופת האחריות.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">נוחות ההפעלה - הקשת קוד קצר, מקשים מוארים בלילה, מיקום נוח ליד ההגה.</p>
+<li>
+<p>נוחות ההפעלה - הקשת קוד קצר, מקשים מוארים בלילה, מיקום נוח ליד ההגה.</p>
 </li>
 </ul>
 <p> </p>

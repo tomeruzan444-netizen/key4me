@@ -34,8 +34,8 @@ export const page: PageData = {
 <p> </p>
 <h2>תהליך שכפול מפתח לאיסוזו</h2>
 <p>שכפול מפתח רגיל לאיסוזו הוא תהליך פשוט יחסית, שניתן לבצעו על ידי כל מנעולן. המנעולן ישתמש במכונת <a href="/שכפול-מפתחות-לרכב/" rel="noopener">שכפול מפתחות</a> כדי ליצור מפתח חדש עם להב זהה למפתח המקורי.</p>
-<p data-sourcepos="9:1-9:188">שכפול מפתח חכם לאיסוזו הוא תהליך מורכב יותר, הדורש ציוד מיוחד וידע מקצועי. המנעולן יצטרך להשתמש במחשב כדי לקרוא את הקוד של השבב האלקטרוני במפתח המקורי, ולאחר מכן להכניס את הקוד למפתח החדש.</p>
-<p data-sourcepos="11:1-11:151">אם אתם זקוקים לשכפול מפתח לרכב איסוזו, חשוב לבחור מנעולן מוסמך ומקצועי. מנעולן מוסמך יהיה בעל הידע והציוד הנדרש כדי לבצע את השכפול בצורה מדויקת ובטוחה.</p>
+<p>שכפול מפתח חכם לאיסוזו הוא תהליך מורכב יותר, הדורש ציוד מיוחד וידע מקצועי. המנעולן יצטרך להשתמש במחשב כדי לקרוא את הקוד של השבב האלקטרוני במפתח המקורי, ולאחר מכן להכניס את הקוד למפתח החדש.</p>
+<p>אם אתם זקוקים לשכפול מפתח לרכב איסוזו, חשוב לבחור מנעולן מוסמך ומקצועי. מנעולן מוסמך יהיה בעל הידע והציוד הנדרש כדי לבצע את השכפול בצורה מדויקת ובטוחה.</p>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2023/09/Untitled-600-×-400-px-1.webp" data-lazy-sizes="(max-width: 600px) 100vw, 600px" alt="מכונה לחיתוך מפתחות" width="600" height="400" loading="lazy"></p>
 <h2></h2>
@@ -44,32 +44,29 @@ export const page: PageData = {
 <p><img decoding="async" src="/wp-content/uploads/2024/08/averageprice-new-image.png" data-lazy-sizes="(max-width: 615px) 100vw, 615px" alt width="615" height="158" loading="lazy"></p>
 <h2></h2>
 <h2>מחירון עדכני</h2>
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
+<div>
+<div>
+<table>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח פשוט/ישן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">200-500</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ללא שבב או שלט</td>
+<td>מפתח פשוט/ישן</td>
+<td>200-500</td>
+<td>ללא שבב או שלט</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">עם שבב/אימובילייזר</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">500-1,000</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל תכנות, תלוי בדגם</td>
+<td>עם שבב/אימובילייזר</td>
+<td>500-1,000</td>
+<td>כולל תכנות, תלוי בדגם</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">חכם/Keyless עם שלט</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">1,000-1,500</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ציוד מתקדם, יום+ זמן</td>
+<td>חכם/Keyless עם שלט</td>
+<td>1,000-1,500</td>
+<td>ציוד מתקדם, יום+ זמן</td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
-<div class="flex"></div>
-</div>
+
 </div>
 <h2></h2>
 <h2>כיצד לבחור מנעולן לשכפול מפתח לרכב איסוזו</h2>
@@ -95,7 +92,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="513" height="591" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/review.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e"><strong>איתמר שלו</strong></div>
+          <div><strong>איתמר שלו</strong></div>
         </div>
         <p>שירות מקצועי ואדיב, הגיעו עד אלי תוך חצי שעה ושכפלו לי את המפתח במקום. גם המחיר היה ממש זול</p>
       </div>
@@ -110,7 +107,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="670" height="327" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195815.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="0eb160e43d67796e3766a430925107c8"><strong>שירה פרקש</strong></div>
+          <div><strong>שירה פרקש</strong></div>
         </div>
         <p>
           לאחר שאיבדתי את המפתחות לרכב מצאתי את KEY4ME דרך גוגל והטכנאים שלהם נפלו עלי משמיים.
@@ -129,7 +126,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="602" height="447" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195738.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="1d9818a179fefb9698cfc053b739ced2"><strong>דניאל ש</strong></div>
+          <div><strong>דניאל ש</strong></div>
         </div>
         <p>
           אחלה חברה, אחלה שירות, מחירים זולים, ממליץ לכולם בחום!
@@ -147,7 +144,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="465" height="359" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195629.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="a7dab295679f9a70bc6ae1d4bb637287"><strong>שלומי כהן</strong></div>
+          <div><strong>שלומי כהן</strong></div>
         </div>
         <p>
           הייתי צריך לשכפל מפתח לרכב ותוך שעה מהרגע שהתקשרתי הגיע אלי מנעולן מקצועי,
@@ -166,7 +163,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="646" height="357" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-201120.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="26bc12e381defed1a481d0665a2c2e99"><strong>דולב אביב</strong></div>
+          <div><strong>דולב אביב</strong></div>
         </div>
         <p>
           חבורה של מקצוענים, מהשיחת טלפון הראשונה ועד שהמנעולן הגיע עד אלי ושיחזר לי מפתח במקום.
@@ -185,7 +182,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="683" height="348" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-201145.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="ea45c63819744f0e5a402a138ae3103b"><strong>נתנאל ברלב</strong></div>
+          <div><strong>נתנאל ברלב</strong></div>
         </div>
         <p>
           ממליץ בחום על חברת KEY4ME פשוט חבורה של תותחים. באו לקראתי המון במחיר. מעריך מאוד!
@@ -205,7 +202,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           
-          <div data-rocket-location-hash="7abf6da8ab30fc3714e7c5fad2ef04ca"><strong>דניאל ש</strong></div>
+          <div><strong>דניאל ש</strong></div>
         </div>
         <p>
           אחלה חברה, אחלה שירות, מחירים זולים, ממליץ לכולם בחום!
@@ -221,18 +218,18 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>
 
 <p> </p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לאיסוזו?</h4><div class="faq-answer"><p>זה תלוי בסוג הרכב, לרוב המחיר הממוצע למפתח שלט הוא 350 ש"ח. אם אתם רוצים להזמין מפתח מקורי המחיר יכול לקפוץ גם ל 1000 ש"ח תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב איסוזו?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לאיסוזו?</h4><div class="faq-answer"><p>בין 10 ל 30 דק, תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם גם מתקנים שלטים לרכב?</h4><div class="faq-answer"><p>כן אנחנו יכולים לתקן את השלט שלך אבל צריך לראות קודם מה הבעיה. לרוב פשוט נגמרה הבטריה. אם זה לא המקרה אז לרוב אנחנו ממליצים פשוט לקודד שלט חדש מאשר לתקן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה משפיע על מחיר שכפול מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השכפול יכול להיות מושפע מכמה פרמטרים כמו:</p><p><br></p><ul><li>אם אתם צריכים מפתח ברזל או שלט </li><li>סוג הרכב שלכם (דגם חדש או ישן)</li><li>סוג השלט (מקורי או אוניברסלי)</li></ul><p> </p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על שכפול מפתח לאיסוזו?</h4><div class="faq-answer"><p>נהוג לקבל אחריות של שנה.</p></div></div><div class="faq-item"><h4 class="faq-question">אני יכול לשכפל את המפתח לרכב לבד?</h4><div class="faq-answer"><p>בעקרון כן אבל אתה או את צריכים לקנות את המפתח עצמו וגם צריכים להשיג מחשב מיוחד שרק בעזרתו ניתן להתחבר לרכב ולשכפל. עדיף כמובן להזמין מנעולן רכב מוסמך שיבצע את העבודה. </p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם???</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אשכפל דווקא אצלכם ולא אצל אחרים??</h4><div class="faq-answer"><p>אז למה לשכפל דווקא אצלינו? דבר ראשון אנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות שנמצאים בתחום שנים רבות. בנוסף לזה שאנחנו סופר מקצועיים במה שאנחנו עושים, המחירים שלנו משתלמים לכל כיס! </p></div></div></div>`,
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לאיסוזו?</h4><div class="faq-answer"><p>לרכב איסוזו, מפתח פשוט וישן ללא שבב עולה כ-200-500 ש"ח, מפתח עם שבב/אימובילייזר כ-500-1,000 ש"ח, ומפתח חכם Keyless עם שלט כ-1,000-1,500 ש"ח - הפירוט המלא בטבלה למעלה. בכל מקרה תקבלו מאיתנו מחיר סגור מראש בטלפון.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב איסוזו?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לאיסוזו?</h4><div class="faq-answer"><p>בין 10 ל 30 דק, תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם גם מתקנים שלטים לרכב?</h4><div class="faq-answer"><p>כן אנחנו יכולים לתקן את השלט שלך אבל צריך לראות קודם מה הבעיה. לרוב פשוט נגמרה הבטריה. אם זה לא המקרה אז לרוב אנחנו ממליצים פשוט לקודד שלט חדש מאשר לתקן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה משפיע על מחיר שכפול מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השכפול יכול להיות מושפע מכמה פרמטרים כמו:</p><p><br></p><ul><li>אם אתם צריכים מפתח ברזל או שלט </li><li>סוג הרכב שלכם (דגם חדש או ישן)</li><li>סוג השלט (מקורי או אוניברסלי)</li></ul><p> </p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על שכפול מפתח לאיסוזו?</h4><div class="faq-answer"><p>נהוג לקבל אחריות של שנה.</p></div></div><div class="faq-item"><h4 class="faq-question">אני יכול לשכפל את המפתח לרכב לבד?</h4><div class="faq-answer"><p>בעקרון כן אבל אתה או את צריכים לקנות את המפתח עצמו וגם צריכים להשיג מחשב מיוחד שרק בעזרתו ניתן להתחבר לרכב ולשכפל. עדיף כמובן להזמין מנעולן רכב מוסמך שיבצע את העבודה. </p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם???</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אשכפל דווקא אצלכם ולא אצל אחרים??</h4><div class="faq-answer"><p>אז למה לשכפל דווקא אצלנו? דבר ראשון אנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות שנמצאים בתחום שנים רבות. בנוסף לזה שאנחנו סופר מקצועיים במה שאנחנו עושים, המחירים שלנו משתלמים לכל כיס! </p></div></div></div>`,
 };

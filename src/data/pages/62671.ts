@@ -29,71 +29,75 @@ export const page: PageData = {
 
 
 
-<p>אני עובד כמנעולן כבר כמה שנים באמת טובות, ובמהלך השנים האלה התמחיתי בין היתר בטיפול בקודנים לרכב. אני רוצה לשתף אתכם בניסיון שצברתי בתחום הזה, במיוחד כשמדובר בשירותים שאנחנו ב-קי פור מי מנעולן מציעים לתושבי יהוד והסביבה ניתוק קודן לרכב ביהוד, התקנת קודן לרכב, תיקון קודן ועוד.</p>
+<p>אנחנו עובדים כמנעולנים כבר כמה שנים באמת טובות, ובמהלך השנים האלה התמחינו בין היתר בטיפול בקודנים לרכב. אנחנו רוצים לשתף אתכם בניסיון שצברנו בתחום הזה, במיוחד כשמדובר בשירותים שאנחנו ב-קי פור מי מנעולן מציעים לתושבי יהוד והסביבה ניתוק קודן לרכב ביהוד, התקנת קודן לרכב, תיקון קודן ועוד.</p>
 <p> </p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מחירון שירותי קודן - טווח מחירים (כולל התקנה ותיקון)</h2>
-<div class="group relative">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<h2 id="">מחירון שירותי קודן - טווח מחירים (כולל התקנה ותיקון)</h2>
+<div>
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">שירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">טווח מחירים (ש"ח)</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">הערות</th>
+<th>שירות</th>
+<th>טווח מחירים (ש"ח)</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן רגיל</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">400 - 550</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">נקודת ניתוק אחת ​</td>
+<td>ניתוק קודן רגיל</td>
+<td>400 - 550</td>
+<td>נקודת ניתוק אחת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן עם כספת</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">650 - 950</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">גישה מורכבת ​</td>
+<td>ניתוק קודן עם כספת</td>
+<td>650 - 950</td>
+<td>גישה מורכבת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק רגיל כולל התקנה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600 - 800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קודן חדש בסיסי ​</td>
+<td>ניתוק רגיל כולל התקנה</td>
+<td>600 - 800</td>
+<td>קודן חדש בסיסי </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ביקור מנעולן / אבחון</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מתקזז בעבודה ​</td>
+<td>ביקור מנעולן / אבחון</td>
+<td>250</td>
+<td>מתקזז בעבודה </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תיקון קודן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250 - 600</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת מקשים או חיווט ​</td>
+<td>תיקון קודן</td>
+<td>250 - 600</td>
+<td>החלפת מקשים או חיווט </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן חדש סטנדרטי</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">450 - 900</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל קידוד​</td>
+<td>התקנת קודן חדש סטנדרטי</td>
+<td>450 - 900</td>
+<td>כולל קידוד</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת קודן מלאה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">550 - 1,000</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פירוק + התקנה ​</td>
+<td>החלפת קודן מלאה</td>
+<td>550 - 1,000</td>
+<td>פירוק + התקנה </td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
+
 </div>
+
 </div>
 </div>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מה זה בעצם קודן לרכב?</h2>
-<p>קודן הוא מערכת אלקטרונית שמונעת הנעת הרכב ללא הקלדת קוד סודי. זה בעצם שכבת אבטחה נוספת מעבר למפתח הרגיל. גם אם גנב יצליח להניע את המנוע, הרכב פשוט לא יזוז ללא הקוד הנכון.אני זוכר מקרה של לקוח מיהוד שהתקשר אליי בבהלה. הרכב שלו נגנב מחניון ציבורי, אבל הגנב לא הצליח לנסוע איתו למעלה ממאה מטר בגלל הקודן. המשטרה מצאה את הרכב תקין לחלוטין.</p>
+<h2 id="">מה זה בעצם קודן לרכב?</h2>
+<p>קודן הוא מערכת אלקטרונית שמונעת הנעת הרכב ללא הקלדת קוד סודי. זה בעצם שכבת אבטחה נוספת מעבר למפתח הרגיל. גם אם גנב יצליח להניע את המנוע, הרכב פשוט לא יזוז ללא הקוד הנכון. אנחנו זוכרים מקרה של לקוח מיהוד שהתקשר אלינו בבהלה. הרכב שלו נגנב מחניון ציבורי, אבל הגנב לא הצליח לנסוע איתו למעלה ממאה מטר בגלל הקודן. המשטרה מצאה את הרכב תקין לחלוטין.</p>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">התקנת קודן לרכב ביהוד - מתי כדאי להתקין קודן?</h2>
+<h2 id="">התקנת קודן לרכב ביהוד - מתי כדאי להתקין קודן?</h2>
 <p><strong>לאורך השנים, אני ממליץ על התקנת קודן במספר מצבים:</strong></p>
 <ul>
 <li><strong>רכבים יוקרתיים או מבוקשים -</strong> אם יש לכם רכב שנמצא ברשימת הרכבים הנגנבים ביותר, קודן הוא השקעה חכמה. ראיתי לא מעט רכבים שניצלו הודות למערכת הזו.</li>

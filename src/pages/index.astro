@@ -10,13 +10,13 @@ const trust = [
   { num: '+15', label: 'שנות ניסיון' },
   { num: '24/7', label: 'זמינות מלאה' },
   { num: 'ארצי', label: 'פריסה בכל הארץ' },
-  { num: '4.9★', label: 'דירוג לקוחות' },
+  { num: '5★', label: 'דירוג לקוחות' },
 ];
 
 const services = [
   { t: 'פורץ רכבים', d: 'ננעלת מחוץ לרכב? אנחנו מגיעים למיקום המדויק שלך ומחלצים אותך מיידית!', href: '/פורץ-רכבים/', icon: 'car' },
   { t: 'שכפול מפתחות לרכב', d: 'איבדת מפתח לרכב? לא נורא. אנחנו יודעים לשכפל כל מפתח לרכב.', href: '/שכפול-מפתחות-לרכב/', icon: 'key' },
-  { t: 'שכפול שלט לרכב', d: 'לא משנה איזה רכב יש לך - אנחנו נוכל לשכפל לו מפתח ושלט.', href: '/קידוד-שלט-לרכב/', icon: 'remote' },
+  { t: 'התקנת קודן לרכב', d: 'התקנת קודן (אימובילייזר) לרכב - מערכת מיגון מתקדמת להגנה מפני גניבה.', href: '/התקנת-קודן-לרכב/', icon: 'shield' },
   { t: 'פורץ מנעולים', d: 'המומחיות המרכזית שלנו: לפרוץ כל מנעול, לא משנה כמה הוא מאובטח!', href: '/פורץ-דלתות/', icon: 'lock' },
   { t: 'שחזור מפתחות לרכב', d: 'אם איבדתם את כל המפתחות לרכב - אנחנו נשחזר לכם אותו מאפס!', href: '/שחזור-מפתח-לרכב/', icon: 'keys' },
   { t: 'התקנת מנעול', d: 'התקנת כל סוגי המנעולים, כולל מנעולים חכמים ומנעולי רב בריח.', href: '/מנעול-חכם-לדלת-רב-בריח/', icon: 'shield' },
@@ -67,7 +67,7 @@ const cities = [
 
 const pricing = [
   ['פריצת רכב', '₪300-450'], ['פריצת בית', '₪300-450'], ['שחזור מפתח לרכב', '₪600-1500'],
-  ['שכפול מפתח לרכב', '₪300-600'], ['קידוד שלט לרכב', '₪200-450'], ['תיקון צילינדר', '₪250-450'],
+  ['שכפול מפתח לרכב', '₪150-1,250'], ['קידוד שלט לרכב', '₪200-450'], ['תיקון צילינדר', '₪240-630'],
   ['תיקון דלתות', '₪550-1500'],
 ];
 
@@ -92,7 +92,7 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
     <div class="container hero__inner">
       <div class="hero__box">
         <span class="hero__badge"><span class="hero__badge-dot"></span> שירות בכל הארץ · זמינים 24/7</span>
-        <h1>צריכים מנעולן לרכב או לבית?<br /><span class="hl">השאירו פרטים ונחזור אליכם מיד!</span></h1>
+        <h1>קי פור מי - צריכים מנעולן לרכב או לבית?<br /><span class="hl">השאירו פרטים ונחזור אליכם מיד!</span></h1>
         <LeadForm variant="grid" />
         <p class="hero__altcta">או חייגו עכשיו: <a href={`tel:${SITE.phoneMobileIntl}`}>{SITE.phoneMobile}</a> · <span class="stars">★★★★★</span> מאות לקוחות מרוצים</p>
       </div>
@@ -112,7 +112,7 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
       <div class="section-head reveal">
         <span class="eyebrow">השירותים שלנו</span>
         <h2>פתרון מקצועי לכל צורך מנעולני</h2>
-        <p>מנעולנות רכב ובית תחת קורת גג אחת - צוות מיומן, ציוד חדיש ומענה מהיר בכל שעה.</p>
+        <p>שירותי מנעולן רכב ומנעולן בית תחת קורת גג אחת - צוות מיומן, ציוד חדיש ומענה מהיר בכל שעה.</p>
       </div>
       <div class="cards">
         {services.map((s) => (
@@ -155,7 +155,7 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
       <div class="split__body reveal">
         <span class="eyebrow">מנעולנות רכב</span>
         <h2>מתמחים בכל סוגי העבודות כולל מנעולנות רכב</h2>
-        <p>בין ההתמחויות של קי פור מי אפשר למצוא לא מעט עבודות בתחום מנעולנות הרכב. אם אתם צריכים לשחזר מפתח לרכב, לקודד או לשכפל מפתח חדש - זה משהו שאנחנו יכולים לעזור איתו. בנוסף, נוכל להגיע עד אליכם ולבצע את העבודה במקום.</p>
+        <p>בין ההתמחויות המרכזיות של קי פור מי תמצאו שירותי מנעולן רכב מלאים. כמנעולן רכב מנוסה, אם אתם צריכים לשחזר מפתח לרכב, לקודד או לשכפל מפתח חדש - זה משהו שאנחנו עושים מדי יום. בנוסף, נוכל להגיע עד אליכם ולבצע את העבודה במקום.</p>
         <div class="quote-card">
           <span class="quote-card__mark">❝</span>
           <p>זה לא המעביד שמשלם לעובד, אלא הצרכן.</p>
@@ -202,7 +202,7 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
         <div class="split__media"><img src="/wp-content/uploads/2024/07/Rectangle-11.webp" alt="מנעולן רכב של קי פור מי" width="500" height="360" loading="lazy" /></div>
         <div class="split__body">
           <h2>מי אנחנו?</h2>
-          <p>אנחנו קי פור מי - מנעולן מורשה שעובד בפריסה ארצית. אנחנו עובדים רק עם בעלי המקצוע המקצועיים והאמינים ביותר, כדי לספק לכם הלקוחות את השירות הטוב ביותר שאפשר. מנעולן עם שנים רבות של ניסיון במגוון עבודות רחב - ואנחנו יודעים בדיוק מה אנחנו עושים.</p>
+          <p>אנחנו קי פור מי - מנעולן רכב ובית מורשה שעובד בפריסה ארצית. אנחנו עובדים רק עם בעלי המקצוע המקצועיים והאמינים ביותר, כדי לספק לכם הלקוחות את השירות הטוב ביותר שאפשר. מנעולן רכב עם שנים רבות של ניסיון במגוון עבודות רחב - ואנחנו יודעים בדיוק מה אנחנו עושים.</p>
         </div>
       </div>
     </div>
@@ -219,7 +219,7 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
           {cities.map((c) => <a href={c.href} class="chip chip--sm">{c.t}</a>)}
         </div>
         <div class="hero__cta" style="margin-top:24px">
-          <a href={`tel:${SITE.phoneMobileIntl}`} class="btn btn--primary">להזמנת מנעולן</a>
+          <a href={`tel:${SITE.phoneMobileIntl}`} class="btn btn--urgent">להזמנת מנעולן</a>
         </div>
       </div>
       <div class="split__media reveal"><img src="/wp-content/uploads/2024/07/hand.webp" alt="מפת שירות בפריסה ארצית" width="401" height="389" loading="lazy" /></div>
@@ -238,15 +238,6 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
     </div>
   </section>
 
-  <!-- ============ REVIEWS CTA ============ -->
-  <section class="section reviews section--soft">
-    <div class="container reviews__inner reveal">
-      <div class="reviews__stars stars">★★★★★</div>
-      <h2>לקוחות ממליצים על קי פור מי</h2>
-      <p>מאות לקוחות מרוצים בכל הארץ. אמינות, מקצועיות ומחירים הוגנים - זה מה שמייחד אותנו.</p>
-      <a href="/לקוחות-ממליצים/" class="btn btn--navy btn--lg">לקריאת ההמלצות</a>
-    </div>
-  </section>
 </BaseLayout>
 
 <style>
@@ -320,11 +311,6 @@ const homeDesc = 'קי פור מי חברה עם מוניטין רב המספק�
   .pricing tbody tr:nth-child(even) { background: var(--bg-soft); }
   .pricing__amount { font-weight: 700; color: var(--green-700); font-family: var(--h-font); }
 
-  /* REVIEWS */
-  .reviews__inner { text-align: center; max-width: 680px; margin-inline: auto; }
-  .reviews__stars { font-size: 1.8rem; margin-bottom: 12px; }
-  .reviews h2 { margin-bottom: 12px; }
-  .reviews p { color: var(--ink-soft); font-size: 1.08rem; margin-bottom: 24px; }
 
   @media (max-width: 980px) {
     .hero { min-height: 0; }

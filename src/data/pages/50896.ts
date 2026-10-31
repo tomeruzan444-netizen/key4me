@@ -30,6 +30,15 @@ export const page: PageData = {
 
 
 <p>היי, כאן תום מחברת קי פור מי. אם הגעתם לפה אתם בטח הלכתם לאיבוד עם כל המחירים בשוק. בדיוק בשביל זה הכנו עבורכם את המחירון שכפול מפתחות לרכב הכי מפורט ומעמיק בארץ. המחירון כולל את המחיר המדויק עד לרמת יצרן הרכב, דגם הרכב שנתון ואפילו אם אתם צריכים מפתח רגיל, מפתח עם שלט או בכלל שלט חכם.</p>
+<p>השאלה שהכי הרבה שואלים אותנו היא כמה עולה מפתח חדש לרכב - והתשובה הכי מדויקת היא שזה תלוי בדגם, בשנתון ובסוג המפתח. עלות שכפול מפתח לרכב יכולה לנוע בין כמה עשרות שקלים למפתח מכני פשוט ועד כמה אלפי שקלים לשלט חכם ברכב יוקרה. באותה מידה, גם כשהשאלה היא כמה עולה לשכפל שלט לרכב או כמה עולה שכפול מפתח ושלט לרכב יחד, התשובה תלויה באותם משתנים - ולכן ריכזנו עבורכם את כל המחירים המדויקים לפי יצרן ודגם בטבלאות שלמטה.</p>
+<div class="price-search" data-price-search>
+  <label class="price-search__label" for="price-search-input">חיפוש מהיר לפי יצרן או דגם</label>
+  <div class="price-search__box">
+    <svg class="price-search__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"></circle><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+    <input id="price-search-input" type="search" placeholder="לדוגמה: קורולה, יונדאי, מפתח חכם..." autocomplete="off" aria-label="חיפוש יצרן או דגם למחיר שכפול מפתח">
+  </div>
+  <p class="price-search__empty" data-price-search-empty hidden>לא מצאנו התאמה. נסו שם יצרן או דגם אחר, או התקשרו אלינו ישירות ל-03-556-0638 ונבדוק עבורכם.</p>
+</div>
 <h2>לחצו על יצרן הרכב שלכם וגלו מחירון</h2>
 <h2>מחירון שכפול מפתחות לרכב טויוטה</h2>
 <p>&nbsp;</p>
@@ -132,6 +141,7 @@ export const page: PageData = {
 </table>
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב יונדאי</h2>
+<p>כמה עולה לשכפל מפתח לרכב יונדאי? המחיר משתנה לפי הדגם והשנתון - מפתח רגיל אצלנו מתחיל מ-350 ש"ח, ושלט חכם יכול להגיע עד כ-1,050 ש"ח בדגמים החדשים. הפירוט המלא לכל דגם ושנתון בטבלה שלהלן.</p>
 <h3></h3>
 <table>
 <thead>
@@ -510,364 +520,364 @@ export const page: PageData = {
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב שברולט</h2>
 <p>&nbsp;</p>
-<table data-sourcepos="3:1-14:61">
+<table>
 <tbody>
-<tr data-sourcepos="3:1-3:50">
-<th data-sourcepos="3:1-3:5">דגם</th>
-<th data-sourcepos="3:7-3:13">שנתון</th>
-<th data-sourcepos="3:15-3:25">מפתח רגיל</th>
-<th data-sourcepos="3:27-3:38">מפתח + שלט</th>
-<th data-sourcepos="3:40-3:48">שלט חכם</th>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
 </tr>
-<tr data-sourcepos="5:1-5:58">
-<td data-sourcepos="5:1-5:14">שברולט ספארק</td>
-<td data-sourcepos="5:16-5:26">2016-2024</td>
-<td data-sourcepos="5:28-5:36">350 ש&quot;ח</td>
-<td data-sourcepos="5:38-5:46">450 ש&quot;ח</td>
-<td data-sourcepos="5:48-5:56">750 ש&quot;ח</td>
+<tr>
+<td>שברולט ספארק</td>
+<td>2016-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>750 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="6:1-6:58">
-<td data-sourcepos="6:1-6:14">שברולט אוואו</td>
-<td data-sourcepos="6:16-6:26">2012-2018</td>
-<td data-sourcepos="6:28-6:36">350 ש&quot;ח</td>
-<td data-sourcepos="6:38-6:46">450 ש&quot;ח</td>
-<td data-sourcepos="6:48-6:56">700 ש&quot;ח</td>
+<tr>
+<td>שברולט אוואו</td>
+<td>2012-2018</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>700 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="7:1-7:57">
-<td data-sourcepos="7:1-7:13">שברולט קרוז</td>
-<td data-sourcepos="7:15-7:25">2010-2016</td>
-<td data-sourcepos="7:27-7:35">350 ש&quot;ח</td>
-<td data-sourcepos="7:37-7:45">450 ש&quot;ח</td>
-<td data-sourcepos="7:47-7:55">800 ש&quot;ח</td>
+<tr>
+<td>שברולט קרוז</td>
+<td>2010-2016</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>800 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="8:1-8:59">
-<td data-sourcepos="8:1-8:15">שברולט מאליבו</td>
-<td data-sourcepos="8:17-8:27">2013-2024</td>
-<td data-sourcepos="8:29-8:37">350 ש&quot;ח</td>
-<td data-sourcepos="8:39-8:47">450 ש&quot;ח</td>
-<td data-sourcepos="8:49-8:57">900 ש&quot;ח</td>
+<tr>
+<td>שברולט מאליבו</td>
+<td>2013-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>900 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="9:1-9:60">
-<td data-sourcepos="9:1-9:15">שברולט אימפלה</td>
-<td data-sourcepos="9:17-9:27">2014-2020</td>
-<td data-sourcepos="9:29-9:37">350 ש&quot;ח</td>
-<td data-sourcepos="9:39-9:47">450 ש&quot;ח</td>
-<td data-sourcepos="9:49-9:58">1000 ש&quot;ח</td>
+<tr>
+<td>שברולט אימפלה</td>
+<td>2014-2020</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1000 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="10:1-10:58">
-<td data-sourcepos="10:1-10:14">שברולט טראקס</td>
-<td data-sourcepos="10:16-10:26">2013-2024</td>
-<td data-sourcepos="10:28-10:36">350 ש&quot;ח</td>
-<td data-sourcepos="10:38-10:46">450 ש&quot;ח</td>
-<td data-sourcepos="10:48-10:56">850 ש&quot;ח</td>
+<tr>
+<td>שברולט טראקס</td>
+<td>2013-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>850 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="11:1-11:62">
-<td data-sourcepos="11:1-11:18">שברולט אקווינוקס</td>
-<td data-sourcepos="11:20-11:30">2018-2024</td>
-<td data-sourcepos="11:32-11:40">350 ש&quot;ח</td>
-<td data-sourcepos="11:42-11:50">450 ש&quot;ח</td>
-<td data-sourcepos="11:52-11:60">950 ש&quot;ח</td>
+<tr>
+<td>שברולט אקווינוקס</td>
+<td>2018-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>950 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="12:1-12:53">
-<td data-sourcepos="12:1-12:20">שברולט טריילבלייזר</td>
-<td data-sourcepos="12:22-12:32">2021-2024</td>
-<td data-sourcepos="12:34-12:36">-</td>
-<td data-sourcepos="12:38-12:40">-</td>
-<td data-sourcepos="12:42-12:51">1100 ש&quot;ח</td>
+<tr>
+<td>שברולט טריילבלייזר</td>
+<td>2021-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1100 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="13:1-13:61">
-<td data-sourcepos="13:1-13:16">שברולט סילברדו</td>
-<td data-sourcepos="13:18-13:28">2014-2024</td>
-<td data-sourcepos="13:30-13:38">350 ש&quot;ח</td>
-<td data-sourcepos="13:40-13:48">450 ש&quot;ח</td>
-<td data-sourcepos="13:50-13:59">1200 ש&quot;ח</td>
+<tr>
+<td>שברולט סילברדו</td>
+<td>2014-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1200 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="14:1-14:61">
-<td data-sourcepos="14:1-14:16">שברולט קולורדו</td>
-<td data-sourcepos="14:18-14:28">2015-2024</td>
-<td data-sourcepos="14:30-14:38">350 ש&quot;ח</td>
-<td data-sourcepos="14:40-14:48">450 ש&quot;ח</td>
-<td data-sourcepos="14:50-14:59">1100 ש&quot;ח</td>
+<tr>
+<td>שברולט קולורדו</td>
+<td>2015-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1100 ש&quot;ח</td>
 </tr>
 </tbody>
 </table>
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב פולקסוואגן</h2>
 <p>&nbsp;</p>
-<table data-sourcepos="3:1-13:64">
+<table>
 <tbody>
-<tr data-sourcepos="3:1-3:50">
-<th data-sourcepos="3:1-3:5">דגם</th>
-<th data-sourcepos="3:7-3:13">שנתון</th>
-<th data-sourcepos="3:15-3:25">מפתח רגיל</th>
-<th data-sourcepos="3:27-3:38">מפתח + שלט</th>
-<th data-sourcepos="3:40-3:48">שלט חכם</th>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
 </tr>
-<tr data-sourcepos="5:1-5:61">
-<td data-sourcepos="5:1-5:17">פולקסוואגן פולו</td>
-<td data-sourcepos="5:19-5:29">2010-2024</td>
-<td data-sourcepos="5:31-5:39">350 ש&quot;ח</td>
-<td data-sourcepos="5:41-5:49">450 ש&quot;ח</td>
-<td data-sourcepos="5:51-5:59">800 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן פולו</td>
+<td>2010-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>800 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="6:1-6:61">
-<td data-sourcepos="6:1-6:17">פולקסוואגן גולף</td>
-<td data-sourcepos="6:19-6:29">2013-2024</td>
-<td data-sourcepos="6:31-6:39">350 ש&quot;ח</td>
-<td data-sourcepos="6:41-6:49">450 ש&quot;ח</td>
-<td data-sourcepos="6:51-6:59">900 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן גולף</td>
+<td>2013-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>900 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="7:1-7:61">
-<td data-sourcepos="7:1-7:17">פולקסוואגן ג'טה</td>
-<td data-sourcepos="7:19-7:29">2011-2018</td>
-<td data-sourcepos="7:31-7:39">350 ש&quot;ח</td>
-<td data-sourcepos="7:41-7:49">450 ש&quot;ח</td>
-<td data-sourcepos="7:51-7:59">850 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן ג'טה</td>
+<td>2011-2018</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>850 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="8:1-8:63">
-<td data-sourcepos="8:1-8:18">פולקסוואגן פאסאט</td>
-<td data-sourcepos="8:20-8:30">2015-2024</td>
-<td data-sourcepos="8:32-8:40">350 ש&quot;ח</td>
-<td data-sourcepos="8:42-8:50">450 ש&quot;ח</td>
-<td data-sourcepos="8:52-8:61">1000 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן פאסאט</td>
+<td>2015-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1000 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="9:1-9:63">
-<td data-sourcepos="9:1-9:19">פולקסוואגן טיגואן</td>
-<td data-sourcepos="9:21-9:31">2016-2024</td>
-<td data-sourcepos="9:33-9:41">350 ש&quot;ח</td>
-<td data-sourcepos="9:43-9:51">450 ש&quot;ח</td>
-<td data-sourcepos="9:53-9:61">950 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן טיגואן</td>
+<td>2016-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>950 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="10:1-10:63">
-<td data-sourcepos="10:1-10:18">פולקסוואגן טוארג</td>
-<td data-sourcepos="10:20-10:30">2011-2018</td>
-<td data-sourcepos="10:32-10:40">350 ש&quot;ח</td>
-<td data-sourcepos="10:42-10:50">450 ש&quot;ח</td>
-<td data-sourcepos="10:52-10:61">1100 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן טוארג</td>
+<td>2011-2018</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1100 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="11:1-11:61">
-<td data-sourcepos="11:1-11:17">פולקסוואגן קאדי</td>
-<td data-sourcepos="11:19-11:29">2016-2024</td>
-<td data-sourcepos="11:31-11:39">350 ש&quot;ח</td>
-<td data-sourcepos="11:41-11:49">450 ש&quot;ח</td>
-<td data-sourcepos="11:51-11:59">850 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן קאדי</td>
+<td>2016-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>850 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="12:1-12:66">
-<td data-sourcepos="12:1-12:22">פולקסוואגן טרנספורטר</td>
-<td data-sourcepos="12:24-12:34">2015-2024</td>
-<td data-sourcepos="12:36-12:44">350 ש&quot;ח</td>
-<td data-sourcepos="12:46-12:54">450 ש&quot;ח</td>
-<td data-sourcepos="12:56-12:64">900 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן טרנספורטר</td>
+<td>2015-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>900 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="13:1-13:64">
-<td data-sourcepos="13:1-13:19">פולקסוואגן אמארוק</td>
-<td data-sourcepos="13:21-13:31">2010-2024</td>
-<td data-sourcepos="13:33-13:41">350 ש&quot;ח</td>
-<td data-sourcepos="13:43-13:51">450 ש&quot;ח</td>
-<td data-sourcepos="13:53-13:62">1000 ש&quot;ח</td>
+<tr>
+<td>פולקסוואגן אמארוק</td>
+<td>2010-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1000 ש&quot;ח</td>
 </tr>
 </tbody>
 </table>
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב מיצובישי</h2>
 <p>&nbsp;</p>
-<table data-sourcepos="3:1-12:61">
+<table>
 <tbody>
-<tr data-sourcepos="3:1-3:50">
-<th data-sourcepos="3:1-3:5">דגם</th>
-<th data-sourcepos="3:7-3:13">שנתון</th>
-<th data-sourcepos="3:15-3:25">מפתח רגיל</th>
-<th data-sourcepos="3:27-3:38">מפתח + שלט</th>
-<th data-sourcepos="3:40-3:48">שלט חכם</th>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
 </tr>
-<tr data-sourcepos="5:1-5:65">
-<td data-sourcepos="5:1-5:21">מיצובישי ספייס סטאר</td>
-<td data-sourcepos="5:23-5:33">2014-2024</td>
-<td data-sourcepos="5:35-5:43">350 ש&quot;ח</td>
-<td data-sourcepos="5:45-5:53">450 ש&quot;ח</td>
-<td data-sourcepos="5:55-5:63">750 ש&quot;ח</td>
+<tr>
+<td>מיצובישי ספייס סטאר</td>
+<td>2014-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>750 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="6:1-6:61">
-<td data-sourcepos="6:1-6:17">מיצובישי אטראז'</td>
-<td data-sourcepos="6:19-6:29">2013-2024</td>
-<td data-sourcepos="6:31-6:39">350 ש&quot;ח</td>
-<td data-sourcepos="6:41-6:49">450 ש&quot;ח</td>
-<td data-sourcepos="6:51-6:59">750 ש&quot;ח</td>
+<tr>
+<td>מיצובישי אטראז'</td>
+<td>2013-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>750 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="7:1-7:59">
-<td data-sourcepos="7:1-7:15">מיצובישי לנסר</td>
-<td data-sourcepos="7:17-7:27">2008-2017</td>
-<td data-sourcepos="7:29-7:37">350 ש&quot;ח</td>
-<td data-sourcepos="7:39-7:47">450 ש&quot;ח</td>
-<td data-sourcepos="7:49-7:57">800 ש&quot;ח</td>
+<tr>
+<td>מיצובישי לנסר</td>
+<td>2008-2017</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>800 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="8:1-8:58">
-<td data-sourcepos="8:1-8:14">מיצובישי ASX</td>
-<td data-sourcepos="8:16-8:26">2010-2024</td>
-<td data-sourcepos="8:28-8:36">350 ש&quot;ח</td>
-<td data-sourcepos="8:38-8:46">450 ש&quot;ח</td>
-<td data-sourcepos="8:48-8:56">850 ש&quot;ח</td>
+<tr>
+<td>מיצובישי ASX</td>
+<td>2010-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>850 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="9:1-9:63">
-<td data-sourcepos="9:1-9:19">מיצובישי אאוטלנדר</td>
-<td data-sourcepos="9:21-9:31">2013-2024</td>
-<td data-sourcepos="9:33-9:41">350 ש&quot;ח</td>
-<td data-sourcepos="9:43-9:51">450 ש&quot;ח</td>
-<td data-sourcepos="9:53-9:61">900 ש&quot;ח</td>
+<tr>
+<td>מיצובישי אאוטלנדר</td>
+<td>2013-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>900 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="10:1-10:62">
-<td data-sourcepos="10:1-10:17">מיצובישי פאג'רו</td>
-<td data-sourcepos="10:19-10:29">2006-2021</td>
-<td data-sourcepos="10:31-10:39">350 ש&quot;ח</td>
-<td data-sourcepos="10:41-10:49">450 ש&quot;ח</td>
-<td data-sourcepos="10:51-10:60">1000 ש&quot;ח</td>
+<tr>
+<td>מיצובישי פאג'רו</td>
+<td>2006-2021</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1000 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="11:1-11:61">
-<td data-sourcepos="11:1-11:17">מיצובישי טריטון</td>
-<td data-sourcepos="11:19-11:29">2015-2024</td>
-<td data-sourcepos="11:31-11:39">350 ש&quot;ח</td>
-<td data-sourcepos="11:41-11:49">450 ש&quot;ח</td>
-<td data-sourcepos="11:51-11:59">950 ש&quot;ח</td>
+<tr>
+<td>מיצובישי טריטון</td>
+<td>2015-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>950 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="12:1-12:61">
-<td data-sourcepos="12:1-12:16">מיצובישי שוגון</td>
-<td data-sourcepos="12:18-12:28">2006-2020</td>
-<td data-sourcepos="12:30-12:38">350 ש&quot;ח</td>
-<td data-sourcepos="12:40-12:48">450 ש&quot;ח</td>
-<td data-sourcepos="12:50-12:59">1100 ש&quot;ח</td>
+<tr>
+<td>מיצובישי שוגון</td>
+<td>2006-2020</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1100 ש&quot;ח</td>
 </tr>
 </tbody>
 </table>
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב מרצדס</h2>
 <p>&nbsp;</p>
-<table data-sourcepos="3:1-13:44">
+<table>
 <tbody>
-<tr data-sourcepos="5:1-5:47">
-<td data-sourcepos="5:1-5:14">מרצדס A קלאס</td>
-<td data-sourcepos="5:16-5:26">2018-2024</td>
-<td data-sourcepos="5:28-5:30">-</td>
-<td data-sourcepos="5:32-5:34">-</td>
-<td data-sourcepos="5:36-5:45">1200 ש&quot;ח</td>
+<tr>
+<td>מרצדס A קלאס</td>
+<td>2018-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1200 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="6:1-6:47">
-<td data-sourcepos="6:1-6:14">מרצדס B קלאס</td>
-<td data-sourcepos="6:16-6:26">2015-2024</td>
-<td data-sourcepos="6:28-6:30">-</td>
-<td data-sourcepos="6:32-6:34">-</td>
-<td data-sourcepos="6:36-6:45">1100 ש&quot;ח</td>
+<tr>
+<td>מרצדס B קלאס</td>
+<td>2015-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1100 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="7:1-7:47">
-<td data-sourcepos="7:1-7:14">מרצדס C קלאס</td>
-<td data-sourcepos="7:16-7:26">2014-2024</td>
-<td data-sourcepos="7:28-7:30">-</td>
-<td data-sourcepos="7:32-7:34">-</td>
-<td data-sourcepos="7:36-7:45">1300 ש&quot;ח</td>
+<tr>
+<td>מרצדס C קלאס</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1300 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="8:1-8:47">
-<td data-sourcepos="8:1-8:14">מרצדס E קלאס</td>
-<td data-sourcepos="8:16-8:26">2016-2024</td>
-<td data-sourcepos="8:28-8:30">-</td>
-<td data-sourcepos="8:32-8:34">-</td>
-<td data-sourcepos="8:36-8:45">1400 ש&quot;ח</td>
+<tr>
+<td>מרצדס E קלאס</td>
+<td>2016-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1400 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="9:1-9:47">
-<td data-sourcepos="9:1-9:14">מרצדס S קלאס</td>
-<td data-sourcepos="9:16-9:26">2014-2024</td>
-<td data-sourcepos="9:28-9:30">-</td>
-<td data-sourcepos="9:32-9:34">-</td>
-<td data-sourcepos="9:36-9:45">1600 ש&quot;ח</td>
+<tr>
+<td>מרצדס S קלאס</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1600 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="10:1-10:44">
-<td data-sourcepos="10:1-10:11">מרצדס GLA</td>
-<td data-sourcepos="10:13-10:23">2014-2024</td>
-<td data-sourcepos="10:25-10:27">-</td>
-<td data-sourcepos="10:29-10:31">-</td>
-<td data-sourcepos="10:33-10:42">1100 ש&quot;ח</td>
+<tr>
+<td>מרצדס GLA</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1100 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="11:1-11:44">
-<td data-sourcepos="11:1-11:11">מרצדס GLC</td>
-<td data-sourcepos="11:13-11:23">2015-2024</td>
-<td data-sourcepos="11:25-11:27">-</td>
-<td data-sourcepos="11:29-11:31">-</td>
-<td data-sourcepos="11:33-11:42">1300 ש&quot;ח</td>
+<tr>
+<td>מרצדס GLC</td>
+<td>2015-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1300 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="12:1-12:44">
-<td data-sourcepos="12:1-12:11">מרצדס GLE</td>
-<td data-sourcepos="12:13-12:23">2015-2024</td>
-<td data-sourcepos="12:25-12:27">-</td>
-<td data-sourcepos="12:29-12:31">-</td>
-<td data-sourcepos="12:33-12:42">1400 ש&quot;ח</td>
+<tr>
+<td>מרצדס GLE</td>
+<td>2015-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1400 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="13:1-13:44">
-<td data-sourcepos="13:1-13:11">מרצדס GLS</td>
-<td data-sourcepos="13:13-13:23">2016-2024</td>
-<td data-sourcepos="13:25-13:27">-</td>
-<td data-sourcepos="13:29-13:31">-</td>
-<td data-sourcepos="13:33-13:42">1600 ש&quot;ח</td>
+<tr>
+<td>מרצדס GLS</td>
+<td>2016-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1600 ש&quot;ח</td>
 </tr>
 </tbody>
 </table>
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב סקודה</h2>
 <p>&nbsp;</p>
-<table data-sourcepos="3:1-11:58">
+<table>
 <tbody>
-<tr data-sourcepos="3:1-3:50">
-<th data-sourcepos="3:1-3:5">דגם</th>
-<th data-sourcepos="3:7-3:13">שנתון</th>
-<th data-sourcepos="3:15-3:25">מפתח רגיל</th>
-<th data-sourcepos="3:27-3:38">מפתח + שלט</th>
-<th data-sourcepos="3:40-3:48">שלט חכם</th>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
 </tr>
-<tr data-sourcepos="5:1-5:57">
-<td data-sourcepos="5:1-5:13">סקודה פאביה</td>
-<td data-sourcepos="5:15-5:25">2015-2024</td>
-<td data-sourcepos="5:27-5:35">350 ש&quot;ח</td>
-<td data-sourcepos="5:37-5:45">450 ש&quot;ח</td>
-<td data-sourcepos="5:47-5:55">800 ש&quot;ח</td>
+<tr>
+<td>סקודה פאביה</td>
+<td>2015-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>800 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="6:1-6:59">
-<td data-sourcepos="6:1-6:15">סקודה אוקטביה</td>
-<td data-sourcepos="6:17-6:27">2013-2024</td>
-<td data-sourcepos="6:29-6:37">350 ש&quot;ח</td>
-<td data-sourcepos="6:39-6:47">450 ש&quot;ח</td>
-<td data-sourcepos="6:49-6:57">900 ש&quot;ח</td>
+<tr>
+<td>סקודה אוקטביה</td>
+<td>2013-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>900 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="7:1-7:58">
-<td data-sourcepos="7:1-7:13">סקודה סופרב</td>
-<td data-sourcepos="7:15-7:25">2015-2024</td>
-<td data-sourcepos="7:27-7:35">350 ש&quot;ח</td>
-<td data-sourcepos="7:37-7:45">450 ש&quot;ח</td>
-<td data-sourcepos="7:47-7:56">1000 ש&quot;ח</td>
+<tr>
+<td>סקודה סופרב</td>
+<td>2015-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1000 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="8:1-8:57">
-<td data-sourcepos="8:1-8:13">סקודה ראפיד</td>
-<td data-sourcepos="8:15-8:25">2012-2019</td>
-<td data-sourcepos="8:27-8:35">350 ש&quot;ח</td>
-<td data-sourcepos="8:37-8:45">450 ש&quot;ח</td>
-<td data-sourcepos="8:47-8:55">850 ש&quot;ח</td>
+<tr>
+<td>סקודה ראפיד</td>
+<td>2012-2019</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>850 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="9:1-9:57">
-<td data-sourcepos="9:1-9:13">סקודה קארוק</td>
-<td data-sourcepos="9:15-9:25">2017-2024</td>
-<td data-sourcepos="9:27-9:35">350 ש&quot;ח</td>
-<td data-sourcepos="9:37-9:45">450 ש&quot;ח</td>
-<td data-sourcepos="9:47-9:55">950 ש&quot;ח</td>
+<tr>
+<td>סקודה קארוק</td>
+<td>2017-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>950 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="10:1-10:59">
-<td data-sourcepos="10:1-10:14">סקודה קודיאק</td>
-<td data-sourcepos="10:16-10:26">2016-2024</td>
-<td data-sourcepos="10:28-10:36">350 ש&quot;ח</td>
-<td data-sourcepos="10:38-10:46">450 ש&quot;ח</td>
-<td data-sourcepos="10:48-10:57">1000 ש&quot;ח</td>
+<tr>
+<td>סקודה קודיאק</td>
+<td>2016-2024</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>1000 ש&quot;ח</td>
 </tr>
-<tr data-sourcepos="11:1-11:58">
-<td data-sourcepos="11:1-11:14">סקודה סיטיגו</td>
-<td data-sourcepos="11:16-11:26">2011-2020</td>
-<td data-sourcepos="11:28-11:36">350 ש&quot;ח</td>
-<td data-sourcepos="11:38-11:46">450 ש&quot;ח</td>
-<td data-sourcepos="11:48-11:56">750 ש&quot;ח</td>
+<tr>
+<td>סקודה סיטיגו</td>
+<td>2011-2020</td>
+<td>350 ש&quot;ח</td>
+<td>450 ש&quot;ח</td>
+<td>750 ש&quot;ח</td>
 </tr>
 </tbody>
 </table>
@@ -1015,384 +1025,990 @@ export const page: PageData = {
 </table>
 <h2></h2>
 <h2>מחירון שכפול מפתחות לרכב ניסאן</h2>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנתון</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח רגיל</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שלט חכם</th>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיקרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">320 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 ₪</td>
+<tr>
+<td>מיקרה</td>
+<td>2014-2020</td>
+<td>320 ₪</td>
+<td>450 ₪</td>
+<td>800 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיקרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">850 ₪</td>
+<tr>
+<td>מיקרה</td>
+<td>2021-2024</td>
+<td>-</td>
+<td>-</td>
+<td>850 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">נוט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">320 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">420 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 ₪</td>
+<tr>
+<td>נוט</td>
+<td>2014-2019</td>
+<td>320 ₪</td>
+<td>420 ₪</td>
+<td>800 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ג'וק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">850 ₪</td>
+<tr>
+<td>ג'וק</td>
+<td>2014-2019</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>850 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ג'וק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>ג'וק</td>
+<td>2020-2024</td>
+<td>-</td>
+<td>-</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קשקאי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">880 ₪</td>
+<tr>
+<td>קשקאי</td>
+<td>2014-2020</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>880 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קשקאי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">950 ₪</td>
+<tr>
+<td>קשקאי</td>
+<td>2021-2024</td>
+<td>-</td>
+<td>-</td>
+<td>950 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אקס-טרייל</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2021</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>אקס-טרייל</td>
+<td>2014-2021</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אקס-טרייל</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2022-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">990 ₪</td>
+<tr>
+<td>אקס-טרייל</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>-</td>
+<td>990 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">נוארה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">890 ₪</td>
+<tr>
+<td>נוארה</td>
+<td>2014-2020</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>890 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">נוארה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">950 ₪</td>
+<tr>
+<td>נוארה</td>
+<td>2021-2024</td>
+<td>-</td>
+<td>-</td>
+<td>950 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ליף</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2017</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>ליף</td>
+<td>2014-2017</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ליף</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">980 ₪</td>
+<tr>
+<td>ליף</td>
+<td>2018-2024</td>
+<td>-</td>
+<td>-</td>
+<td>980 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פת'פיינדר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2021</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">950 ₪</td>
+<tr>
+<td>פת'פיינדר</td>
+<td>2014-2021</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>950 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פת'פיינדר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2022-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1050 ₪</td>
+<tr>
+<td>פת'פיינדר</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1050 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מוראנו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2022</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">990 ₪</td>
+<tr>
+<td>מוראנו</td>
+<td>2014-2022</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>990 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קיקס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">880 ₪</td>
+<tr>
+<td>קיקס</td>
+<td>2017-2024</td>
+<td>-</td>
+<td>-</td>
+<td>880 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">רוג</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>רוג</td>
+<td>2014-2020</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">רוג</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">980 ₪</td>
+<tr>
+<td>רוג</td>
+<td>2021-2024</td>
+<td>-</td>
+<td>-</td>
+<td>980 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אלטימה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2022</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">890 ₪</td>
+<tr>
+<td>אלטימה</td>
+<td>2014-2022</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>890 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סנטרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">320 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">420 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">850 ₪</td>
+<tr>
+<td>סנטרה</td>
+<td>2014-2019</td>
+<td>320 ₪</td>
+<td>420 ₪</td>
+<td>850 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סנטרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>סנטרה</td>
+<td>2020-2024</td>
+<td>-</td>
+<td>-</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מקסימה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2023</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">950 ₪</td>
+<tr>
+<td>מקסימה</td>
+<td>2014-2023</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>950 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ארמדה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1080 ₪</td>
+<tr>
+<td>ארמדה</td>
+<td>2014-2024</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>1080 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טיטאן</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1050 ₪</td>
+<tr>
+<td>טיטאן</td>
+<td>2014-2024</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>1050 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">370Z</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1020 ₪</td>
+<tr>
+<td>370Z</td>
+<td>2014-2020</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>1020 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">Z</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2023-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1150 ₪</td>
+<tr>
+<td>Z</td>
+<td>2023-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1150 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">GT-R</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1250 ₪</td>
+<tr>
+<td>GT-R</td>
+<td>2014-2024</td>
+<td>350 ₪</td>
+<td>450 ₪</td>
+<td>1250 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ארייה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2023-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">1100 ₪</td>
+<tr>
+<td>ארייה</td>
+<td>2023-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1100 ₪</td>
 </tr>
 </tbody>
 </table>
-<h2 class="text-2xl font-bold mt-1 text-text-100">מחירון שכפול מפתחות לרכב פיג'ו</h2>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנתון</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח רגיל</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שלט חכם</th>
+<h2>מחירון שכפול מפתחות לרכב פיג'ו</h2>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">108</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 ₪</td>
+<tr>
+<td>108</td>
+<td>2014-2020</td>
+<td>300 ₪</td>
+<td>450 ₪</td>
+<td>800 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">208</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 ₪</td>
+<tr>
+<td>208</td>
+<td>2014-2019</td>
+<td>300 ₪</td>
+<td>450 ₪</td>
+<td>800 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">208</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">850 ₪</td>
+<tr>
+<td>208</td>
+<td>2020-2024</td>
+<td>-</td>
+<td>-</td>
+<td>850 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">301</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">780 ₪</td>
+<tr>
+<td>301</td>
+<td>2014-2020</td>
+<td>300 ₪</td>
+<td>450 ₪</td>
+<td>780 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">308</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2021</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">320 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450  ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">820 ₪</td>
+<tr>
+<td>308</td>
+<td>2014-2021</td>
+<td>320 ₪</td>
+<td>450  ₪</td>
+<td>820 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">308</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2022-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">880 ₪</td>
+<tr>
+<td>308</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>-</td>
+<td>880 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">320 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450  ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">820 ₪</td>
+<tr>
+<td>2008</td>
+<td>2014-2019</td>
+<td>320 ₪</td>
+<td>450  ₪</td>
+<td>820 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">890 ₪</td>
+<tr>
+<td>2008</td>
+<td>2020-2024</td>
+<td>-</td>
+<td>-</td>
+<td>890 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">3008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2016</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">330 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">850 ₪</td>
+<tr>
+<td>3008</td>
+<td>2014-2016</td>
+<td>330 ₪</td>
+<td>450 ₪</td>
+<td>850 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">3008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017-2023</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">330 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>3008</td>
+<td>2017-2023</td>
+<td>330 ₪</td>
+<td>450 ₪</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">3008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">980 ₪</td>
+<tr>
+<td>3008</td>
+<td>2024</td>
+<td>-</td>
+<td>-</td>
+<td>980 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">5008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2017</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">330 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">880 ₪</td>
+<tr>
+<td>5008</td>
+<td>2014-2017</td>
+<td>330 ₪</td>
+<td>450 ₪</td>
+<td>880 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">5008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">950 ₪</td>
+<tr>
+<td>5008</td>
+<td>2018-2024</td>
+<td>-</td>
+<td>-</td>
+<td>950 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">508</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">330 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">890 ₪</td>
+<tr>
+<td>508</td>
+<td>2014-2018</td>
+<td>330 ₪</td>
+<td>450 ₪</td>
+<td>890 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">508</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2019-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">950 ₪</td>
+<tr>
+<td>508</td>
+<td>2019-2024</td>
+<td>-</td>
+<td>-</td>
+<td>950 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פרטנר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">420 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 ₪</td>
+<tr>
+<td>פרטנר</td>
+<td>2014-2018</td>
+<td>300 ₪</td>
+<td>420 ₪</td>
+<td>800 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פרטנר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2019-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">870 ₪</td>
+<tr>
+<td>פרטנר</td>
+<td>2019-2024</td>
+<td>-</td>
+<td>-</td>
+<td>870 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ריפטר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2019-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">-</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">880 ₪</td>
+<tr>
+<td>ריפטר</td>
+<td>2019-2024</td>
+<td>-</td>
+<td>-</td>
+<td>880 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טרוולר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">330 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">920 ₪</td>
+<tr>
+<td>טרוולר</td>
+<td>2017-2024</td>
+<td>330 ₪</td>
+<td>450 ₪</td>
+<td>920 ₪</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">בוקסר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2024</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">330 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">450 ₪</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">880 ₪</td>
+<tr>
+<td>בוקסר</td>
+<td>2014-2024</td>
+<td>330 ₪</td>
+<td>450 ₪</td>
+<td>880 ₪</td>
 </tr>
 </tbody>
 </table>
-<h2>אז לאיזה רכב אנחנו משכפלים מפתח?</h2>
-<p><img decoding="async" src="/wp-content/uploads/2024/02/צוות-KEY4ME.webp" alt="צוות קי פור מי" width="730" height="483" loading="lazy"></p>
-<figure><img width="300" height="200" decoding="async" src="/wp-content/uploads/2023/07/car-key-g344bd8947_1280-300x200-1.webp" alt="car-key-g344bd8947_1280-300x200" loading="lazy"></figure>
-<figure><img width="300" height="230" decoding="async" src="/wp-content/uploads/2023/07/D7_A9_D7_9B_D7_A4_D7_95_D7_9C-_D7_9E_D7_A8_D7_A6_D7_93_D7_A1-300x230-1.webp" alt="מפתח מרצדס" loading="lazy"></figure>
-<figure><img width="1000" height="400" decoding="async" src="/wp-content/uploads/2023/07/D7_9E_D7_A4_D7_AA_D7_97-scaled-pmmp50lssxjndpn45pz1v217kqx3u3d4vynhzx40ps.webp" alt="מפתח לרכב" loading="lazy"></figure>
-<figure><img width="300" height="168" decoding="async" src="/wp-content/uploads/2023/07/שחזור-מפתח-לרכב.webp" alt="שחזור-מפתח-לרכב" loading="lazy"></figure>
-<figure><img width="768" height="768" decoding="async" src="/wp-content/uploads/2023/07/67fe5c16-1401-4132-a82c-d9e63ce6-768x768-1.webp" alt="מפתחות לרכב" loading="lazy"></figure>
-<figure><img width="768" height="768" decoding="async" src="/wp-content/uploads/2023/07/7ded4b49-795b-4e7e-b1a3-b35ea807-1-768x768-1.webp" alt="חיתוך מפתח" loading="lazy"></figure>
+<h2>מחירון שכפול מפתחות לרכב מאזדה</h2>
+<p>לרוב הפניות שמגיעות אלינו על מאזדה 3 ומאזדה 6 מתחלקות בבירור בין מפתח מכני פשוט לדגמים הוותיקים לבין שלט חכם בדגמי ה-CX. עלות שכפול מפתח לרכב מאזדה נעה בהתאם לכך בטווח רחב, ומחיר שכפול מפתח לרכב מאזדה 3 ישן שונה מהותית מ-CX-5 חדש. כמה עולה לשכפל מפתח לרכב מאזדה בפועל? התשובה המדויקת לפי דגם ושנתון מפורטת בטבלה למטה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>מאזדה 3</td>
+<td>2014-2024</td>
+<td>350-900 ש&quot;ח</td>
+<td>-</td>
+<td>450-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>מאזדה 6</td>
+<td>2013-2024</td>
+<td>-</td>
+<td>-</td>
+<td>450-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>מאזדה 2</td>
+<td>2015-2024</td>
+<td>-</td>
+<td>-</td>
+<td>450-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>מאזדה CX-5</td>
+<td>2012-2024</td>
+<td>-</td>
+<td>-</td>
+<td>450-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>מאזדה לאנטיס (דגם ישן)</td>
+<td>1994-2002</td>
+<td>350-700 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב הונדה</h2>
+<p>כמה עולה לשכפל מפתח לרכב הונדה תלוי בעיקר בשאלה אם מדובר בסיוויק עם מפתח קפיץ רגיל, באקורד עם שלט, או בדגם עם שלט חכם. מחיר שכפול מפתח לרכב הונדה סיוויק, למשל, נמוך משמעותית ממחיר שלט חכם לאותו דגם. בטבלה שלמטה מפורטת עלות שכפול מפתח לרכב הונדה לפי דגם.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>הונדה סיוויק</td>
+<td>2012-2024</td>
+<td>400-500 ש&quot;ח</td>
+<td>-</td>
+<td>650-1,200 ש&quot;ח</td>
+</tr>
+<tr>
+<td>הונדה אקורד</td>
+<td>2013-2024</td>
+<td>-</td>
+<td>400-550 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>הונדה ג'אז</td>
+<td>2014-2024</td>
+<td>450-900 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב סוזוקי</h2>
+<p>באלטו ובספלאש, שני הדגמים הנפוצים ביותר של סוזוקי בישראל, מדובר לרוב במפתח עם שלט פשוט יחסית לשכפול. ב-SX4 ובויטרה, לעומת זאת, נדרש מפתח חכם שמייקר את העלות. עלות שכפול מפתח לרכב סוזוקי משתנה בהתאם, ומחיר שכפול מפתח לרכב סוזוקי מדויק לפי דגם מופיע בטבלה. כמה עולה לשכפל מפתח לרכב סוזוקי בדגם הספציפי שלכם? בדקו למטה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>סוזוקי אלטו</td>
+<td>2010-2024</td>
+<td>-</td>
+<td>300-400 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>סוזוקי ספלאש</td>
+<td>2008-2014</td>
+<td>-</td>
+<td>300-400 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>סוזוקי SX4</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>-</td>
+<td>600-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>סוזוקי ויטרה (קרוסאובר)</td>
+<td>2015-2024</td>
+<td>-</td>
+<td>-</td>
+<td>700-900 ש&quot;ח</td>
+</tr>
+<tr>
+<td>סוזוקי דגמים ישנים עם אימובילייזר</td>
+<td>עד 2010</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב סובארו</h2>
+<p>שנת 2007 היא קו פרשת מים בסובארו: לפניה מדובר במערכות קידוד פשוטות יחסית, ואחריה בטכנולוגיה מורכבת ויקרה יותר לשכפול. כמה עולה לשכפל מפתח לרכב סובארו תלוי בדיוק באיזה צד של הקו הרכב שלכם נמצא. מחיר שכפול מפתח לרכב סובארו ועלות שכפול מפתח לרכב סובארו לשני המקרים מפורטים בטבלה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>כלל הדגמים (מפתח עם צ'יפ)</td>
+<td>עד 2007</td>
+<td>350-550 ש&quot;ח</td>
+<td>-</td>
+<td>800-1,500 ש&quot;ח</td>
+</tr>
+<tr>
+<td>כלל הדגמים (מפתח עם צ'יפ)</td>
+<td>2007-2024</td>
+<td>600-1,000 ש&quot;ח</td>
+<td>-</td>
+<td>1,800-2,500 ש&quot;ח</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב רנו</h2>
+<p>ברנו מגאן וקנגו, המעבר מדגמים ישנים יותר לחדשים מלווה במעבר ממפתח קפיץ עם שלט לכרטיס חכם - ומכאן גם ההבדל במחיר. מחיר שכפול מפתח לרכב רנו נע בהתאם לדגם ולשנתון בטווח רחב יחסית. עלות שכפול מפתח לרכב רנו המדויקת לפי דגם, כולל קליאו, קפצ'ור, מגאן וטווינגו, מפורטת בטבלה. כמה עולה לשכפל מפתח לרכב רנו שלכם באופן ספציפי? הטבלה נותנת את התשובה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>רנו קליאו</td>
+<td>2012-2019</td>
+<td>-</td>
+<td>350-550 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>רנו קליאו</td>
+<td>2020-2024</td>
+<td>-</td>
+<td>-</td>
+<td>400-650 ש&quot;ח</td>
+</tr>
+<tr>
+<td>רנו קפצ'ור</td>
+<td>2013-2019</td>
+<td>-</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>רנו קפצ'ור</td>
+<td>2020-2024</td>
+<td>-</td>
+<td>-</td>
+<td>450-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>רנו מגאן</td>
+<td>2012-2015</td>
+<td>-</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>רנו מגאן (כרטיס חכם)</td>
+<td>2016-2021</td>
+<td>-</td>
+<td>-</td>
+<td>500-750 ש&quot;ח</td>
+</tr>
+<tr>
+<td>רנו מגאן (כרטיס חכם מתקדם)</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>-</td>
+<td>600-850 ש&quot;ח</td>
+</tr>
+<tr>
+<td>רנו פלואנס</td>
+<td>2010-2016</td>
+<td>-</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>רנו קנגו</td>
+<td>2013-2020</td>
+<td>-</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>רנו קנגו (כרטיס חכם)</td>
+<td>2021-2024</td>
+<td>-</td>
+<td>-</td>
+<td>500-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>רנו טווינגו</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>300-450 ש&quot;ח</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב סיטרואן</h2>
+<p>ב-C3 וב-C4, הדגמים הנפוצים ביותר של סיטרואן אצלנו, רוב הפניות הן למפתח פשוט או מפתח עם שלט. עלות שכפול מפתח לרכב סיטרואן עולה משמעותית ב-C5 ובדגמי ה-DS שדורשים לעיתים מפתח חכם מסוג Proximity. מחיר שכפול מפתח לרכב סיטרואן המדויק לפי דגם מופיע למטה, ולשאלה כמה עולה לשכפל מפתח לרכב סיטרואן אין תשובה אחידה - הכל תלוי בדגם ובשנתון.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>סיטרואן C3 / C4</td>
+<td>2014-2024</td>
+<td>200-350 ש&quot;ח</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>סיטרואן ברלינגו</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>350-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>סיטרואן C5 / סדרת DS</td>
+<td>2014-2024</td>
+<td>-</td>
+<td>350-600 ש&quot;ח</td>
+<td>600-1,200 ש&quot;ח</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב ג'יפ</h2>
+<p>ברכבי שטח כמו ג'יפ רנגלר וגרנד צ'רוקי, עלות שכפול מפתח לרכב ג'יפ עולה ככל שנדרש שלט עם קידוד ולא רק מפתח בודד. מחיר שכפול מפתח לרכב ג'יפ בדגמים הישנים יותר, כמו פטריוט, נמוך משמעותית. כמה עולה לשכפל מפתח לרכב ג'יפ שלכם? זה תלוי בדגם המדויק ובשנתון, כמפורט בטבלה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ג'יפ רנגלר</td>
+<td>2007-2024</td>
+<td>250-500 ש&quot;ח</td>
+<td>800-1,400 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>ג'יפ גרנד צ'רוקי</td>
+<td>2005-2024</td>
+<td>250-600 ש&quot;ח</td>
+<td>900-1,600 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>ג'יפ צ'רוקי / קומפס</td>
+<td>2014-2024</td>
+<td>250-500 ש&quot;ח</td>
+<td>800-1,400 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>ג'יפ פטריוט / CJ (דגמים ישנים)</td>
+<td>עד 2007</td>
+<td>150-300 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב דאצ'יה</h2>
+<p>דאסטר וג'וגר החדשים יותר מציעים לעיתים אפשרות Keyless, מה שמייקר את מחיר שכפול מפתח לרכב דאצ'יה לעומת סנדרו ולוגאן הבסיסיים. עלות שכפול מפתח לרכב דאצ'יה המדויקת מפורטת בטבלה לפי דגם ושנתון. כמה עולה לשכפל מפתח לרכב דאצ'יה? התשובה תלויה אם יש לכם מפתח פשוט, מפתח עם צ'יפ או שלט חכם.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>דאציה סנדרו / לוגאן</td>
+<td>2013-2024</td>
+<td>250-350 ש&quot;ח</td>
+<td>400-600 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>דאציה דאסטר</td>
+<td>2011-2024</td>
+<td>250-350 ש&quot;ח</td>
+<td>400-600 ש&quot;ח</td>
+<td>700-1,200 ש&quot;ח</td>
+</tr>
+<tr>
+<td>דאציה ג'וגר / ספרינג</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>400-600 ש&quot;ח</td>
+<td>700-1,200 ש&quot;ח</td>
+</tr>
+<tr>
+<td>דאציה סולנזה (דגם ישן)</td>
+<td>עד 2005</td>
+<td>250-350 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב דייהטסו</h2>
+<p>בדגמים הוותיקים של דייהטסו, כמו קוור ומוב, מפתח מכני פשוט מספיק וגם עולה פחות. בטריוס ובסיריון, לעומת זאת, נפוץ יותר מפתח עם שלט או שלט חכם. כמה עולה לשכפל מפתח לרכב דייהטסו תלוי בדיוק באיזה מהמצבים האלה מדובר, ומחיר שכפול מפתח לרכב דייהטסו לפי דגם ושנתון מפורט בטבלה. עלות שכפול מפתח לרכב דייהטסו לדגמים המסחריים כמו גרנמקס והיג'ט מופיעה שם גם כן.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>דייהטסו קוור / מוב (דגמים ישנים)</td>
+<td>עד 2010</td>
+<td>100-200 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>דייהטסו טריוס / סיריון</td>
+<td>2010-2024</td>
+<td>300-400 ש&quot;ח</td>
+<td>400-500 ש&quot;ח</td>
+<td>500-700 ש&quot;ח</td>
+</tr>
+<tr>
+<td>דייהטסו גרנמקס / היג'ט (מסחרי)</td>
+<td>2010-2024</td>
+<td>-</td>
+<td>400-500 ש&quot;ח</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב קאדילק</h2>
+<p>בקאדילק ההבחנה המרכזית היא בין מפתח עם להב מסורתי, שעלותו נמוכה יחסית, לבין מפתח קרבה חכם שיקר יותר לשכפול. מחיר שכפול מפתח לרכב קאדילק לשני הסוגים מפורט בטבלה. כמה עולה לשכפל מפתח לרכב קאדילק שלכם? זה תלוי אם יש לכם מפתח עם להב או מפתח קרבה, ועלות שכפול מפתח לרכב קאדילק בהתאם משתנה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>קאדילק (מפתח עם להב)</td>
+<td>2010-2024</td>
+<td>300-500 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>קאדילק (מפתח קרבה חכם)</td>
+<td>2010-2024</td>
+<td>-</td>
+<td>-</td>
+<td>300-800 ש&quot;ח</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב סיאט</h2>
+<p>באיביזה ובלאון, הדגמים הנפוצים ביותר של סיאט בישראל, מדובר לרוב במפתח קפיץ עם שלט שמחירו כולל את הקידוד. מחיר שכפול מפתח לרכב סיאט בדגמים ותיקים יותר, כמו טולדו וקורדובה, נמוך יותר בממוצע. כמה עולה לשכפל מפתח לרכב סיאט? עלות שכפול מפתח לרכב סיאט המדויקת לפי דגם מופיעה בטבלה למטה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>סיאט איביזה</td>
+<td>2010-2024</td>
+<td>-</td>
+<td>300-650 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>סיאט לאון</td>
+<td>2012-2024</td>
+<td>-</td>
+<td>300-650 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>סיאט טולדו / קורדובה (דגמים ישנים)</td>
+<td>עד 2009</td>
+<td>כ-400 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב דודג'</h2>
+<p>בניאון הישן של דודג' מספיק מפתח רגיל וגם עלות שכפול מפתח לרכב דודג' נמוכה יחסית. בקליבר ובצ'לנג'ר, לעומת זאת, נפוצים יותר מפתח עם צ'יפ או שלט חכם - ומחיר שכפול מפתח לרכב דודג' עולה בהתאם. כמה עולה לשכפל מפתח לרכב דודג' בדגם הספציפי שלכם? הטבלה למטה נותנת את הפירוט המלא.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>דודג' ניאון (דגם ישן)</td>
+<td>עד 2005</td>
+<td>300-400 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>דודג' קליבר</td>
+<td>2007-2012</td>
+<td>-</td>
+<td>400-800 ש&quot;ח</td>
+<td>700-1,200 ש&quot;ח</td>
+</tr>
+<tr>
+<td>דודג' צ'לנג'ר</td>
+<td>2008-2024</td>
+<td>-</td>
+<td>400-800 ש&quot;ח</td>
+<td>700-1,200 ש&quot;ח</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב צ'רי</h2>
+<p>ברוב דגמי הטיגו וה-FX של צ'רי מדובר במפתח Keyless עם שבב אימובילייזר, ולכן מחיר שכפול מפתח לרכב צ'רי גבוה יחסית לעומת רכבים ישנים יותר. כמה עולה לשכפל מפתח לרכב צ'רי תלוי בדגם הספציפי - טיגו 4 לעומת טיגו 7/8 פרו למשל. עלות שכפול מפתח לרכב צ'רי המדויקת, כולל דגמי ה-PHEV וה-EV, מפורטת בטבלה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>צ'רי טיגו 4 / טיגו 4 פרו</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>400-800 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>צ'רי טיגו 7 פרו / טיגו 8 פרו</td>
+<td>2022-2024</td>
+<td>-</td>
+<td>-</td>
+<td>800-1,500 ש&quot;ח</td>
+</tr>
+<tr>
+<td>צ'רי FX / FX EV</td>
+<td>2023-2024</td>
+<td>-</td>
+<td>400-800 ש&quot;ח</td>
+<td>800-1,500 ש&quot;ח</td>
+</tr>
+<tr>
+<td>צ'רי ארייזו 8</td>
+<td>2023-2024</td>
+<td>-</td>
+<td>-</td>
+<td>800-1,500 ש&quot;ח</td>
+</tr>
+</tbody>
+</table>
+<h2></h2>
+<h2>מחירון שכפול מפתחות לרכב מיני קופר</h2>
+<p>מיני קופר משתמשת במערכות האבטחה של BMW, ולכן מחיר שכפול מפתח לרכב מיני קופר גבוה יותר משכפול לרכב סטנדרטי - בעיקר בדגמי ה-Comfort Access מ-2017 ואילך. כמה עולה לשכפל מפתח לרכב מיני קופר תלוי בדיוק באיזו גרסת מערכת אבטחה מותקנת ברכב. עלות שכפול מפתח לרכב מיני קופר לכל אחד מהדורות מפורטת בטבלה למטה.</p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנתון</th>
+<th>מפתח רגיל</th>
+<th>מפתח + שלט</th>
+<th>שלט חכם</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>מיני קופר</td>
+<td>2002-2006</td>
+<td>800-1,200 ש&quot;ח</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>מיני קופר / קלאבמן / קאנטרימן</td>
+<td>2007-2016</td>
+<td>-</td>
+<td>900-1,400 ש&quot;ח</td>
+<td>-</td>
+</tr>
+<tr>
+<td>מיני קופר / קלאבמן / קאנטרימן (דגמים חדשים)</td>
+<td>2017-2024</td>
+<td>-</td>
+<td>-</td>
+<td>1,200-1,800 ש&quot;ח</td>
+</tr>
+</tbody>
+</table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>זה תלוי בסוג הרכב, לרוב המחיר הממוצע למפתח שלט הוא 450 ש"ח. אם אתם רוצים להזמין מפתח מקורי המחיר יכול לקפוץ גם ל 1000 ש"ח תלוי בסוג הרכב.</p><p><br></p><p><br></p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>בין 10 ל 30 דק, תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם.&nbsp;</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div><div class="faq-item"><h4 class="faq-question">אני יכול לשכפל את המפתח לרכב לבד?</h4><div class="faq-answer"><p>בעקרון כן אבל אתה או את צריכים לקנות את המפתח עצמו וגם צריכים להשיג מחשב מיוחד שרק בעזרתו ניתן להתחבר לרכב ולשכפל. עדיף כמובן להזמין מנעולן רכב מוסמך שיבצע את העבודה.&nbsp;</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם גם מתקנים שלטים לרכב?</h4><div class="faq-answer"><p>כן אנחנו יכולים לתקן את השלט שלך אבל צריך לראות קודם מה הבעיה. לרוב פשוט נגמרה הבטריה. אם זה לא המקרה אז לרוב אנחנו ממליצים פשוט לקודד שלט חדש מאשר לתקן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה משפיע על מחיר שכפול מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השכפול יכול להיות מושפע מכמה פרמטרים כמו:</p><ul><li>אם אתם צריכים מפתח ברזל או שלט&nbsp;</li><li>סוג הרכב שלכם (דגם חדש או ישן)</li><li>סוג השלט (מקורי או אוניברסלי)</li></ul><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על שכפול מפתח?</h4><div class="faq-answer"><p>נהוג לקבל אחריות של שנה.</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אשכפל דווקא אצלכם ולא אצל אחרים??</h4><div class="faq-answer"><p>אז למה לשכפל דווקא אצלינו? דבר ראשון אנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות שנמצאים בתחום שנים רבות. בנוסף לזה שאנחנו סופר מקצועיים במה שאנחנו עושים, המחירים שלנו משתלמים לכל כיס!&nbsp;</p></div></div></div>`,
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>המחיר משתנה לפי יצרן ודגם: מפתח רגיל מתחיל מ-300-350 ש"ח, מפתח עם שלט כ-420-450 ש"ח, ושלט חכם נע בין כ-700 ל-1,600 ש"ח בהתאם ליצרן - מהזול ביותר אצל יצרנים יפניים וקוריאניים ועד מרצדס בטווח העליון. הפירוט המדויק לפי דגם ושנתון בטבלאות למעלה. בכל מקרה תקבלו מאיתנו מחיר סגור מראש בטלפון.</p><p><br></p><p><br></p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>בין 10 ל 30 דק, תלוי בסוג הרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם.&nbsp;</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div><div class="faq-item"><h4 class="faq-question">אני יכול לשכפל את המפתח לרכב לבד?</h4><div class="faq-answer"><p>בעקרון כן אבל אתה או את צריכים לקנות את המפתח עצמו וגם צריכים להשיג מחשב מיוחד שרק בעזרתו ניתן להתחבר לרכב ולשכפל. עדיף כמובן להזמין מנעולן רכב מוסמך שיבצע את העבודה.&nbsp;</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">אתם גם מתקנים שלטים לרכב?</h4><div class="faq-answer"><p>כן אנחנו יכולים לתקן את השלט שלך אבל צריך לראות קודם מה הבעיה. לרוב פשוט נגמרה הבטריה. אם זה לא המקרה אז לרוב אנחנו ממליצים פשוט לקודד שלט חדש מאשר לתקן.</p></div></div><div class="faq-item"><h4 class="faq-question">מה משפיע על מחיר שכפול מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השכפול יכול להיות מושפע מכמה פרמטרים כמו:</p><ul><li>אם אתם צריכים מפתח ברזל או שלט&nbsp;</li><li>סוג הרכב שלכם (דגם חדש או ישן)</li><li>סוג השלט (מקורי או אוניברסלי)</li></ul><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על שכפול מפתח?</h4><div class="faq-answer"><p>נהוג לקבל אחריות של שנה.</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אשכפל דווקא אצלכם ולא אצל אחרים??</h4><div class="faq-answer"><p>אז למה לשכפל דווקא אצלנו? דבר ראשון אנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות שנמצאים בתחום שנים רבות. בנוסף לזה שאנחנו סופר מקצועיים במה שאנחנו עושים, המחירים שלנו משתלמים לכל כיס!&nbsp;</p></div></div></div>`,
 };

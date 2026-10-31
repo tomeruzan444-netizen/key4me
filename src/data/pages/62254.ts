@@ -15,130 +15,134 @@ export const page: PageData = {
   noindex: false,
   content: `<p>חברת קי פור מי מנעולן מספקת שירות התקנה וניתוק קודן באשדוד מקצועי ומהיר עד בית הלקוח או מקום העבודה, בכל אזור אשדוד והסביבה. הטכנאים מוסמכים ומנוסים, ההתקנה אורכת לרוב כ־30 דקות, וכל עבודה כוללת אחריות מלאה על המוצר והחיבורים. בנוסף, ניתן לשדרג קודן ישן למערכת חדשה ועמידה יותר - כולל החלפת לוח לחצנים ותצוגה מוארת.</p>
 <p> </p>
-<h2 class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0">מחירון עדכני לניתוק קודן לרכב באשדוד</h2>
-<div class="group relative">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<h2>מחירון עדכני לניתוק קודן לרכב באשדוד</h2>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">רכב / דגם</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">מחיר</th>
+<th>רכב / דגם</th>
+<th>מחיר</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קיא פיקנטו / ריו</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>קיא פיקנטו / ריו</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">יונדאי i10 / i20</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>יונדאי i10 / i20</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">טויוטה יאריס / קורולה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>טויוטה יאריס / קורולה</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מאזדה 2 / 3</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>מאזדה 2 / 3</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">רנו קליאו / מגאן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>רנו קליאו / מגאן</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניסאן מיקרה / ג'וק</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>ניסאן מיקרה / ג'וק</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פורד פיאסטה / פוקוס</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>פורד פיאסטה / פוקוס</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">סוזוקי סוויפט / ויטרה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>סוזוקי סוויפט / ויטרה</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">יונדאי i30 / אלנטרה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>יונדאי i30 / אלנטרה</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קיא סיד / סראטו</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪450 (ללא כספת)</td>
+<td>קיא סיד / סראטו</td>
+<td>₪450 (ללא כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">טויוטה קמרי / RAV4</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>טויוטה קמרי / RAV4</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">יונדאי Tucson / Santa Fe</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>יונדאי Tucson / Santa Fe</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קיא ספורטאז' / סורנטו</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>קיא ספורטאז' / סורנטו</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מאזדה CX-3 / CX-5</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>מאזדה CX-3 / CX-5</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניסאן קשקאי / X-Trail</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>ניסאן קשקאי / X-Trail</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">סקודה פאביה / אוקטביה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>סקודה פאביה / אוקטביה</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מרצדס A / C Class</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪750 (כולל כספת)</td>
+<td>מרצדס A / C Class</td>
+<td>₪750 (כולל כספת)</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פולקסווגן פולו / גולף</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">₪850 (כולל כספת)</td>
+<td>פולקסווגן פולו / גולף</td>
+<td>₪850 (כולל כספת)</td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
-</div>
+
 </div>
 </div>
 <div class="flex"></div>
 <div></div>
-<h2 class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0">ניתוק קודן לרכב באשדוד</h2>
+<h2>ניתוק קודן לרכב באשדוד</h2>
 <p>מעוניין להסיר קודן ישן, קוד שנשכח או מערכת תקולה? אנו מספקים גם שירות ניתוק קודן לרכב באשדוד באופן מאושר ובטוח.<br>
 הטכנאים מנתקים את המערכת בזהירות כדי לשמור על שלמות מערכת החשמל של הרכב, ומאפשרים לך לחזור ולהשתמש ברכב ללא תקלות.</p>
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2"><strong>מתי נדרש ניתוק קודן?</strong></p>
-<ul class="marker:text-quiet list-disc">
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">רכישת רכב יד שנייה עם קודן לא תקין.</p>
+<p><strong>מתי נדרש ניתוק קודן?</strong></p>
+<ul>
+<li>
+<p>רכישת רכב יד שנייה עם קודן לא תקין.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">איבוד קוד קיים.</p>
+<li>
+<p>איבוד קוד קיים.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">בעיות חשמל שנובעות מהתקנה ישנה.</p>
+<li>
+<p>בעיות חשמל שנובעות מהתקנה ישנה.</p>
 </li>
-<li class="py-0 my-0 prose-p:pt-0 prose-p:mb-2 prose-p:my-0 [&amp;&gt;p]:pt-0 [&amp;&gt;p]:mb-2 [&amp;&gt;p]:my-0">
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">שדרוג למערכת חדשה.</p>
+<li>
+<p>שדרוג למערכת חדשה.</p>
 </li>
 </ul>
-<p class="my-2 [&amp;+p]:mt-4 [&amp;_strong:has(+br)]:inline-block [&amp;_strong:has(+br)]:pb-2">השירות מתבצע במהירות, באתר הלקוח - ללא צורך בגרירה וללא פגיעה במערכות נוספות. בנוסף לניתוק אנחנו מבצעים גם <a href="/התקנת-קודן-לרכב/">התקנת קודנים לרכב</a>.</p>
+<p>השירות מתבצע במהירות, באתר הלקוח - ללא צורך בגרירה וללא פגיעה במערכות נוספות. בנוסף לניתוק אנחנו מבצעים גם <a href="/התקנת-קודן-לרכב/">התקנת קודנים לרכב</a>.</p>
 <p> </p>
 <p><img width="359" height="206" decoding="async" class="alignnone" src="/wp-content/uploads/2024/07/carcoder.webp" alt loading="lazy"></p>
-<h2 class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0">שאלות ותשובות</h2>
+<h2>שאלות ותשובות</h2>
 <div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לבטל קודן לרכב</h4><div class="faq-answer"><p>ניתוק קודן לרכב עולה בממוצע 500 ש"ח. המחיר יכול להשתנות בהתאם לסוג הרכב ואם יש כספת ברכב שצריך לפרוץ גם כן</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע אלי עכשיו לבטל את הקודן?</h4><div class="faq-answer"><p>כן! צרו איתנו קשר ונגיע אליכם בהקדם.</p></div></div><div class="faq-item"><h4 class="faq-question">למה פריצת כספת הופכת את העבודה ליקרה יותר?</h4><div class="faq-answer"><p>משום שפריצת הכספת של הרכב יכולה להיות ארוכה ומורכבת. לכן הפריצה מקפיצה את המחיר. </p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מורשה?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים מטעם KEY4ME הם בעלי תעודת מנעולן מורשה.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לנתק את הקודן?</h4><div class="faq-answer"><p>תוך כמה דקות מהרגע שתתקשרו!</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו KEY4ME! חברת מנעולנות עם מוניטין רב בתחום! תוכלו למצוא אותנו בגוגל ולקרוא ביקורות חיוביות.</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאנתק קודן לרכב שלי דווקא אתכם?</h4><div class="faq-answer"><p>משום שאנחנו לא סתם עוד מנעולן, אנחנו אמני מפתחות! אנחנו סופר מקצועיים במה שאנחנו עושים ובנוסף לכך המחירים שלנו סופר משתלמים!</p></div></div><div class="faq-item"><h4 class="faq-question">יאלללה בואו אלי לנתק לי את הקודן!</h4><div class="faq-answer"><p>מעולה! אנחנו יכולים לצאת אליך במידי!</p></div></div></div>
 <p> </p>
 <h2>עוד מאמרים שיכולים לעניין אתכם</h2>

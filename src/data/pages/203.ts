@@ -98,9 +98,7 @@ export const page: PageData = {
 
 <p> </p>
 <h3>מה המחיר התחלתי לשחזור מפתח?</h3>
-<p>עלות העבודה משתנה בהתאם לסוג הרכב וסוג המפתח (25.06.2024)<br>
-₪<br>
-החל מ 650</p>
+<p>עלות העבודה משתנה בהתאם לסוג הרכב וסוג המפתח - החל מכ-480 ש"ח לרכבים ישנים, ועד 1,800 ש"ח לרכבים חדשים עם שלט חכם</p>
 <ul>
 <li style="text-align: right;">סריקת הבעיה</li>
 <li style="text-align: right;">שחזור המפתח</li>
@@ -111,7 +109,7 @@ export const page: PageData = {
 <p>אני לא יודע אם זה כן קרה או לא קרה שהייתם צריכים שחזור מפתח לרכב אבל אני בוודאות יודע שזה קורה לא מעט פעמים. אבל אל דאגה, בדיוק בשביל זה אנחנו כאן! חשוב להדגיש שהחלפת מפתחות לרכב ניתן לבצע רק כשיש מפתח קיים ולא שכל המפתחות לרכב אבדו.</p>
 <p> </p>
 <h2>אז לאיזה רכב אנחנו משחזרים מפתח?</h2>
-<div class="qw-grid-display qw-carousel"><div id="qw-carousel-5" class="qw-carousel slick-carousel"><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-למרצדס/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/מרצדס.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מרצדס</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לשברולט/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2023/09/Chevrolet-Logo-2010.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">שברולט</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-סקודה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/סקודה.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סקודה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-פורד/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2023/09/Ford-Logo.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">פורד</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-קיה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/קיה.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">קיה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-טויוטה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/Untitled-design-12.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">טויוטה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-מאזדה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/מאזדה.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מאזדה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתחות-לרכב/שכפול-מפתח-לרכב-מיצובישי/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/מיצובישי.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מיצובישי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-דאציה/" rel="noopener noreferrer"><img width="300" height="266" decoding="async" src="/wp-content/uploads/2024/01/דאציה-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">דאצ'ה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-קרייזלר/" rel="noopener noreferrer"><img width="1200" height="660" decoding="async" src="/wp-content/uploads/2024/01/שכפול-מפתח-לקרייזלר.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">קרייזלר</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-דייהטסו/" rel="noopener noreferrer"><img width="1600" height="1310" decoding="async" src="/wp-content/uploads/2024/01/דייהטסו.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">דייהטסו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-קאדילק/" rel="noopener noreferrer"><img width="1600" height="900" decoding="async" src="/wp-content/uploads/2024/01/קאדילק-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">קאדילק</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לבמוו/" rel="noopener noreferrer"><img width="1920" height="1920" decoding="async" src="/wp-content/uploads/2024/01/BMW.svg.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">במוו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-לפיגו/" rel="noopener noreferrer"><img width="300" height="211" decoding="async" src="/wp-content/uploads/2024/01/שכפול-מפתח-לפיגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">פיג'ו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-ניסאן/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/Untitled-design-14.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ניסאן</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/סוזוקי/שכפול-מפתחות-לרכב/" rel="noopener noreferrer"><img width="3840" height="2456" decoding="async" src="/wp-content/uploads/2023/09/Suzuki-logo.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סוזוקי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-יונדאי/" rel="noopener noreferrer"><img width="1920" height="1043" decoding="async" src="/wp-content/uploads/2024/01/יונדאי-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">יונדאי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-דודג/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/Untitled-design-15.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">דודג'</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-סיאט/" rel="noopener noreferrer"><img width="800" height="800" decoding="async" src="/wp-content/uploads/2024/01/סיאט-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סיאט</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-רנו/" rel="noopener noreferrer"><img width="1600" height="1136" decoding="async" src="/wp-content/uploads/2024/01/רנו-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">רנו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-סיטרואן/" rel="noopener noreferrer"><img width="1300" height="1200" decoding="async" src="/wp-content/uploads/2024/01/סיטרואן-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סיטרואן</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-אופל/" rel="noopener noreferrer"><img width="400" height="400" decoding="async" src="/wp-content/uploads/2024/01/opel-logo.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">אופל</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-ביואיק/" rel="noopener noreferrer"><img width="1080" height="1080" decoding="async" src="/wp-content/uploads/2024/01/buick.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ביואיק</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-אאודי/" rel="noopener noreferrer"><img width="640" height="226" decoding="async" src="/wp-content/uploads/2024/05/שכפול-מפתח-לרכב-אאודי.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">אאודי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-גילי/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2024/01/גילי.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ג'ילי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לאינפיניטי/" rel="noopener noreferrer"><img width="1540" height="818" decoding="async" src="/wp-content/uploads/2024/01/אינפיניטי.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">אינפיניטי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-גיפ/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2024/01/Jeep-Logo.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ג'יפ</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-מיני-קופר/" rel="noopener noreferrer"><img width="2590" height="1094" decoding="async" src="/wp-content/uploads/2025/11/מיני-קופר-לוגו-2.jpg" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מיני קופר</div></div></div><div id="qw-carousel-5-arrows" class="qw-arrows" style="display:flex;justify-content:center;gap:16px;margin-top:20px;"><button type="button" class="qw-next" aria-label="Next" title="Next" style="width:48px;height:48px;border-radius:999px;border:2px solid #19c37d;background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;"><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#19c37d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous" style="width:48px;height:48px;border-radius:999px;border:2px solid #19c37d;background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;"><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="#19c37d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div>
+<div class="qw-grid-display qw-carousel"><div id="qw-carousel-5" class="qw-carousel slick-carousel"><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-למרצדס/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/מרצדס.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מרצדס</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לשברולט/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2023/09/Chevrolet-Logo-2010.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">שברולט</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-סקודה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/סקודה.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סקודה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-פורד/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2023/09/Ford-Logo.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">פורד</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-קיה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/קיה.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">קיה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-טויוטה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/Untitled-design-12.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">טויוטה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-מאזדה/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/מאזדה.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מאזדה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתחות-לרכב/שכפול-מפתח-לרכב-מיצובישי/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/מיצובישי.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מיצובישי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-דאציה/" rel="noopener noreferrer"><img width="300" height="266" decoding="async" src="/wp-content/uploads/2024/01/דאציה-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">דאצ'ה</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-קרייזלר/" rel="noopener noreferrer"><img width="1200" height="660" decoding="async" src="/wp-content/uploads/2024/01/שכפול-מפתח-לקרייזלר.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">קרייזלר</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-דייהטסו/" rel="noopener noreferrer"><img width="1600" height="1310" decoding="async" src="/wp-content/uploads/2024/01/דייהטסו.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">דייהטסו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-קאדילק/" rel="noopener noreferrer"><img width="1600" height="900" decoding="async" src="/wp-content/uploads/2024/01/קאדילק-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">קאדילק</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לבמוו/" rel="noopener noreferrer"><img width="1920" height="1920" decoding="async" src="/wp-content/uploads/2024/01/BMW.svg.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">במוו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-לפיגו/" rel="noopener noreferrer"><img width="300" height="211" decoding="async" src="/wp-content/uploads/2024/01/שכפול-מפתח-לפיגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">פיג'ו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-ניסאן/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/Untitled-design-14.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ניסאן</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/סוזוקי/" rel="noopener noreferrer"><img width="3840" height="2456" decoding="async" src="/wp-content/uploads/2023/09/Suzuki-logo.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סוזוקי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שחזור-מפתח-לרכב/שכפול-מפתח-לרכב-יונדאי/" rel="noopener noreferrer"><img width="1920" height="1043" decoding="async" src="/wp-content/uploads/2024/01/יונדאי-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">יונדאי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-דודג/" rel="noopener noreferrer"><img width="176" height="100" decoding="async" src="/wp-content/uploads/2023/09/Untitled-design-15.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">דודג'</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-סיאט/" rel="noopener noreferrer"><img width="800" height="800" decoding="async" src="/wp-content/uploads/2024/01/סיאט-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סיאט</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-רנו/" rel="noopener noreferrer"><img width="1600" height="1136" decoding="async" src="/wp-content/uploads/2024/01/רנו-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">רנו</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-סיטרואן/" rel="noopener noreferrer"><img width="1300" height="1200" decoding="async" src="/wp-content/uploads/2024/01/סיטרואן-לוגו.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">סיטרואן</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-אופל/" rel="noopener noreferrer"><img width="400" height="400" decoding="async" src="/wp-content/uploads/2024/01/opel-logo.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">אופל</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-ביואיק/" rel="noopener noreferrer"><img width="1080" height="1080" decoding="async" src="/wp-content/uploads/2024/01/buick.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ביואיק</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-אאודי/" rel="noopener noreferrer"><img width="640" height="226" decoding="async" src="/wp-content/uploads/2024/05/שכפול-מפתח-לרכב-אאודי.png" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">אאודי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-גילי/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2024/01/גילי.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ג'ילי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לאינפיניטי/" rel="noopener noreferrer"><img width="1540" height="818" decoding="async" src="/wp-content/uploads/2024/01/אינפיניטי.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">אינפיניטי</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-גיפ/" rel="noopener noreferrer"><img width="1920" height="1080" decoding="async" src="/wp-content/uploads/2024/01/Jeep-Logo.webp" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">ג'יפ</div></div><div class="qw-grid-item" style="position:relative;"><div class="image-wrapper"><a href="/שכפול-מפתח-לרכב-מיני-קופר/" rel="noopener noreferrer"><img width="2590" height="1094" decoding="async" src="/wp-content/uploads/2025/11/מיני-קופר-לוגו-2.jpg" alt style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;border-radius:10px;" loading="lazy"></a></div><div class="qw-image-title" style="margin-top:8px;text-align:center;font-size:14px;">מיני קופר</div></div></div><div id="qw-carousel-5-arrows" class="qw-arrows" style="display:flex;justify-content:center;gap:16px;margin-top:20px;"><button type="button" class="qw-next" aria-label="Next" title="Next" style="width:48px;height:48px;border-radius:999px;border:2px solid #19c37d;background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;"><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#19c37d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous" style="width:48px;height:48px;border-radius:999px;border:2px solid #19c37d;background:transparent;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;"><svg width="18" height="18" viewbox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="#19c37d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div>
 <p> </p>
 <h2>כמה אני צריך לשלם על שחזור מפתח ?</h2>
 <p>שחזור מפתח לרכב תצטרכו לעשות במקרה שאיבדתם את המפתחות ואין לכם עוד מפתח. המחיר שתשלמו משתנה לפי סוג המפתח והרכב. תוכלו לקבל הנחה אם תשלחו את הקוד שמופיע בסוף העמוד.</p>
@@ -169,24 +167,10 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -235,877 +219,877 @@ export const page: PageData = {
 <p><img decoding="async" src="/wp-content/uploads/2023/09/מפתח-רכב-min-1024x536.webp" alt width="1024" height="536" loading="lazy"></p>
 <h2></h2>
 <h2>מחירי שחזור לפי דגם הרכב</h2>
-<p class="font-claude-response-heading text-text-100 mt-1 -mb-0.5"><strong>מחירים לפי סוג מפתח</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סוג המפתח</strong></th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>טווח מחיר (כולל מע"מ)</strong></th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>זמן עבודה משוער</strong></th>
+<p><strong>מחירים לפי סוג מפתח</strong></p>
+<table>
+<thead>
+<tr>
+<th><strong>סוג המפתח</strong></th>
+<th><strong>טווח מחיר (כולל מע"מ)</strong></th>
+<th><strong>זמן עבודה משוער</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח מכני בלבד</strong> (רכבים ישנים)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪550-700</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">30-60 דקות</td>
+<tr>
+<td><strong>מפתח מכני בלבד</strong> (רכבים ישנים)</td>
+<td>₪550-700</td>
+<td>30-60 דקות</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח + שלט רגיל</strong> (רוב הרכבים 2000-2015)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-1,000</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">45-90 דקות</td>
+<tr>
+<td><strong>מפתח + שלט רגיל</strong> (רוב הרכבים 2000-2015)</td>
+<td>₪650-1,000</td>
+<td>45-90 דקות</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח חכם</strong> (Keyless, התנעה בכפתור)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,500</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">60-120 דקות</td>
+<tr>
+<td><strong>מפתח חכם</strong> (Keyless, התנעה בכפתור)</td>
+<td>₪850-1,500</td>
+<td>60-120 דקות</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מפתח חכם רכבי יוקרה</strong> (מרצדס, BMW, אאודי)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,200-1,900</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">90-180 דקות</td>
+<tr>
+<td><strong>מפתח חכם רכבי יוקרה</strong> (מרצדס, BMW, אאודי)</td>
+<td>₪1,200-1,900</td>
+<td>90-180 דקות</td>
 </tr>
 </tbody>
 </table>
 <h2></h2>
-<h2 class="font-claude-response-heading text-text-100 mt-1 -mb-0.5">מחירים לפי יצרן ודגם - רכבים פופולריים</h2>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור טויוטה - Toyota</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<h2>מחירים לפי יצרן ודגם - רכבים פופולריים</h2>
+<p><strong>מחירי שחזור טויוטה - Toyota</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קורולה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>קורולה</td>
+<td>2010-2018</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קורולה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2019+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>קורולה</td>
+<td>2019+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">יאריס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-800</td>
+<tr>
+<td>יאריס</td>
+<td>2010-2019</td>
+<td>מפתח + שלט</td>
+<td>₪650-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פריוס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2015</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
+<tr>
+<td>פריוס</td>
+<td>2010-2015</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פריוס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם מתקדם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>פריוס</td>
+<td>2016+</td>
+<td>מפתח חכם מתקדם</td>
+<td>₪1,100-1,400</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">RAV4</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td>RAV4</td>
+<td>2013-2018</td>
+<td>מפתח + שלט</td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">RAV4</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2019+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
+<tr>
+<td>RAV4</td>
+<td>2019+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C-HR</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
-</tr>
-</tbody>
-</table>
-<h3 class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"></h3>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור יונדאי - Hyundai</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">i10</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">i20</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">i20</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">i30</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2012-2016</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">i30</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טוסון</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טוסון</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם מתקדם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קונה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">איוניק (חשמלי)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,200-1,500</td>
-</tr>
-</tbody>
-</table>
-<p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור קיה - KIA</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פיקנטו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פיקנטו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ספורטאז'</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ספורטאז'</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם מתקדם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סיד</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">נירו (היברידי)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סורנטו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
-</tr>
-</tbody>
-</table>
-<p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור ניסאן - Nissan</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיקרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2016</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קשקאי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קשקאי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם מתקדם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אקסטרייל</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ג'וק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
-</tr>
-</tbody>
-</table>
-<p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור הונדה - Honda</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סיוויק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2012-2016</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סיוויק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אקורד</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">CR-V</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
-</tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ג'אז</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>C-HR</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
 </tr>
 </tbody>
 </table>
 <h3></h3>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור מאזדה - Mazda</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור יונדאי - Hyundai</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">3</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>i10</td>
+<td>2014-2019</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">3</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2019+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
+<tr>
+<td>i20</td>
+<td>2015-2020</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">6</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
+<tr>
+<td>i20</td>
+<td>2021+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">CX-5</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>i30</td>
+<td>2012-2016</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
+</tr>
+<tr>
+<td>i30</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>טוסון</td>
+<td>2016-2020</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>טוסון</td>
+<td>2021+</td>
+<td>מפתח חכם מתקדם</td>
+<td>₪1,100-1,400</td>
+</tr>
+<tr>
+<td>קונה</td>
+<td>2018-2020</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>איוניק (חשמלי)</td>
+<td>2020+</td>
+<td>מפתח חכם</td>
+<td>₪1,200-1,500</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p><strong>מחירי שחזור קיה - KIA</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>פיקנטו</td>
+<td>2015-2020</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
+</tr>
+<tr>
+<td>פיקנטו</td>
+<td>2021+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>ספורטאז'</td>
+<td>2016-2020</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>ספורטאז'</td>
+<td>2021+</td>
+<td>מפתח חכם מתקדם</td>
+<td>₪1,100-1,400</td>
+</tr>
+<tr>
+<td>סיד</td>
+<td>2018+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>נירו (היברידי)</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
+</tr>
+<tr>
+<td>סורנטו</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p><strong>מחירי שחזור ניסאן - Nissan</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>מיקרה</td>
+<td>2010-2016</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
+</tr>
+<tr>
+<td>קשקאי</td>
+<td>2014-2019</td>
+<td>מפתח חכם</td>
+<td>₪850-1,100</td>
+</tr>
+<tr>
+<td>קשקאי</td>
+<td>2020+</td>
+<td>מפתח חכם מתקדם</td>
+<td>₪1,000-1,300</td>
+</tr>
+<tr>
+<td>אקסטרייל</td>
+<td>2014+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>ג'וק</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪850-1,100</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<p><strong>מחירי שחזור הונדה - Honda</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>סיוויק</td>
+<td>2012-2016</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
+</tr>
+<tr>
+<td>סיוויק</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>אקורד</td>
+<td>2013+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
+</tr>
+<tr>
+<td>CR-V</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
+</tr>
+<tr>
+<td>ג'אז</td>
+<td>2015+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
+</tr>
+</tbody>
+</table>
+<h3></h3>
+<p><strong>מחירי שחזור מאזדה - Mazda</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>2014-2018</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2019+</td>
+<td>מפתח חכם</td>
+<td>₪850-1,100</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2013+</td>
+<td>מפתח חכם</td>
+<td>₪850-1,100</td>
+</tr>
+<tr>
+<td>CX-5</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
 </tbody>
 </table>
 <h2></h2>
-<div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור רנו - Renault</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<div>
+<div>
+<p><strong>מחירי שחזור רנו - Renault</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קליאו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>קליאו</td>
+<td>2013-2019</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קליאו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>קליאו</td>
+<td>2020+</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מגאן</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014-2020</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>מגאן</td>
+<td>2014-2020</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מגאן</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2021+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>מגאן</td>
+<td>2021+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קפצ'ור</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>קפצ'ור</td>
+<td>2013+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קדג'ר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>קדג'ר</td>
+<td>2016+</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קולאוס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>קולאוס</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<div data-rocket-location-hash="0eb160e43d67796e3766a430925107c8">
-<div data-rocket-location-hash="1d9818a179fefb9698cfc053b739ced2">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
+<div>
+<div>
+<div>
 <h3></h3>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור פיג'ו - Peugeot</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור פיג'ו - Peugeot</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">208</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2012-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>208</td>
+<td>2012-2019</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">208</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>208</td>
+<td>2020+</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">308</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>308</td>
+<td>2014+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>2008</td>
+<td>2013+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">3008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>3008</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">5008</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>5008</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
 </div>
-<div data-rocket-location-hash="a7dab295679f9a70bc6ae1d4bb637287">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
+<div>
+<div>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור סיטרואן - Citroen</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור סיטרואן - Citroen</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C3</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2016</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>C3</td>
+<td>2010-2016</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C3</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>C3</td>
+<td>2017+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C4</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2011+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>C4</td>
+<td>2011+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C4 Cactus</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>C4 Cactus</td>
+<td>2014+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C5 Aircross</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>C5 Aircross</td>
+<td>2018+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<div data-rocket-location-hash="26bc12e381defed1a481d0665a2c2e99">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
-<div data-rocket-location-hash="ea45c63819744f0e5a402a138ae3103b">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0">
+<div>
+<div>
+<div>
+<div>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור פורד - Ford</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור פורד - Ford</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פיאסטה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013-2017</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>פיאסטה</td>
+<td>2013-2017</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פוקוס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2011-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>פוקוס</td>
+<td>2011-2018</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מונדיאו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>מונדיאו</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קוגה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td>קוגה</td>
+<td>2013-2019</td>
+<td>מפתח + שלט</td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קוגה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>קוגה</td>
+<td>2020+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אקספלורר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>אקספלורר</td>
+<td>2016+</td>
+<td>מפתח חכם</td>
+<td>₪1,100-1,400</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טרנזיט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>טרנזיט</td>
+<td>2014+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ראנג'ר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>ראנג'ר</td>
+<td>2016+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<div data-rocket-location-hash="7abf6da8ab30fc3714e7c5fad2ef04ca">
+<div>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור מיצובישי - Mitsubishi</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור מיצובישי - Mitsubishi</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">לנסר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2008-2017</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>לנסר</td>
+<td>2008-2017</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ASX</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>ASX</td>
+<td>2010+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אאוטלנדר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>אאוטלנדר</td>
+<td>2013+</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אקליפס קרוס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,200</td>
+<tr>
+<td>אקליפס קרוס</td>
+<td>2018+</td>
+<td>מפתח חכם</td>
+<td>₪950-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">L200 (איסוזו)</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td>L200 (איסוזו)</td>
+<td>2015+</td>
+<td>מפתח + שלט</td>
+<td>₪750-950</td>
 </tr>
 </tbody>
 </table>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור סוזוקי - Suzuki</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור סוזוקי - Suzuki</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוויפט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2017</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
+<tr>
+<td>סוויפט</td>
+<td>2010-2017</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוויפט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>סוויפט</td>
+<td>2018+</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ויטרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>ויטרה</td>
+<td>2015+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">SX4</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>SX4</td>
+<td>2013+</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ג'ימני</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">כל השנים</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>ג'ימני</td>
+<td>כל השנים</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
 </tbody>
 </table>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור שברולט - Chevrolet</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור שברולט - Chevrolet</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קרוז</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2009-2015</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>קרוז</td>
+<td>2009-2015</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ספארק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2010-2015</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
+<tr>
+<td>ספארק</td>
+<td>2010-2015</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אוונאו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2011-2015</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>אוונאו</td>
+<td>2011-2015</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קמרו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>קמרו</td>
+<td>2016+</td>
+<td>מפתח חכם</td>
+<td>₪1,100-1,400</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קורווט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2014+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,300-1,700</td>
+<tr>
+<td>קורווט</td>
+<td>2014+</td>
+<td>מפתח חכם</td>
+<td>₪1,300-1,700</td>
 </tr>
 </tbody>
 </table>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור דייהטסו - Daihatsu</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור דייהטסו - Daihatsu</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טריוס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2006-2016</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
+<tr>
+<td>טריוס</td>
+<td>2006-2016</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סיריון</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2005-2015</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
+<tr>
+<td>סיריון</td>
+<td>2005-2015</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טריז</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2006-2014</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
+<tr>
+<td>טריז</td>
+<td>2006-2014</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
 </tbody>
 </table>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור אופל - Opel</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור אופל - Opel</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קורסה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>קורסה</td>
+<td>2015-2019</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אסטרה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>אסטרה</td>
+<td>2016-2019</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אינסיגניה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>אינסיגניה</td>
+<td>2017-2019</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מוקה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>מוקה</td>
+<td>2013-2019</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">גראנדלנד</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018-2019</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>גראנדלנד</td>
+<td>2018-2019</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
 </tbody>
 </table>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור פיאט - Fiat</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור פיאט - Fiat</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פונטו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2005-2018</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600-800</td>
+<tr>
+<td>פונטו</td>
+<td>2005-2018</td>
+<td>מפתח + שלט</td>
+<td>₪600-800</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">500</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2008+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>500</td>
+<td>2008+</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">500X</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,150</td>
+<tr>
+<td>500X</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪900-1,150</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טיפו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2016+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td>טיפו</td>
+<td>2016+</td>
+<td>מפתח + שלט</td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פנדה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2012+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪650-850</td>
+<tr>
+<td>פנדה</td>
+<td>2012+</td>
+<td>מפתח + שלט</td>
+<td>₪650-850</td>
 </tr>
 </tbody>
 </table>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור סובארו - Subaru</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור סובארו - Subaru</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אימפרזה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2012+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td>אימפרזה</td>
+<td>2012+</td>
+<td>מפתח + שלט</td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פורסטר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2013+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
+<tr>
+<td>פורסטר</td>
+<td>2013+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">אאוטבק</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
+<tr>
+<td>אאוטבק</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">XV</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2012+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td>XV</td>
+<td>2012+</td>
+<td>מפתח + שלט</td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">WRX</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2015+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>WRX</td>
+<td>2015+</td>
+<td>מפתח חכם</td>
+<td>₪1,100-1,400</td>
 </tr>
 </tbody>
 </table>
@@ -1113,56 +1097,56 @@ export const page: PageData = {
 </div>
 </div>
 <p> </p>
-<p class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"><strong>מחירי שחזור סובארו ג'יפ - Jeep</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שנים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג מפתח</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מחיר KEY4ME</strong></th>
+<p><strong>מחירי שחזור סובארו ג'יפ - Jeep</strong></p>
+<table>
+<thead>
+<tr>
+<th>דגם</th>
+<th>שנים</th>
+<th>סוג מפתח</th>
+<th><strong>מחיר KEY4ME</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">רנגלר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2011-2017</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח + שלט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,000</td>
+<tr>
+<td>רנגלר</td>
+<td>2011-2017</td>
+<td>מפתח + שלט</td>
+<td>₪800-1,000</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">רנגלר</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2018+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>רנגלר</td>
+<td>2018+</td>
+<td>מפתח חכם</td>
+<td>₪1,100-1,400</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">גראנד צ'ירוקי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2011-2021</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>גראנד צ'ירוקי</td>
+<td>2011-2021</td>
+<td>מפתח חכם</td>
+<td>₪1,100-1,400</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">גראנד צ'ירוקי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2022+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם מתקדם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,300-1,700</td>
+<tr>
+<td>גראנד צ'ירוקי</td>
+<td>2022+</td>
+<td>מפתח חכם מתקדם</td>
+<td>₪1,300-1,700</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קומפאס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2017+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,300</td>
+<tr>
+<td>קומפאס</td>
+<td>2017+</td>
+<td>מפתח חכם</td>
+<td>₪1,000-1,300</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">גלדיאטור</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">2020+</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מפתח חכם</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100-1,400</td>
+<tr>
+<td>גלדיאטור</td>
+<td>2020+</td>
+<td>מפתח חכם</td>
+<td>₪1,100-1,400</td>
 </tr>
 </tbody>
 </table>
-<h3 class="font-claude-response-subheading text-text-100 mt-1 -mb-1.5"></h3>
+<h3></h3>
 <h2>שאלות ותשובות</h2>
 <div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה שחזור מפתח לרכב?</h4><div class="faq-answer"><p>מחיר השחזור תלוי בסוג העבודה וסוג הרכב. לרוב המחיר נע בין 650 ל 1600 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשחזר מפתח לרכב?</h4><div class="faq-answer"><p>בממוצע שעה, לפעמים יותר לפעמים פחות.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשחזר?</h4><div class="faq-answer"><p>כמובן. המנעולנים המנוסים של KEY4ME יכולים להגיע עד אליכם לשחזר.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם שירות נייד?</h4><div class="faq-answer"><p>כן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מורשה?</h4><div class="faq-answer"><p>בוודאי!</p></div></div><div class="faq-item"><h4 class="faq-question">יש עליכם המלצות?</h4><div class="faq-answer"><p>כמובן. תוכלו למצוא את פרופיל העסק באיזי ולמצוא שם רק ביקורות חיוביות.</p></div></div><div class="faq-item"><h4 class="faq-question">מתי תוכלו לבוא אלי לשחזר?</h4><div class="faq-answer"><p>כבר עכשיו נוכל לצאת אליך!</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תגיעו?</h4><div class="faq-answer"><p>תוך כמה רגעים!</p></div></div></div>
 <p> </p>
@@ -1199,7 +1183,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="513" height="591" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/review.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="053b7bed6c512267d9c66da2aa94e981"><strong>איתמר שלו</strong></div>
+          <div><strong>איתמר שלו</strong></div>
         </div>
         <p>שירות מקצועי ואדיב, הגיעו עד אלי תוך חצי שעה ושכפלו לי את המפתח במקום. גם המחיר היה ממש זול</p>
       </div>
@@ -1214,7 +1198,7 @@ export const page: PageData = {
       <div class="review-right">
         <div class="review-user">
           <img width="670" height="327" decoding="async" class="user-img" src="/wp-content/uploads/2025/08/Screenshot-2023-09-06-195815.webp" alt="user" loading="lazy">
-          <div data-rocket-location-hash="c88b04ee4d229349bd5c07142a8e55f1"><strong>שירה פרקש</strong></div>
+          <div><strong>שירה פרקש</strong></div>
         </div>
         <p>
           לאחר שאיבדתי את המפתחות לרכב מצאתי את KEY4ME דרך גוגל והטכנאים שלהם נפלו עלי משמיים.
@@ -1325,13 +1309,13 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>`,

@@ -1,0 +1,197 @@
+---
+// Google My Business reviews slider (overall rating: 5.0). Used in the site
+// footer (dark variant) and at the top of the testimonials page (light variant).
+interface Props { lang?: 'he' | 'en'; variant?: 'dark' | 'light'; }
+const { lang = 'he', variant = 'dark' } = Astro.props;
+
+const T = lang === 'en'
+  ? {
+      title: 'Some of our customers on Google',
+      score: '5.0 rating on Google My Business',
+      google: 'Google review',
+      prev: 'Previous review',
+      next: 'Next review',
+    }
+  : {
+      title: 'חלק מהלקוחות שלנו בגוגל',
+      score: 'ציון 5.0 בגוגל מיי ביזנס',
+      google: 'ביקורת גוגל',
+      prev: 'הביקורת הקודמת',
+      next: 'הביקורת הבאה',
+    };
+
+// Link to the business's Google reviews panel.
+const REVIEWS_URL = 'https://www.google.com/search?sca_esv=edf81f750f8b9d51&rlz=1C1ONGR_enIL1062IL1062&sxsrf=AE3TifP-kGsqLsigCp2M_b3qpV-U5Wc2vw:1762155219839&si=AMgyJEtREmoPL4P1I5IDCfuA8gybfVI2d5Uj7QMwYCZHKDZ-E-cND_JRwAKj05_Nrv_TJjWpYlF300ZRFjpgZQ9Zw4FJxG_Im-GjsxKaqc4hpRXtGsa2CBWxRX_nb9QxXHbZOJ3APPT44ETDh6iv5xAoykoEPv7lPO8Ml9RDsRg7DmlTSOzMxbw%3D&q=%D7%A7%D7%99+%D7%A4%D7%95%D7%A8+%D7%9E%D7%99+%D7%9E%D7%A0%D7%A2%D7%95%D7%9C%D7%9F+-+KEY4ME+Reviews&sa=X&ved=2ahUKEwjQtavfu9WQAxXPTKQEHYpTMu8Q0bkNegQINBAD&biw=1600&bih=689&dpr=1.2#lrd=0xa41645a8e1022d41:0x4500a0c30199d52b,1,,,,';
+
+// Real Google My Business reviews. Texts kept verbatim.
+const REVIEWS = [
+  { name: 'Lior Sony', text: 'ממש תודה לצוות קי פור מי, נתקעתי בלי מפתח בכלל אחרי שאיבדתי את כל המפתחות לרכב פורד פוקוס 2003 והגיעו עד אליי תוך חצי שעה לשחזר מפתח חלופי במקום. תודה רבה ממליץ מאוד לכולם על שירות שחזור מפתח לרכב' },
+  { name: 'Che Shum', text: 'תודה רבה לקי פור מי על שחזור המפתח לרכב שלי שבוצע במהירות רבה ובמחיר הוגן מאוד ממליץ מאוד על השירות' },
+  { name: 'kobi badgale', text: 'רוצה להודות לקי פור מי מנעולן. נתקעתי עם השלט מזה מספר חודשים לתיקון שלט הרכב שלי, היה לי קשה למצוא מחיר הוגן וזמינות אפשרות שיגיע שירות עד הבית, הבחור מקצועי וחביב, לצערי לקפה לא היה לו זמן. תקין לי את השלט שכפל לי את המפתח אלוף הבחור ממליץ בחום ובאהבה. נ.ב. הגיע מהר ממה שציפיתי לשמחתי. תודה רבה לכם. יעקב באדגלי, גרר שוקו. שער אפרים.' },
+  { name: 'שמואל דסקל', text: 'הגעתי למצב בעייתי, איבדתי את המפתח היחיד לרכב בשישי אחר הצהריים. התקשרתי לאייל מקי פור מי והוא הגיע תוך פחות משעה למרכז תל אביב. המנעולן היה מקצועי ומנוסה, הסביר לי בדיוק מה הוא עושה ותוך 40 דקות היה לי מפתח חדש מקודד ועובד.' },
+  { name: 'MASTER EDITOR', text: "תודה ל קי פור מי על שירות מעבר לכל הציפיות, מנעולן מקצועי ואמין שהגיע אליי תוך כמה דקות ותיקן לי את הסוויץ' במקום, אחרי השוואה של כמה בעלי מקצוע הוא גם היה הכי זול ונגיש. לגמרי ממליץ עליהם בחום ובאהבה!" },
+  { name: 'Endo', text: 'תודה רבה ל קי פור מי על שירות מצויין עד הבית של שחזור מפתח לרכב, הגיעו לשחזר מפתח לרכב mg במהירות רבה ושחזרו שלט לרכב מ 0 במקום. ממליץ בחום לכולם על השירות תודה רבה!' },
+  { name: 'Ofer Inbar', text: 'מודה מאוד לצוות קי פור מי על שירות מהיר מאוד במחיר מעולה של שכפול מפתח לרכב, הגיעו אלי תוך חצי שעה וסיפקו לי שלט חכם עם אחריות. הצליחו לבצע את העבודה למרות שהיא נחשבת למורכבת יחסית עם מה שבדקתי עם מנעולנים אחרים. מומלץ מאוד' },
+];
+---
+<section class={`gr gr--${variant}`} aria-label={T.title} data-rev-slider>
+  <div class="gr__head">
+    <h2>{T.title}</h2>
+    <a class="gr__score" href={REVIEWS_URL} target="_blank" rel="noopener">
+      <svg class="gr__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.1h6.6c-.1 1.1-.9 2.8-2.5 3.9l3.8 3c2.3-2.1 3.6-5.2 3.6-8.8Z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.8-3c-1 .7-2.4 1.2-4.1 1.2-3.2 0-5.8-2.1-6.8-5l-3.9 3C3.3 21.3 7.3 24 12 24Z"/><path fill="#FBBC05" d="M5.2 14.3a7.2 7.2 0 0 1 0-4.6l-4-3a12 12 0 0 0 0 10.7l4-3.1Z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.4-3.3C17.9 1 15.2 0 12 0 7.3 0 3.3 2.7 1.3 6.6l4 3.1c1-2.9 3.6-5 6.7-5Z"/></svg>
+      <span class="gr__stars" aria-hidden="true">★★★★★</span>
+      {T.score}
+    </a>
+  </div>
+  <div class="gr__wrap">
+    <button type="button" class="gr__arrow" data-rev-prev aria-label={T.prev}>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <ul class="gr__track" data-rev-track dir="rtl">
+      {REVIEWS.map((r) => (
+        <li class="gr__card">
+          <span class="gr__stars" aria-label="5/5">★★★★★</span>
+          <blockquote>{r.text}</blockquote>
+          <footer class="gr__meta">
+            <strong>{r.name}</strong>
+            <span>{T.google}</span>
+          </footer>
+        </li>
+      ))}
+    </ul>
+    <button type="button" class="gr__arrow" data-rev-next aria-label={T.next}>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 6-6 6 6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</section>
+
+<script is:inline>
+  // Reviews slider: arrow paging + gentle autoplay (only while visible, stops
+  // on user interaction), plus tap-to-expand for clamped review text.
+  // The script ships once per slider instance, so init runs on DOMContentLoaded
+  // and each root is marked data-gr-ready - every instance gets initialized
+  // exactly once no matter how many copies of the script executed.
+  (function () {
+    function initAll() {
+      document.querySelectorAll('[data-rev-slider]:not([data-gr-ready])').forEach(function (root) {
+        root.setAttribute('data-gr-ready', '');
+        var track = root.querySelector('[data-rev-track]');
+        if (!track) return;
+        var cards = Array.prototype.slice.call(track.querySelectorAll('.gr__card'));
+        if (!cards.length) return;
+        // Direction-agnostic paging: find the card currently snapped to the
+        // track's start edge (right edge in rtl), then scroll by the visual
+        // pixel distance to the target card. getBoundingClientRect deltas map
+        // 1:1 onto scrollBy() in every modern browser, ltr or rtl.
+        var activeIndex = function () {
+          var tr = track.getBoundingClientRect();
+          var best = 0, bestDist = Infinity;
+          for (var i = 0; i < cards.length; i++) {
+            var d = Math.abs(cards[i].getBoundingClientRect().right - tr.right);
+            if (d < bestDist) { bestDist = d; best = i; }
+          }
+          return best;
+        };
+        var goTo = function (index) {
+          index = Math.max(0, Math.min(cards.length - 1, index));
+          var from = cards[activeIndex()].getBoundingClientRect().left;
+          var to = cards[index].getBoundingClientRect().left;
+          track.scrollBy({ left: to - from, behavior: 'smooth' });
+        };
+        var go = function (dir) { goTo(activeIndex() + dir); };
+        var timer = null;
+        var stopped = false;
+        var stopAuto = function () { stopped = true; if (timer) { clearInterval(timer); timer = null; } };
+        var startAuto = function () {
+          if (stopped || timer) return;
+          timer = setInterval(function () {
+            var i = activeIndex();
+            if (i >= cards.length - 1) goTo(0);  // wrap back to the first card
+            else goTo(i + 1);
+          }, 5000);
+        };
+        var prev = root.querySelector('[data-rev-prev]');
+        var next = root.querySelector('[data-rev-next]');
+        if (prev) prev.addEventListener('click', function () { stopAuto(); go(-1); });
+        if (next) next.addEventListener('click', function () { stopAuto(); go(1); });
+        track.addEventListener('pointerdown', stopAuto);
+        track.addEventListener('wheel', stopAuto, { passive: true });
+        track.addEventListener('mouseenter', stopAuto);
+        root.querySelectorAll('.gr__card').forEach(function (card) {
+          card.addEventListener('click', function () { card.classList.toggle('is-open'); });
+        });
+        // Autoplay only while the slider is actually on screen, so it never
+        // scroll-jumps a page the user is reading elsewhere.
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              if (e.isIntersecting) startAuto();
+              else if (timer) { clearInterval(timer); timer = null; }
+            });
+          }, { threshold: 0.3 }).observe(root);
+        } else {
+          startAuto();
+        }
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll);
+    else initAll();
+  })();
+</script>
+
+<style>
+  .gr__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+  .gr__head h2 { font-size: clamp(1.2rem, 2.2vw, 1.5rem); }
+  .gr__score { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; font-size: 0.98rem; text-decoration: none; transition: opacity 0.15s; }
+  .gr__score:hover { opacity: 0.8; text-decoration: underline; text-underline-offset: 3px; }
+  .gr__g { width: 20px; height: 20px; flex-shrink: 0; }
+  .gr__stars { color: #fbbc04; letter-spacing: 2px; font-size: 1.02rem; }
+  .gr__wrap { position: relative; display: flex; align-items: stretch; gap: 10px; }
+  .gr__track {
+    list-style: none; margin: 0; padding: 4px 2px; display: flex; gap: 16px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+    scrollbar-width: none; flex: 1; min-width: 0;
+  }
+  .gr__track::-webkit-scrollbar { display: none; }
+  .gr__card {
+    flex: 0 0 min(340px, 82vw); scroll-snap-align: start;
+    border-radius: var(--radius); padding: 20px 22px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .gr__card blockquote {
+    margin: 0; font-size: 0.93rem; line-height: 1.7;
+    display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden;
+    cursor: pointer;
+  }
+  .gr__card.is-open blockquote { -webkit-line-clamp: unset; }
+  .gr__meta { margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .gr__meta strong { font-size: 0.94rem; }
+  .gr__meta span { font-size: 0.8rem; }
+  .gr__arrow {
+    flex-shrink: 0; align-self: center; width: 40px; height: 40px; border-radius: 50%;
+    display: grid; place-items: center; cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+  .gr__arrow:hover { background: var(--green-600); color: #fff; border-color: transparent; }
+  .gr__arrow svg { width: 20px; height: 20px; }
+  @media (max-width: 640px) { .gr__arrow { display: none; } }
+
+  /* Dark variant - sits on the navy footer */
+  .gr--dark .gr__head h2 { color: #fff; }
+  .gr--dark .gr__score { color: #d6e2f0; }
+  .gr--dark .gr__card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); }
+  .gr--dark .gr__card blockquote { color: #c5d3e3; }
+  .gr--dark .gr__meta strong { color: #fff; }
+  .gr--dark .gr__meta span { color: #8da0b5; }
+  .gr--dark .gr__arrow { border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.06); color: #d6e2f0; }
+
+  /* Light variant - sits on white page content */
+  .gr--light .gr__head h2 { color: var(--navy-800); }
+  .gr--light .gr__score { color: var(--ink-soft); }
+  .gr--light .gr__card { background: var(--bg-soft, #f6f8fb); border: 1px solid var(--line); }
+  .gr--light .gr__card blockquote { color: var(--ink-soft); }
+  .gr--light .gr__meta strong { color: var(--navy-800); }
+  .gr--light .gr__meta span { color: var(--ink-soft); opacity: 0.7; }
+  .gr--light .gr__arrow { border: 1px solid var(--line); background: #fff; color: var(--navy-700); }
+  .gr--light { margin-bottom: 34px; }
+</style>

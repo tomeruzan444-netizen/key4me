@@ -3,6 +3,7 @@ import type { PageData } from './_type';
 export const page: PageData = {
   id: 62836,
   slug: `/שכפול-מפתח-לרכב-באור-יהודה/`,
+  modified: `2026-07-02`,
   kind: `service`,
   metaTitle: `שכפול מפתח לרכב באור יהודה - צפו במחירון`,
   metaDesc: `שכפול מפתח לרכב באור יהודה לרכבים פרטיים ומסחריים. קי פור מי עם ניסיון, ציוד מתקדם ושירות ארצי.`,
@@ -15,115 +16,124 @@ export const page: PageData = {
   noindex: false,
   content: `<p>אנחנו בקי פור מי מבינים עד כמה חשוב לכם לקבל שירות מהיר ומקצועי כשמדובר ב<strong>שכפול מפתח לרכב באור יהודה</strong>. הצוות המנוסה שלנו מגיע לכל נקודה באור יהודה עם ציוד מתקדם ויכולת לטפל בכל סוגי הרכבים.</p>
 <p> </p>
-<p>אור יהודה היא עיר דינמית עם תנועה רבה, ואנחנו מכירים היטב את הצרכים המיוחדים של תושבי האזור. השירות שלנו זמין 24 שעות ביממה, גם במקרים דחופים בשעות הלילה או בסופי השבוע.</p>
+<p>אור יהודה היא עיר דינמית עם תנועה רבה, ואנחנו מכירים היטב את הצרכים המיוחדים של תושבי האזור - ולכן שכפול מפתחות לרכב הוא אחד השירותים השכיחים שאנחנו מספקים כאן. השירות שלנו זמין 24 שעות ביממה, גם במקרים דחופים בשעות הלילה או בסופי השבוע.</p>
+<div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-62836" class="qw-carousel slick-carousel"><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2024/02/KEY4ME-team.webp" alt="הצוות המקצועי שלנו בשטח" loading="lazy"></div><div class="overlay-content"><h3>הצוות המקצועי שלנו בשטח</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/car-key-g344bd8947_1280-1.webp" alt="מפתח סכין מתקפל לרכב" loading="lazy"></div><div class="overlay-content"><h3>מפתח סכין מתקפל לרכב</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/12/bmw-key-min.webp" alt="מגוון שלטים חכמים לרכב" loading="lazy"></div><div class="overlay-content"><h3>מגוון שלטים חכמים לרכב</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2024/07/keyinstuck.webp" alt="עבודה מדויקת על מנעול ההתנעה" loading="lazy"></div><div class="overlay-content"><h3>עבודה מדויקת על מנעול ההתנעה</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/12/הונדה-key.webp" alt="מפתח מקורי מוכן לשכפול" loading="lazy"></div><div class="overlay-content"><h3>מפתח מקורי מוכן לשכפול</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2024/07/Car-locksmith-.webp" alt="חיתוך מפתח במכונה מקצועית" loading="lazy"></div><div class="overlay-content"><h3>חיתוך מפתח במכונה מקצועית</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/08/istockphoto-1227620374-612x612-2.webp" alt="קידוד וחיתוך מדויק לכל דגם" loading="lazy"></div><div class="overlay-content"><h3>קידוד וחיתוך מדויק לכל דגם</h3></div></div><div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/guy-ge3c68412c_1280-1-1.webp" alt="מפתח חדש, מוכן בידיים שלכם" loading="lazy"></div><div class="overlay-content"><h3>מפתח חדש, מוכן בידיים שלכם</h3></div></div></div><div id="qw-grid-carousel-62836-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>
+
 <p> </p>
 <h2 style="font-size: 24px;"><span style="color: #008000;">מחירון שכפול מפתחות</span> לרכב באור יהודה</h2>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">סוג הרכב</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טווח מחירים</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">הערות</th>
+<table>
+<thead>
+<tr>
+<th>סוג הרכב</th>
+<th>טווח מחירים</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לניסאן</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דגמים חדשים עם ProPILOT יקרים יותר</td>
+<tr>
+<td>שכפול מפתח לניסאן</td>
+<td>300 - 800 ש"ח</td>
+<td>דגמים חדשים עם ProPILOT יקרים יותר</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לטויוטה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קורולה/יאריס זולים יותר, RAV4/לנדקרוזר יקרים יותר</td>
+<tr>
+<td>שכפול מפתח לטויוטה</td>
+<td>300 - 800 ש"ח</td>
+<td>קורולה/יאריס זולים יותר, RAV4/לנדקרוזר יקרים יותר</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לשברולט</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ספארק/סוניק בסיסיים, טראקס/טאהו מתקדמים</td>
+<tr>
+<td>שכפול מפתח לשברולט</td>
+<td>300 - 800 ש"ח</td>
+<td>ספארק/סוניק בסיסיים, טראקס/טאהו מתקדמים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח ליונדאי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">i10/i20 זולים, טוסון/סנטה-פה יקרים יותר</td>
+<tr>
+<td>שכפול מפתח ליונדאי</td>
+<td>300 - 800 ש"ח</td>
+<td>i10/i20 זולים, טוסון/סנטה-פה יקרים יותר</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לפורד</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פיאסטה/פוקוס סטנדרט, מוסטנג/אקספלורר מורכבים</td>
+<tr>
+<td>שכפול מפתח לפורד</td>
+<td>300 - 800 ש"ח</td>
+<td>פיאסטה/פוקוס סטנדרט, מוסטנג/אקספלורר מורכבים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח למיצובישי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מיראז' פשוט, אאוטלנדר/פאג'רו מתקדמים</td>
+<tr>
+<td>שכפול מפתח למיצובישי</td>
+<td>300 - 800 ש"ח</td>
+<td>מיראז' פשוט, אאוטלנדר/פאג'רו מתקדמים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח למאזדה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מערכות פשוטות יחסית</td>
+<tr>
+<td>שכפול מפתח למאזדה</td>
+<td>300 - 800 ש"ח</td>
+<td>מערכות פשוטות יחסית</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לקיה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">פיקנטו/ריו בסיסיים, ספורטאז'/סורנטו יקרים</td>
+<tr>
+<td>שכפול מפתח לקיה</td>
+<td>300 - 800 ש"ח</td>
+<td>פיקנטו/ריו בסיסיים, ספורטאז'/סורנטו יקרים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לסקודה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">440 - 1200 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טכנולוגיית VAG מתקדמת</td>
+<tr>
+<td>שכפול מפתח לסקודה</td>
+<td>440 - 1200 ש"ח</td>
+<td>טכנולוגיית VAG מתקדמת</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לרנו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">350 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">קליאו/מגאן סטנדרט, קדג'ר/קולאוס מורכבים</td>
+<tr>
+<td>שכפול מפתח לרנו</td>
+<td>350 - 800 ש"ח</td>
+<td>קליאו/מגאן סטנדרט, קדג'ר/קולאוס מורכבים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לפיג'ו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">400 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">208/2008 זולים, 3008/5008 יקרים יותר</td>
+<tr>
+<td>שכפול מפתח לפיג'ו</td>
+<td>400 - 800 ש"ח</td>
+<td>208/2008 זולים, 3008/5008 יקרים יותר</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לסיטרואן</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">400 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">C3/C4 בסיסיים, C5 Aircross מתקדם</td>
+<tr>
+<td>שכפול מפתח לסיטרואן</td>
+<td>400 - 800 ש"ח</td>
+<td>C3/C4 בסיסיים, C5 Aircross מתקדם</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לסוזוקי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">300 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מערכות פשוטות יחסית, אמינות גבוהה</td>
+<tr>
+<td>שכפול מפתח לסוזוקי</td>
+<td>300 - 800 ש"ח</td>
+<td>מערכות פשוטות יחסית, אמינות גבוהה</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח להונדה</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">400 - 800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">ג'אז/סיויק זולים, CR-V/אקורד יקרים</td>
+<tr>
+<td>שכפול מפתח להונדה</td>
+<td>400 - 800 ש"ח</td>
+<td>ג'אז/סיויק זולים, CR-V/אקורד יקרים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח למרצדס</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 - 1,500 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דורש תכנות מורכב + שבב Keyless Go</td>
+<tr>
+<td>שכפול מפתח למרצדס</td>
+<td>800 - 1,500 ש"ח</td>
+<td>דורש תכנות מורכב + שבב Keyless Go</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לאאודי</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">900 - 1,600 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מערכת MMI מתקדמת, דורש ציוד מיוחד</td>
+<tr>
+<td>שכפול מפתח לאאודי</td>
+<td>900 - 1,600 ש"ח</td>
+<td>מערכת MMI מתקדמת, דורש ציוד מיוחד</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לבי-אמ-וו</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">900 - 1,800 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">הכי מורכב - CAS4/FEM מערכות</td>
+<tr>
+<td>שכפול מפתח לבי-אמ-וו</td>
+<td>900 - 1,800 ש"ח</td>
+<td>הכי מורכב - CAS4/FEM מערכות</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח לפולקסווגן</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">500 - 900 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">גולף/פולו סטנדרט, טיגואן/טוארג מורכבים</td>
+<tr>
+<td>שכפול מפתח לפולקסווגן</td>
+<td>500 - 900 ש"ח</td>
+<td>גולף/פולו סטנדרט, טיגואן/טוארג מורכבים</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">שכפול מפתח למיני</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">800 - 1,400 ש"ח</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">טכנולוגיית BMW, דורש תכנות CAS</td>
+<tr>
+<td>שכפול מפתח למיני</td>
+<td>800 - 1,400 ש"ח</td>
+<td>טכנולוגיית BMW, דורש תכנות CAS</td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+
+<p>המחירון שלמעלה משקף את העלות הריאלית של שירות שכפול מפתח רכב לפי יצרן ודגם, כך שתדעו מראש בערך למה לצפות עוד לפני שהצוות מגיע.</p>
 <h2></h2>
 <h2 style="font-size: 24px;"><span style="color: #008000;">הטכנולוגיות המתקדמות</span> של 2026 בשכפול מפתחות</h2>
 <p>השירותים שלנו מתעדכנים כל הזמן עם הטכנולוגיות החדישות ביותר. אנחנו משתמשים במכשירי קידוד מתקדמים המסוגלים לטפל במערכות אימובילייזר מורכבות ומפתחות חכמים.</p>
@@ -139,7 +149,7 @@ export const page: PageData = {
 <p> </p>
 <div style="background-color: #e8f5e9; border-right: 4px solid #008000; padding: 20px; margin: 30px 0;">
 <h3 style="color: #008000; margin-top: 0;">זמינים 24 שעות ביממה, 7 ימים בשבוע</h3>
-<p style="margin-bottom: 0;">אנחנו בקי פור מי זמינים עבורכם בכל שעה. שירות מהיר, מקצועי ואמין עם הגעה מיידית לכל נקודה באור יהודה.</p>
+<p style="margin-bottom: 0;">אנחנו בקי פור מי זמינים עבורכם בכל שעה. שירות מהיר, מקצועי ואמין עם הגעה מיידית לכל נקודה באור יהודה, כולל שכפול מפתח לרכב עד הבית או המשרד - כדי שלא תצטרכו לזוז ממקומכם.</p>
 <p> </p>
 </div>
 <h2></h2>
@@ -153,10 +163,17 @@ export const page: PageData = {
 <div style="background-color: #fff9e6; border: 2px solid #FFA500; padding: 15px; margin: 25px 0; border-radius: 5px;"><strong>טיפ חשוב:</strong> תמיד כדאי לשמור על מפתח רזרבי במקום בטוח בבית. זה יחסוך לכם זמן וכסף במקרה של אובדן או נזק למפתח הראשי.</div>
 <h2></h2>
 <h2 style="font-size: 24px;"><span style="color: #008000;">מיקומים מיוחדים</span> באור יהודה</h2>
-<p>אנחנו מכירים כל פינה באור יהודה ומגיעים לכל מיקום בעיר. בין אם אתם נתקעים ליד קניון אור יהודה, במתחם התעשייה או באזורי המגורים השונים - הצוות שלנו יגיע אליכם במהירות.</p>
+<p>אנחנו מכירים כל פינה באור יהודה ומגיעים לכל מיקום בעיר. בין אם אתם נתקעים ליד קניון אור יהודה, במתחם התעשייה או באזורי המגורים השונים - הצוות שלנו יגיע אליכם במהירות. לא אחת הפנייה מסתכמת בשכפול שלט לרכב בודד שהפסיק להגיב ממש בחניון הקניון - טיפול שלוקח כמה דקות בלבד.</p>
 <p> </p>
-<p>המומחיות שלנו בעבודה עם יצרנים כמו <a href="/שכפול-מפתח-ניסאן/">שכפול מפתח ניסאן</a> מאפשרת לנו לטפל בכל דגם ברמת דיוק גבוהה. גם במקרים מיוחדים כמו רכבי יוקרה או משאיות, אנחנו מספקים פתרונות מותאמים.</p>
+<p>המומחיות שלנו בעבודה עם יצרנים כמו <a href="/שכפול-מפתח-ניסאן/">שכפול מפתח ניסאן</a> מאפשרת לנו לטפל בכל דגם ברמת דיוק גבוהה. גם במקרים מיוחדים כמו רכבי יוקרה או משאיות, אנחנו מספקים פתרונות מותאמים. מעבר לשכפול המפתחות עצמם, אנחנו מבצעים גם שכפול שלטים לרכב לדגמים שבהם השלט המקורי נשבר או נשחק עם השנים.</p>
 <p> </p>
 <h2 style="font-size: 24px;"><span style="color: #008000;">סיכום</span></h2>
-<p>אנחנו בקי פור מי גאים להיות הבחירה הראשונה של תושבי אור יהודה לכל נושא של **שכפול מפתח לרכב באור יהודה**. הניסיון, הציוד המתקדם והזמינות 24/7 הופכים אותנו לפתרון המתאים ביותר לכל צרכיכם. צרו קשר עם קי פור מי עוד היום לשירות מהיר ומקצועי.</p>`,
+<p>אנחנו בקי פור מי גאים להיות הבחירה הראשונה של תושבי אור יהודה לכל נושא של **שכפול מפתח לרכב באור יהודה**. הניסיון, הציוד המתקדם והזמינות 24/7 הופכים אותנו לפתרון המתאים ביותר לכל צרכיכם. צרו קשר עם קי פור מי עוד היום לשירות מהיר ומקצועי.</p>
+
+<h2>אזורי השירות שלנו באור יהודה והסביבה</h2>
+<p>באור יהודה אנחנו נותנים מענה מהיר בכל רחבי העיר - מאזור נווה רבין ועד השכונות הסמוכות לצירי התנועה הראשיים. מכיוון שהצוות שלנו נמצא הרבה בזרימה בין אור יהודה ליישובים סביבה, ברוב המקרים אנחנו מגיעים אליכם תוך זמן קצר ומבצעים את שכפול המפתח במקום, ליד הבית או בחניון.</p><p>אנחנו מכסים גם את הערים הגובלות באור יהודה, כך שגם אם נתקעתם ממש על הגבול או בדרך חזרה מהעבודה - זה בתוך אזור הפעילות היומיומי שלנו.</p><ul><li>נווה רבין ומרכז העיר</li><li>יהוד-מונוסון וקריית אונו</li><li>סביון ואזור</li><li>הצירים המובילים לתל אביב</li></ul>
+
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה שכפול מפתח לרכב באור יהודה?</h4><div class="faq-answer"><p>מפתח לרכב יפני או קוריאני נע בסביבות 300-800 ש"ח, ואילו מרצדס, אאודי או ב.מ.וו יכולים להגיע ל-900-1,800 ש"ח. הטווח תלוי בדגם וברמת האבטחה - נשמח לתת הצעת מחיר בטלפון 03-556-0638. חשוב לזכור שמחיר שכפול מפתח יכול להשתנות גם אם יש צורך בתכנות שלט נוסף או בטיפול במערכת אימובילייזר מורכבת יותר.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה מהר אתם מגיעים לשכפל מפתח באור יהודה?</h4><div class="faq-answer"><p>אנחנו מכירים היטב את אור יהודה ומגיעים לכל נקודה בעיר במהירות, בין אם ליד קניון אור יהודה, במתחם התעשייה או באזורי המגורים. השירות זמין 24/7.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם משכפלים גם מפתחות חכמים ושלטים באור יהודה?</h4><div class="faq-answer"><p>כן, אנחנו מתמחים גם בשכפול מפתחות עם שבב, שלטים חכמים ומערכות Keyless Go, ומשתמשים בציוד קידוד מתקדם שמתאים גם למערכות האבטחה החדישות ביותר. בין אם זה שכפול מפתח חכם לרכב למרצדס עם Keyless Go או משהו פשוט יותר, אנחנו מגיעים עם הפתרון המתאים.</p></div></div><div class="faq-item"><h4 class="faq-question">איבדתי לגמרי את המפתח לרכב - אתם יכולים לעזור?</h4><div class="faq-answer"><p>בהחלט. גם כשאין מפתח מקורי בכלל, אנחנו יכולים לייצר מפתח חדש על בסיס המערכת ברכב, וזה חוסך לכם גרירה יקרה למוסך והמון זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב?</h4><div class="faq-answer"><p>ברוב הרכבים הנפוצים התהליך אורך כחצי שעה עד שעה, כולל הכנת המפתח והקידוד למערכת האימובילייזר. ברכבי יוקרה זה עשוי לקחת קצת יותר בגלל מורכבות התכנות.</p></div></div><div class="faq-item"><h4 class="faq-question">למה שכפול מפתח למרצדס או ב.מ.וו יקר יותר?</h4><div class="faq-answer"><p>כי המערכות שלהם, כמו CAS4 ו-FEM, מורכבות ודורשות ציוד ותוכנה מיוחדים. לכן הטווח שם גבוה יותר, בסביבות 900-1,800 ש"ח, בניגוד לרכב יפני סטנדרטי.</p></div></div><div class="faq-item"><h4 class="faq-question">מה כדאי לעשות כדי לחסוך בעלות שכפול המפתח?</h4><div class="faq-answer"><p>העצה שלנו: לשכפל מפתח רזרבי כשעדיין יש לכם מפתח מקורי תקין. שכפול ממפתח קיים זול ומהיר יותר משחזור מאפס אחרי שאיבדתם את המפתח היחיד.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם נותנים אחריות על המפתח המשוכפל?</h4><div class="faq-answer"><p>כן, אנחנו נותנים אחריות מלאה על העבודה ומשתמשים רק בחומרים איכותיים מהיצרן או מחברות מקבילות מוכרות, כדי שהמפתח יעבוד חלק לאורך זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מטפלים גם ברכבים היברידיים וחשמליים?</h4><div class="faq-answer"><p>כן, רכבים היברידיים וחשמליים דורשים גישה טכנית מיוחדת, ויש לנו את הציוד והידע לטפל בהם ברמת דיוק גבוהה גם באור יהודה.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם עובדים גם בלילה ובסופי שבוע באור יהודה?</h4><div class="faq-answer"><p>כן, אנחנו זמינים 24 שעות ביממה, 7 ימים בשבוע. גם אם נשארתם בלי מפתח באמצע הלילה או בשבת, נגיע אליכם באור יהודה בהקדם.</p></div></div><div class="faq-item"><h4 class="faq-question">המפתח שלי נשבר - אפשר לשכפל ממנו?</h4><div class="faq-answer"><p>כן, אנחנו מתמחים גם במקרים מאתגרים של מפתחות שבורים או פגומים, ויכולים לייצר לכם מפתח חדש ותקין גם כשהמפתח המקורי כבר לא במצב טוב.</p></div></div></div>
+`,
 };

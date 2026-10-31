@@ -7,11 +7,11 @@ export default defineConfig({
   trailingSlash: 'always',
   compressHTML: true,
   build: {
-    inlineStylesheets: 'auto',
+    inlineStylesheets: 'always',
     format: 'directory',
   },
-  prefetch: {
-    prefetchAll: true,
-    defaultStrategy: 'viewport',
-  },
+  // Prefetch disabled: it was the only client JS left in the critical path and
+  // the source of a forced reflow (it reads link geometry). Pages are static and
+  // light, so navigation stays fast without it — and now zero render-path JS.
+  prefetch: false,
 });

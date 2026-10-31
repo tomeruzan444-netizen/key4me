@@ -4,7 +4,7 @@ export const page: PageData = {
   id: 62250,
   slug: `/פורץ-רכבים-ברעננה/`,
   kind: `service`,
-  metaTitle: `פורץ רכבים ברעננה 24/7 - קי פור מי | הגעה תוך 20 דקות`,
+  metaTitle: `פורץ רכבים ברעננה 24/7 - קי פור מי | הגעה מהירה`,
   metaDesc: `ננעלתם מחוץ לרכב ברעננה? אני פורץ רכבים מוסמך ומנוסה מטעם קי פור מי. הגעה מיידית, פריצה ללא נזק, כולל רכבי יוקרה ונעילת וואקום. זמינות 24/7.`,
   canonical: `https://www.keyforme.co.il/%d7%a4%d7%95%d7%a8%d7%a5-%d7%a8%d7%9b%d7%91%d7%99%d7%9d-%d7%91%d7%a8%d7%a2%d7%a0%d7%a0%d7%94/`,
   h1: `פורץ רכבים ברעננה - מידע ומחירי פריצה`,
@@ -29,86 +29,81 @@ export const page: PageData = {
 
 
 
-<p>ננעלתם מחוץ לרכב באמצע היום או בשעת לילה מאוחרת? שמי אייל, ואני פורץ רכבים ברעננה מוסמך מטעם קי פור מי. עם ניסיון של מעל 15 שנים בתחום הרכב והמנעולנות, אנו מבצע פריצות מדויקות, מהירות וללא כל נזק לדלת או למנעול.</p>
-<p>אנחנו מעניקים שירותי פריצה ברעננה והסביבה לכל סוגי הרכבים - פרטיים, מסחריים ורכבי יוקרה. הזמינות שלי היא 24 שעות ביממה, כולל סופי שבוע וחגים, כדי שתוכלו לחזור לדרך במהירות ובבטחה.</p>
+<p>ננעלתם מחוץ לרכב באמצע היום או בשעת לילה מאוחרת? שמי אייל, ואני פורץ רכבים ברעננה מוסמך מטעם קי פור מי. עם ניסיון של מעל 15 שנים בתחום הרכב והמנעולנות, אנחנו מבצעים פריצות מדויקות, מהירות וללא כל נזק לדלת או למנעול.</p>
+<p>אנחנו מעניקים שירותי פריצה ברעננה והסביבה לכל סוגי הרכבים - פרטיים, מסחריים ורכבי יוקרה. הזמינות שלנו היא 24 שעות ביממה, כולל סופי שבוע וחגים, כדי שתוכלו לחזור לדרך במהירות ובבטחה.</p>
+<div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-62250" class="qw-carousel slick-carousel">
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/unlocking-edited.webp" alt="פתיחת רכב נעול בעזרת כלי מקצועי" loading="lazy"></div><div class="overlay-content"><h3>פתיחת רכב נעול בעזרת כלי מקצועי</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/פורץ-רכבים-בנשר-חתוך.webp" alt="פריצת רכב מקצועית בשטח" loading="lazy"></div><div class="overlay-content"><h3>פריצת רכב מקצועית בשטח</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/10/פורץ-רכבים-1.png" alt="פתיחת רכב נעול - שירות פריצה מקצועי" loading="lazy"></div><div class="overlay-content"><h3>פתיחת רכב נעול - שירות פריצה מקצועי</h3></div></div>
+    </div><div id="qw-grid-carousel-62250-arrows" class="qw-arrows">
+      <button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button>
+      <button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button>
+    </div></div>
+
 <p>&nbsp;</p>
 <h2>מחירון פריצת רכב ברעננה</h2>
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">סוג השירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">מחיר משוער (₪)</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">הערות</th>
+<th>סוג השירות</th>
+<th>מחיר משוער (₪)</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פריצת רכב רגיל</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250-450</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">בהתאם לסוג הנעילה</td>
+<td>פריצת רכב רגיל</td>
+<td>250-450</td>
+<td>בהתאם לסוג הנעילה</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פריצת רכב עם נעילת וואקום</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">550-750</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מורכב יותר, דורש ציוד ייעודי</td>
+<td>פריצת רכב עם נעילת וואקום</td>
+<td>550-750</td>
+<td>מורכב יותר, דורש ציוד ייעודי</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פריצת רכב יוקרה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600-800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">בהתאם לסוג הדגם והמערכת</td>
+<td>פריצת רכב יוקרה</td>
+<td>600-800</td>
+<td>בהתאם לסוג הדגם והמערכת</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">חילוץ מפתחות שננעלו בתא מטען</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250-400</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לפי גישה למפתח</td>
+<td>חילוץ מפתחות שננעלו בתא מטען</td>
+<td>250-400</td>
+<td>לפי גישה למפתח</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">שירות לילה / שבת</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תוספת 50-100 ₪</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לפי השעה והמיקום</td>
+<td>שירות לילה / שבת</td>
+<td>תוספת 50-100 ₪</td>
+<td>לפי השעה והמיקום</td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
-<div class="flex"></div>
+
 </div>
-</div>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
 <p>&nbsp;</p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">צריכים פורץ רכבים ברעננה? זמינות בכל שעה</h2>
-<p>אין רגע מלחיץ יותר מלגלות שהמפתחות ננעלו ברכב - במיוחד כשיש פגישה חשובה או ילד מחכה מאחור. לכן, אני מבטיח זמינות בכל שעה ובכל מזג אוויר.<br>
+<h2 id="">צריכים פורץ רכבים ברעננה? זמינות בכל שעה</h2>
+<p>אין רגע מלחיץ יותר מלגלות שהמפתחות ננעלו ברכב - במיוחד כשיש פגישה חשובה או ילד מחכה מאחור. לכן, אנחנו מבטיחים זמינות בכל שעה ובכל מזג אוויר.<br>
 התקשרו אלינו, ותקבלו מענה מיידי, הערכת זמנים מדויקת ומחיר שקוף מראש.</p>
 <p>&nbsp;</p>
 <p>אם אתם מחפשים פורץ רכבים מוסמך ברעננה שמגיע במהירות, מעניק שירות אמין ובעל ניסיון אמיתי - קי פור מי כאן בשבילכם.<br>
 חייגו עכשיו ותוך דקות נהיה במקום עם פתרון מהיר, יעיל וללא נזק.</p>
 <p>&nbsp;</p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">אמינות לפני הכל</h2>
-<p>כשמזמינים פורץ רכבים חשוב לדעת למי פונים. אני מאמין ששירות טוב מתחיל בראש שקט ובאמון מלא. כל פריצה מתבצעת אך ורק לבעל הרכב לאחר זיהוי ואישור. כך אני מבטיח שכל ביצוע הוא חוקי, אחראי ובטוח.</p>
-<p>הלקוחות שלי ברעננה כבר יודעים - כשפונים אלינו, מקבלים שירות אמין, מקצועי ודיסקרטי, בלי קיצורי דרך ובלי הפתעות במחיר.<br>
-המטרה שלי היא שתצאו מהמצב הלא נעים הזה מהר, עם חיוך - ועם הידיעה שיש לכם פורץ קבוע שאפשר לסמוך עליו בכל מצב.</p>
-<p>&nbsp;</p>`,
+<h2 id="">אמינות לפני הכל</h2>
+<p>כשמזמינים פורץ רכבים חשוב לדעת למי פונים. אנחנו מאמינים ששירות טוב מתחיל בראש שקט ובאמון מלא. כל פריצה מתבצעת אך ורק לבעל הרכב לאחר זיהוי ואישור. כך אנחנו מבטיחים שכל ביצוע הוא חוקי, אחראי ובטוח.</p>
+<p>הלקוחות שלנו ברעננה כבר יודעים - כשפונים אלינו, מקבלים שירות אמין, מקצועי ודיסקרטי, בלי קיצורי דרך ובלי הפתעות במחיר.<br>
+המטרה שלנו היא שתצאו מהמצב הלא נעים הזה מהר, עם חיוך - ועם הידיעה שיש לכם פורץ קבוע שאפשר לסמוך עליו בכל מצב.</p>
+<p>&nbsp;</p>
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה מהר תגיעו אליי לפריצת רכב ברעננה?</h4><div class="faq-answer"><p>אנחנו זמינים ברעננה 24 שעות ביממה ומגיעים במהירות, לרוב תוך זמן קצר מרגע הקריאה. ברגע שתתקשרו נדע לתת לכם הערכת זמן מדויקת לפי המיקום המדויק שלכם בעיר.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה פריצת רכב ברעננה?</h4><div class="faq-answer"><p>פריצת רכב רגיל ברעננה נעה בסביבות 250 עד 450 שקלים בהתאם לסוג הנעילה, רכב עם נעילת וואקום כ-550 עד 750 שקלים ורכב יוקרה כ-600 עד 800 שקלים. אשמח לתת לכם מחיר שקוף מראש בטלפון 03-556-0638.</p></div></div><div class="faq-item"><h4 class="faq-question">האם הפריצה תגרום נזק לרכב?</h4><div class="faq-answer"><p>לא. אנחנו עובדים עם ציוד מקצועי ומבצעים את הפריצה בצורה מדויקת ועדינה, ללא נזק לדלת או למנעול. המטרה שלנו היא לפתוח לכם את הרכב בבטחה ולהחזיר אתכם לדרך.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם פורצים גם רכבי יוקרה ורכבים חדשים?</h4><div class="faq-answer"><p>כן, אנחנו מטפלים בכל סוגי הרכבים - פרטיים, מסחריים ורכבי יוקרה. לרכבי יוקרה ולדגמים חדשים יש מערכות נעילה מורכבות יותר, ולכן אנחנו מגיעים עם ציוד ייעודי המתאים בדיוק לדגם.</p></div></div><div class="faq-item"><h4 class="faq-question">המפתחות ננעלו לי בתא המטען, מה עושים?</h4><div class="faq-answer"><p>זו קריאה נפוצה, ואנחנו יודעים לחלץ מפתחות שננעלו בתא המטען. העלות בדרך כלל בסביבות 250 עד 400 שקלים לפי הגישה למפתח, ואנחנו עושים זאת ללא נזק לרכב.</p></div></div><div class="faq-item"><h4 class="faq-question">האם יש תוספת תשלום בלילה או בשבת?</h4><div class="faq-answer"><p>כן, לשירות בשעות הלילה או בשבת יש תוספת קטנה של כ-50 עד 100 שקלים לפי השעה והמיקום. אנחנו תמיד אומרים לכם את המחיר המלא מראש כדי שלא יהיו הפתעות.</p></div></div><div class="faq-item"><h4 class="faq-question">איך אני יודע שאתם פורצים רק לבעל הרכב?</h4><div class="faq-answer"><p>כל פריצה מתבצעת אך ורק לאחר זיהוי ואישור שאתם בעלי הרכב. אנחנו מקפידים על כך בקפדנות כדי שכל ביצוע יהיה חוקי, אחראי ובטוח, וזה חלק חשוב מהאמינות של השירות שלנו.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם זמינים גם באמצע הלילה ובחגים?</h4><div class="faq-answer"><p>כן, אנחנו זמינים ברעננה 24 שעות ביממה, כולל סופי שבוע וחגים ובכל מזג אוויר. מצב של נעילה מחוץ לרכב לא מחכה לשעות נוחות, ולכן אנחנו כאן בשבילכם בכל שעה.</p></div></div><div class="faq-item"><h4 class="faq-question">מה עדיף - לנסות לפרוץ לבד או להזמין אתכם?</h4><div class="faq-answer"><p>אנחנו ממליצים בחום לא לנסות לפרוץ לבד, כי ניסיונות עצמיים לרוב גורמים נזק לדלת, למנעול או לזגגות. פורץ מקצועי פותח את הרכב מהר ובלי נזק, מה שיוצא לכם משתלם יותר בסופו של דבר.</p></div></div><div class="faq-item"><h4 class="faq-question">אילו פרטים כדאי למסור לכם בטלפון?</h4><div class="faq-answer"><p>כדאי למסור לי את סוג הרכב והדגם, את המיקום המדויק ברעננה ומה בדיוק קרה - מפתח שננעל בפנים, מפתח שאבד או תקלה בנעילה. כך אנחנו מגיעים מוכנים עם הציוד המתאים.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם נותנים שירות רק ברעננה או גם בסביבה?</h4><div class="faq-answer"><p>אנחנו נותנים שירות ברעננה ובכל היישובים בסביבה. אם ננעלתם מחוץ לרכב באזור, פשוט תתקשרו ונגיע אליכם במהירות.</p></div></div></div>
+`,
 };

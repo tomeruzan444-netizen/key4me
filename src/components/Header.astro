@@ -1,15 +1,22 @@
 ---
 import { SITE, MAIN_NAV } from '../consts';
+interface Props { lang?: 'he' | 'en'; }
+const { lang = 'he' } = Astro.props;
 const path = Astro.url.pathname;
 const isActive = (href?: string) =>
   href && (href === '/' ? path === '/' : path.startsWith(href));
+// Header UI strings per page language (the nav links themselves stay Hebrew -
+// they point to Hebrew pages).
+const T = lang === 'en'
+  ? { home: 'Homepage', badge: 'Nationwide service · 24/7', nav: 'Main navigation', menu: 'Menu', wa: 'WhatsApp', callNow: 'Call now' }
+  : { home: 'דף הבית', badge: 'שירות בפריסה ארצית · 24/7', nav: 'ניווט ראשי', menu: 'תפריט', wa: 'וואטסאפ', callNow: 'חייגו עכשיו' };
 ---
 
 <header class="site-header" id="site-header">
   <!-- Utility / top bar -->
   <div class="topbar">
     <div class="container topbar__inner">
-      <a href="/" class="brand" aria-label={`${SITE.name} - דף הבית`}>
+      <a href="/" class="brand" aria-label={`${SITE.name} - ${T.home}`}>
         <img
           src="/wp-content/uploads/2023/09/cropped-cropped-cropped-KEY4ME-2.png"
           alt={SITE.name}
@@ -24,7 +31,7 @@ const isActive = (href?: string) =>
       <div class="topbar__actions">
         <span class="topbar__badge">
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-6.3-7-11a7 7 0 1 1 14 0c0 4.7-7 11-7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
-          שירות בפריסה ארצית · 24/7
+          {T.badge}
         </span>
         <a href={`tel:${SITE.phoneMobileIntl}`} class="topbar__phone">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.6 15.6 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1l-2.1 2.3Z"/></svg>
@@ -35,11 +42,11 @@ const isActive = (href?: string) =>
   </div>
 
   <!-- Main navigation -->
-  <nav class="navbar" aria-label="ניווט ראשי">
+  <nav class="navbar" aria-label={T.nav}>
     <div class="container navbar__inner">
       <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" id="nav-toggle">
         <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span>תפריט</span>
+        <span>{T.menu}</span>
       </button>
 
       <ul class="nav">
@@ -66,7 +73,7 @@ const isActive = (href?: string) =>
         ))}
       </ul>
 
-      <a href={`https://wa.me/${SITE.whatsapp}`} class="navbar__wa" target="_blank" rel="noopener" aria-label="וואטסאפ">
+      <a href={`https://wa.me/${SITE.whatsapp}`} class="navbar__wa" target="_blank" rel="noopener" aria-label={T.wa}>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.6-.3.3c-.1.1-.3.3-.1.6.1.3.7 1.1 1.4 1.8.9.8 1.7 1.1 2 1.2.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
       </a>
     </div>
@@ -92,7 +99,7 @@ const isActive = (href?: string) =>
       ))}
     </ul>
     <div class="mobile-nav__cta">
-      <a href={`tel:${SITE.phoneMobileIntl}`} class="btn btn--primary btn--block btn--lg">חייגו עכשיו · {SITE.phoneMobile}</a>
+      <a href={`tel:${SITE.phoneMobileIntl}`} class="btn btn--urgent btn--block btn--lg">{T.callNow} · {SITE.phoneMobile}</a>
     </div>
   </div>
 </header>
@@ -198,10 +205,14 @@ const isActive = (href?: string) =>
     .brand__text small { display: none; }
     .topbar__badge { display: none; }
     .topbar__inner { min-height: 56px; }
+    .topbar__phone {
+      font-size: 0.86rem; padding: 7px 13px; gap: 6px; white-space: nowrap; flex-shrink: 0;
+    }
+    .topbar__phone svg { width: 15px; height: 15px; }
   }
 </style>
 
-<script>
+<script is:inline>
   const toggle = document.getElementById('nav-toggle');
   const drawer = document.getElementById('mobile-nav');
   if (toggle && drawer) {

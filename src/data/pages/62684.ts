@@ -29,73 +29,77 @@ export const page: PageData = {
 
 
 
-<p>אני עובד בתחום המנעולנות והרכב והבית כבר שנים רבות, ולמדתי שאחד האתגרים הכי מתסכלים שבעלי רכב נתקלים בו הוא בעיות עם קודן הרכב. כשהקודן מתקלקל או שהרכב פשוט לא מתניע, זה יכול לשבש את כל היום. בקי פור מי החלטנו להתמקצע בשירותי קודן לרכב, כי הבנו שיש צורך אמיתי בשירות מהיר, מקצועי ואמין. גם בכפר קאסם ובאזור, אנחנו מספקים פתרונות איכותיים לכל בעיה הקשורה לקודן.</p>
+<p>אנחנו עובדים בתחום המנעולנות והרכב והבית כבר שנים רבות, ולמדנו שאחד האתגרים הכי מתסכלים שבעלי רכב נתקלים בו הוא בעיות עם קודן הרכב. כשהקודן מתקלקל או שהרכב פשוט לא מתניע, זה יכול לשבש את כל היום. בקי פור מי החלטנו להתמקצע בשירותי קודן לרכב, כי הבנו שיש צורך אמיתי בשירות מהיר, מקצועי ואמין. גם בכפר קאסם ובאזור, אנחנו מספקים פתרונות איכותיים לכל בעיה הקשורה לקודן.</p>
 <p> </p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מחירון שירותי קודן - טווח מחירים בכפר קאסם (כולל התקנה ותיקון)</h2>
-<div class="group relative">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<h2 id="">מחירון שירותי קודן - טווח מחירים בכפר קאסם (כולל התקנה ותיקון)</h2>
+<div>
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">שירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">טווח מחירים (ש"ח)</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">הערות</th>
+<th>שירות</th>
+<th>טווח מחירים (ש"ח)</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן רגיל</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">400 - 550</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">נקודת ניתוק אחת ​</td>
+<td>ניתוק קודן רגיל</td>
+<td>400 - 550</td>
+<td>נקודת ניתוק אחת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן עם כספת</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">650 - 950</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">גישה מורכבת ​</td>
+<td>ניתוק קודן עם כספת</td>
+<td>650 - 950</td>
+<td>גישה מורכבת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק רגיל כולל התקנה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600 - 800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קודן חדש בסיסי ​</td>
+<td>ניתוק רגיל כולל התקנה</td>
+<td>600 - 800</td>
+<td>קודן חדש בסיסי </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ביקור מנעולן / אבחון</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מתקזז בעבודה ​</td>
+<td>ביקור מנעולן / אבחון</td>
+<td>250</td>
+<td>מתקזז בעבודה </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תיקון קודן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250 - 600</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת מקשים או חיווט ​</td>
+<td>תיקון קודן</td>
+<td>250 - 600</td>
+<td>החלפת מקשים או חיווט </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן חדש סטנדרטי</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">450 - 900</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל קידוד​</td>
+<td>התקנת קודן חדש סטנדרטי</td>
+<td>450 - 900</td>
+<td>כולל קידוד</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת קודן מלאה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">550 - 1,000</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פירוק + התקנה ​</td>
+<td>החלפת קודן מלאה</td>
+<td>550 - 1,000</td>
+<td>פירוק + התקנה </td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
+
 </div>
+
 </div>
 </div>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מה זה בעצם קודן לרכב?</h2>
+<h2 id="">מה זה בעצם קודן לרכב?</h2>
 <p>קודן (אימובילייזר) הוא מערכת אבטחה אלקטרונית שמונעת התנעת הרכב ללא המפתח המקורי. המערכת מתקשרת עם שבב שמוטמע במפתח, וללא אימות נכון - הרכב פשוט לא יתניע.<br>
 זו טכנולוגיה שהציגה את עצמה כבר לפני עשרות שנים, אבל היא עדיין אחד האמצעים היעילים ביותר נגד גניבות רכב.</p>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">התקנת קודן לרכב בכפר קאסם - מתי כדאי להתקין קודן?</h2>
-<p><strong>לאורך השנים, אני ממליץ על התקנת קודן במספר מצבים:</strong></p>
+<h2 id="">התקנת קודן לרכב בכפר קאסם - מתי כדאי להתקין קודן?</h2>
+<p><strong>לאורך השנים, אנחנו ממליצים על התקנת קודן במספר מצבים:</strong></p>
 <ul>
 <li><strong>רכבים יוקרתיים או מבוקשים -</strong> אם יש לכם רכב שנמצא ברשימת הרכבים הנגנבים ביותר, קודן הוא השקעה חכמה. ראיתי לא מעט רכבים שניצלו הודות למערכת הזו.</li>
 <li><strong>תושבי שכונות בסיכון -</strong> יש אזורים קודן (אימובילייזר) הוא מערכת אבטחה אלקטרונית שמונעת התנעת הרכב ללא המפתח המקורי. המערכת מתקשרת עם שבב שמוטמע במפתח, וללא אימות נכון - הרכב פשוט לא יתניע.<br>

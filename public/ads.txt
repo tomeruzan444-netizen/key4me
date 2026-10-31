@@ -1,0 +1,2 @@
+# keyforme.co.il does not sell programmatic ad inventory.
+# This file exists to satisfy crawler requests for /ads.txt (no authorized sellers).

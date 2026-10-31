@@ -13,6 +13,7 @@ interface Props {
   type?: 'website' | 'article';
   noindex?: boolean;
   jsonLd?: object | object[]; // extra page-level structured data
+  lang?: 'he' | 'en';         // page language; drives <html lang/dir> and og:locale
 }
 
 const {
@@ -23,7 +24,11 @@ const {
   type = 'website',
   noindex = false,
   jsonLd,
+  lang = 'he',
 } = Astro.props;
+
+const dir = lang === 'en' ? 'ltr' : 'rtl';
+const ogLocale = lang === 'en' ? 'en_US' : 'he_IL';
 
 const canonicalUrl = canonical ?? new URL(Astro.url.pathname, SITE.domain).href;
 
@@ -53,12 +58,13 @@ const extra = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 const schemas = [businessSchema, ...extra];
 ---
 <!doctype html>
-<html lang="he" dir="rtl" class="no-js">
+<html lang={lang} dir={dir} class="no-js">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="google-site-verification" content="P_cT12OvYEJycuDtJtDhyos1xzGmM8NA1qhm7nLhbDw" />
     <link rel="canonical" href={canonicalUrl} />
     {(noindex || !SITE.indexable) && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#15314f" />
@@ -67,7 +73,7 @@ const schemas = [businessSchema, ...extra];
     <!-- Open Graph -->
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={SITE.name} />
-    <meta property="og:locale" content="he_IL" />
+    <meta property="og:locale" content={ogLocale} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
@@ -81,9 +87,12 @@ const schemas = [businessSchema, ...extra];
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preload" as="style"
-      href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" />
-    <link rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" />
+      href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+      <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" />
+    </noscript>
 
     <link rel="icon" href="/wp-content/uploads/2023/09/cropped-cropped-cropped-KEY4ME-2.png" />
     <link rel="apple-touch-icon" href="/wp-content/uploads/2023/09/cropped-cropped-cropped-KEY4ME-2.png" />
@@ -93,12 +102,24 @@ const schemas = [businessSchema, ...extra];
   </head>
   <body>
     <a href="#main" class="sr-only">דלג לתוכן</a>
-    <Header />
+    <Header lang={lang} />
     <main id="main">
       <slot />
     </main>
-    <Footer />
-    <FloatingContact />
+    <Footer lang={lang} />
+    <FloatingContact lang={lang} />
+
+    <script is:inline>
+      // Table-of-contents links: scroll to the section without touching the
+      // address bar (no #hash appended, unlike a native anchor-link click).
+      document.querySelectorAll('details.toc .toc__nav a[href^="#"]').forEach((a) => {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          const target = document.getElementById(a.getAttribute('href').slice(1));
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    </script>
 
     <script is:inline>
       // Reveal-on-scroll (progressive enhancement)
@@ -121,6 +142,84 @@ const schemas = [businessSchema, ...extra];
         // RTL: "next" advances toward later slides (negative scrollLeft).
         if (next) next.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
         if (prev) prev.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+      });
+    </script>
+
+    <script is:inline>
+      // Live search/filter for long per-manufacturer/per-model price tables.
+      // Scoped to headings that start with the pricing-table prefix, so it never
+      // touches unrelated sections (FAQ, galleries, etc.) on the same page.
+      // Also gives every price row a stable id and, once the user pauses typing,
+      // scrolls to and deep-links (#hash) the best match - a specific model row
+      // when the query hits one, or the whole brand section on a brand-only query.
+      document.querySelectorAll('[data-price-search]').forEach((box) => {
+        const input = box.querySelector('input');
+        const emptyMsg = box.querySelector('[data-price-search-empty]');
+        const article = box.closest('article') || document;
+        if (!input) return;
+        const PREFIX = 'מחירון שכפול מפתחות לרכב';
+        const headings = Array.from(article.querySelectorAll('h2')).filter((h) => h.textContent.trim().startsWith(PREFIX));
+        const sections = headings.map((heading) => {
+          const els = [];
+          let el = heading.nextElementSibling;
+          while (el && el.tagName !== 'H2') { els.push(el); el = el.nextElementSibling; }
+          return { heading, els };
+        });
+        // Stable per-row anchor ids, so a specific model can be scrolled to and
+        // deep-linked, e.g. #price-row-12.
+        let rowCounter = 0;
+        sections.forEach(({ els }) => {
+          els.forEach((el) => el.querySelectorAll('tbody tr').forEach((tr) => {
+            if (!tr.id) tr.id = 'price-row-' + rowCounter++;
+          }));
+        });
+        const scrollToTarget = (el) => {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          if (el.id && history.replaceState) history.replaceState(null, '', '#' + el.id);
+        };
+        let scrollTimer = null;
+        input.addEventListener('input', () => {
+          const q = input.value.trim().toLowerCase();
+          let anyVisible = false;
+          let rowTarget = null; // a single row whose own text matched the query
+          let headingTarget = null; // the heading of a section matched by brand name
+          sections.forEach(({ heading, els }) => {
+            if (!q) {
+              heading.hidden = false;
+              els.forEach((el) => { el.hidden = false; el.querySelectorAll('tbody tr').forEach((tr) => { tr.hidden = false; }); });
+              anyVisible = true;
+              return;
+            }
+            const headingMatch = heading.textContent.toLowerCase().includes(q);
+            let rowMatches = 0;
+            els.forEach((el) => {
+              el.querySelectorAll('tbody tr').forEach((tr) => {
+                const ownMatch = tr.textContent.toLowerCase().includes(q);
+                const match = headingMatch || ownMatch;
+                tr.hidden = !match;
+                if (match) rowMatches++;
+                if (ownMatch && !rowTarget) rowTarget = tr;
+              });
+            });
+            const visible = headingMatch || rowMatches > 0;
+            heading.hidden = !visible;
+            els.forEach((el) => { el.hidden = !visible; });
+            if (visible) anyVisible = true;
+            if (headingMatch && !headingTarget) headingTarget = heading;
+          });
+          if (emptyMsg) emptyMsg.hidden = !q || anyVisible;
+          clearTimeout(scrollTimer);
+          if (q && anyVisible) {
+            // Prefer a specific matched model row over the whole-brand heading.
+            const target = rowTarget || headingTarget;
+            if (target) scrollTimer = setTimeout(() => scrollToTarget(target), 400);
+          }
+        });
+        // Deep link: a shared/bookmarked #price-row-N lands on that row.
+        if (location.hash) {
+          const target = document.getElementById(location.hash.slice(1));
+          if (target && target.tagName === 'TR') setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'center' }), 50);
+        }
       });
     </script>
 

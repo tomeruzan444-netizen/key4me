@@ -32,83 +32,78 @@ export const page: PageData = {
 <p>כשננעלים מחוץ לרכב באמצע היום או בלילה, חשוב לדעת שיש מי שזמין לעזור. קי פור מי מספקים שירות פורץ רכבים בראשון לציון הפועל 24 שעות ביממה, כולל שבתות וחגים. הצוות המקצועי שלנו מגיע במהירות לכל אזור בעיר תוך התחייבות לעבודה נקייה וללא נזק.</p>
 <p>&nbsp;</p>
 <h2>מחירון פריצת רכב בראשון לציון</h2>
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">סוג השירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">מחיר משוער (₪)</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">הערות</th>
+<th>סוג השירות</th>
+<th>מחיר משוער (₪)</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פריצת רכב רגיל</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250-450</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">בהתאם לסוג הנעילה</td>
+<td>פריצת רכב רגיל</td>
+<td>250-450</td>
+<td>בהתאם לסוג הנעילה</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פריצת רכב עם נעילת וואקום</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">550-750</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מורכב יותר, דורש ציוד ייעודי</td>
+<td>פריצת רכב עם נעילת וואקום</td>
+<td>550-750</td>
+<td>מורכב יותר, דורש ציוד ייעודי</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פריצת רכב יוקרה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600-800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">בהתאם לסוג הדגם והמערכת</td>
+<td>פריצת רכב יוקרה</td>
+<td>600-800</td>
+<td>בהתאם לסוג הדגם והמערכת</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">חילוץ מפתחות שננעלו בתא מטען</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250-400</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לפי גישה למפתח</td>
+<td>חילוץ מפתחות שננעלו בתא מטען</td>
+<td>250-400</td>
+<td>לפי גישה למפתח</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">שירות לילה / שבת</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תוספת 50-100 ₪</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לפי השעה והמיקום</td>
+<td>שירות לילה / שבת</td>
+<td>תוספת 50-100 ₪</td>
+<td>לפי השעה והמיקום</td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
-<div class="flex"></div>
+
 </div>
-</div>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
 <p>&nbsp;</p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מתי צריך להזמין פורץ רכבים בראשון לציון?</h2>
+<h2 id="">מתי צריך להזמין פורץ רכבים בראשון לציון?</h2>
 <p>ישנם מצבים רבים בהם נדרש פורץ רכבים בראשון לציון - מפתחות שנשכחו ברכב, נעילה אוטומטית כשהמפתחות בפנים, או מפתח שבור בצילינדר. בכל אחד מהמקרים האלו, מומלץ להזמין איש מקצוע מיומן שמכיר סוגי מנגנונים שונים של רכבים ומבצע את הפתיחה בצורה בטוחה ומדויקת.</p>
+<div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-62648" class="qw-carousel slick-carousel">
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/unlocking-edited.webp" alt="פתיחת רכב נעול בעזרת כלי מקצועי" loading="lazy"></div><div class="overlay-content"><h3>פתיחת רכב נעול בעזרת כלי מקצועי</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/פורץ-רכבים-בנשר-חתוך.webp" alt="פריצת רכב מקצועית בשטח" loading="lazy"></div><div class="overlay-content"><h3>פריצת רכב מקצועית בשטח</h3></div></div>
+      <div class="qw-overlay-wrap"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/10/פורץ-רכבים-1.png" alt="פתיחת רכב נעול - שירות פריצה מקצועי" loading="lazy"></div><div class="overlay-content"><h3>פתיחת רכב נעול - שירות פריצה מקצועי</h3></div></div>
+    </div><div id="qw-grid-carousel-62648-arrows" class="qw-arrows">
+      <button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button>
+      <button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button>
+    </div></div>
+
 <p>&nbsp;</p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">שירות מקצועי לכל סוגי הרכבים</h2>
+<h2 id="">שירות מקצועי לכל סוגי הרכבים</h2>
 <p>הצוות של קי פור מי מתמחה בפריצה לכל סוגי הרכבים - פרטיים, מסחריים ורכבי יוקרה כאחד. בעזרת ציוד ייעודי וטכנולוגיה מתקדמת, אנו מציעים שירות פורץ רכבים בראשון לציון שמבצע את העבודה תוך שמירה מלאה על תקינות מנעולי הרכב והדלתות.</p>
 <p>&nbsp;</p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מה הזמינות בראשון לציון והסביבה לפריצת רכב?</h2>
+<h2 id="">מה הזמינות בראשון לציון והסביבה לפריצת רכב?</h2>
 <p>כאשר מדובר במקרה חירום, הזמן הוא גורם קריטי. לכן אנו מקפידים על זמינות מלאה בכל אזורי העיר. אם אתה נמצא במרכז ראשון, בשכונות מערב העיר או באזור התעשייה, פורץ רכבים בראשון לציון מטעם קי פור מי יהיה בדרך אליך תוך זמן קצר.</p>
 <p>&nbsp;</p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">האם יש אחריות מלאה על פריצה?</h2>
-<p class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4"><span style="font-size: inherit;">לצוות שלנו ניסיון של שנים בתחום הפריצות והשירותים לרכב, ובכל עבודת פורץ רכבים בראשון לציון אנו מספקים אחריות מלאה ושירות אדיב לכל לקוח. השקיפות, המקצועיות והאמינות הן הערכים שמובילים אותנו בכל קריאה.</span></p>
+<h2 id="">האם יש אחריות מלאה על פריצה?</h2>
+<p><span style="font-size: inherit;">לצוות שלנו ניסיון של שנים בתחום הפריצות והשירותים לרכב, ובכל עבודת פורץ רכבים בראשון לציון אנו מספקים אחריות מלאה ושירות אדיב לכל לקוח. השקיפות, המקצועיות והאמינות הן הערכים שמובילים אותנו בכל קריאה.</span></p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>`,
+<p>&nbsp;</p>
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">מתי צריך להזמין פורץ רכבים בראשון לציון?</h4><div class="faq-answer"><p>אנחנו מגיעים במצבים כמו מפתחות שנשכחו ברכב, נעילה אוטומטית כשהמפתחות בפנים, או מפתח שבור בצילינדר. בכל אחד מהמקרים נבצע את הפתיחה בצורה בטוחה ומדויקת.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה פריצת רכב בראשון לציון?</h4><div class="faq-answer"><p>אצלנו פריצת רכב רגיל נעה בין 250 ל-450 ש"ח, רכב עם נעילת וואקום 550-750 ש"ח ורכב יוקרה 600-800 ש"ח. יש תוספת של 50-100 ש"ח בלילה ובשבת. להצעה מדויקת חייגו 03-556-0638.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה מהר אתם מגיעים בראשון לציון?</h4><div class="faq-answer"><p>אנחנו מקפידים על זמינות מלאה בכל אזורי העיר, ובמקרה חירום נהיה בדרך אליכם תוך זמן קצר, בין אם אתם במרכז ראשון, בשכונות המערב או באזור התעשייה.</p></div></div><div class="faq-item"><h4 class="faq-question">האם הפריצה גורמת נזק לרכב?</h4><div class="faq-answer"><p>לא. אנחנו עובדים עם ציוד ייעודי וטכנולוגיה מתקדמת שמאפשרים לפתוח את הרכב תוך שמירה מלאה על תקינות המנעולים והדלתות, בלי לגרום נזק.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם זמינים גם בלילה ובשבת בראשון לציון?</h4><div class="faq-answer"><p>כן, אנחנו פועלים 24 שעות ביממה, כולל שבתות וחגים. בשעות הלילה ובשבת יש תוספת קטנה בהתאם לשעה ולמיקום.</p></div></div><div class="faq-item"><h4 class="faq-question">נעלתי את המפתחות בתא המטען, אתם יכולים לעזור?</h4><div class="faq-answer"><p>כן, זה מקרה נפוץ שאנחנו מטפלים בו. חילוץ מפתחות שננעלו בתא מטען נע אצלנו בסביבות 250-400 ש"ח, בהתאם לגישה למפתח.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם פורצים גם רכבי יוקרה בראשון לציון?</h4><div class="faq-answer"><p>בהחלט. הצוות שלנו מתמחה בפריצה לכל סוגי הרכבים, כולל פרטיים, מסחריים ורכבי יוקרה, בעזרת ציוד ייעודי המותאם למערכות הדגם.</p></div></div><div class="faq-item"><h4 class="faq-question">האם יש אחריות על פריצת הרכב?</h4><div class="faq-answer"><p>כן, בכל עבודת פורץ רכבים בראשון לציון אנחנו מספקים אחריות מלאה. השקיפות, המקצועיות והאמינות מובילות אותנו בכל קריאה.</p></div></div><div class="faq-item"><h4 class="faq-question">מה ההבדל בין פריצת רכב רגיל לרכב עם נעילת וואקום?</h4><div class="faq-answer"><p>פריצת רכב עם נעילת וואקום מורכבת יותר ודורשת ציוד ייעודי, ולכן היא יקרה יותר. אנחנו מזהים את סוג הנעילה כבר בשטח ובוחרים בשיטה המתאימה.</p></div></div><div class="faq-item"><h4 class="faq-question">האם אתם מטפלים גם ברכבים מסחריים?</h4><div class="faq-answer"><p>כן, אנחנו פורצים גם רכבים מסחריים בראשון לציון. נשמח לדעת מראש את סוג הרכב כדי להגיע עם הציוד המתאים ולסיים מהר.</p></div></div><div class="faq-item"><h4 class="faq-question">איך מזמינים פורץ רכבים בראשון לציון?</h4><div class="faq-answer"><p>פשוט מתקשרים אלינו ל-03-556-0638, מוסרים את המיקום וסוג הרכב, ואנחנו יוצאים אליכם מיד עם כל הציוד הדרוש לפתיחה נקייה.</p></div></div></div>
+`,
 };

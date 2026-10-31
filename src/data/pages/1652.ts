@@ -48,202 +48,188 @@ export const page: PageData = {
 <p><img decoding="async" src="/wp-content/uploads/2023/10/מפתח-שנתקע-בסוויץ.webp" data-lazy-sizes="(max-width: 750px) 100vw, 750px" alt="מפתח שנתקע בסוויץ" width="750" height="400" loading="lazy"></p>
 <h2></h2>
 <h2>טבלת מחירים - חילוץ מפתח מהסוויץ ותיקון (המחירים לא לשבתות וחגים)</h2>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">רכב / דגם</th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מחיר</th>
+<table>
+<thead>
+<tr>
+<th>רכב / דגם</th>
+<th>מחיר</th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מאזדה 2/3</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>מאזדה 2/3</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מאזדה 6/CX-3</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,000</td>
+<tr>
+<td><strong>מאזדה 6/CX-3</strong></td>
+<td>₪800-1,000</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מאזדה CX-5/CX-9</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,200</td>
+<tr>
+<td><strong>מאזדה CX-5/CX-9</strong></td>
+<td>₪900-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>היונדאי i10/i20</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-850</td>
+<tr>
+<td><strong>היונדאי i10/i20</strong></td>
+<td>₪700-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>היונדאי i30/Elantra</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>היונדאי i30/Elantra</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>היונדאי Accent/Getz</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>היונדאי Accent/Getz</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>קיא פיקנטו/ריו</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-850</td>
+<tr>
+<td><strong>קיא פיקנטו/ריו</strong></td>
+<td>₪700-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>קיא סיד/סראטו</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>קיא סיד/סראטו</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>קיא ספורטאז'/סורנטו</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,100</td>
+<tr>
+<td><strong>קיא ספורטאז'/סורנטו</strong></td>
+<td>₪800-1,100</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>טויוטה יאריס/קורולה</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>טויוטה יאריס/קורולה</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>טויוטה קמרי/אוריס</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,000</td>
+<tr>
+<td><strong>טויוטה קמרי/אוריס</strong></td>
+<td>₪800-1,000</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>טויוטה RAV4/Highlander</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,200</td>
+<tr>
+<td><strong>טויוטה RAV4/Highlander</strong></td>
+<td>₪900-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>ניסאן מיקרה/ג'וק</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>ניסאן מיקרה/ג'וק</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>ניסאן קשקאי/X-Trail</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,050</td>
+<tr>
+<td><strong>ניסאן קשקאי/X-Trail</strong></td>
+<td>₪800-1,050</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>ניסאן אלמרה/סנטרה</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>ניסאן אלמרה/סנטרה</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>רנו קליאו/מגאן</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>רנו קליאו/מגאן</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>רנו פלואנס/קפצ'ור</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>רנו פלואנס/קפצ'ור</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פיג'ו 208/308</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>פיג'ו 208/308</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פיג'ו 2008/3008</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,000</td>
+<tr>
+<td><strong>פיג'ו 2008/3008</strong></td>
+<td>₪800-1,000</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סיטרואן C3/C4</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>סיטרואן C3/C4</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סיטרואן פיקאסו/ברלינגו</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>סיטרואן פיקאסו/ברלינגו</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פורד פיאסטה/פוקוס</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>פורד פיאסטה/פוקוס</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פורד מונדיאו/קוגה</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
+<tr>
+<td><strong>פורד מונדיאו/קוגה</strong></td>
+<td>₪850-1,100</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>שברולט ספארק/אוונו</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-850</td>
+<tr>
+<td><strong>שברולט ספארק/אוונו</strong></td>
+<td>₪700-850</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>שברולט קרוז/מאליבו</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>שברולט קרוז/מאליבו</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סוזוקי סוויפט/ויטרה</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>סוזוקי סוויפט/ויטרה</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>הונדה ג'אז/סיוויק</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>הונדה ג'אז/סיוויק</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>הונדה אקורד/CR-V</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
+<tr>
+<td><strong>הונדה אקורד/CR-V</strong></td>
+<td>₪850-1,100</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מיצובישי לנסר/קולט</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>מיצובישי לנסר/קולט</strong></td>
+<td>₪700-900</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מיצובישי אאוטלנדר/ASX</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,050</td>
+<tr>
+<td><strong>מיצובישי אאוטלנדר/ASX</strong></td>
+<td>₪800-1,050</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סקודה פאביא/אוקטביה</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,000</td>
+<tr>
+<td><strong>סקודה פאביא/אוקטביה</strong></td>
+<td>₪800-1,000</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סקודה סופרב/יטי</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪900-1,200</td>
+<tr>
+<td><strong>סקודה סופרב/יטי</strong></td>
+<td>₪900-1,200</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פולקסווגן פולו/גולף</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪850-1,100</td>
+<tr>
+<td><strong>פולקסווגן פולו/גולף</strong></td>
+<td>₪850-1,100</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פולקסווגן פאסאט/טיגואן</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪950-1,300</td>
+<tr>
+<td><strong>פולקסווגן פאסאט/טיגואן</strong></td>
+<td>₪950-1,300</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סיאט איביזה/לאון</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪800-1,000</td>
+<tr>
+<td><strong>סיאט איביזה/לאון</strong></td>
+<td>₪800-1,000</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>אאודי A3/A4</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,000-1,400</td>
+<tr>
+<td><strong>אאודי A3/A4</strong></td>
+<td>₪1,000-1,400</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>מרצדס A/C Class</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,200-1,600</td>
+<tr>
+<td><strong>מרצדס A/C Class</strong></td>
+<td>₪1,200-1,600</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>BMW סדרה 1/3</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,200-1,600</td>
+<tr>
+<td><strong>BMW סדרה 1/3</strong></td>
+<td>₪1,200-1,600</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>אופל קורסה/אסטרה</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪750-950</td>
+<tr>
+<td><strong>אופל קורסה/אסטרה</strong></td>
+<td>₪750-950</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פיאט פונטו/500</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪700-900</td>
+<tr>
+<td><strong>פיאט פונטו/500</strong></td>
+<td>₪700-900</td>
 </tr>
 </tbody>
 </table>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
-<p class="whitespace-normal break-words"><strong>השירות כולל:</strong></p>
-<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
-<li class="whitespace-normal break-words">חילוץ מפתח תקוע בסוויץ</li>
-<li class="whitespace-normal break-words">תיקון מנגנון הסוויץ</li>
-<li class="whitespace-normal break-words">בדיקה ואבחון תקלה</li>
+<p><strong>השירות כולל:</strong></p>
+<ul>
+<li>חילוץ מפתח תקוע בסוויץ</li>
+<li>תיקון מנגנון הסוויץ</li>
+<li>בדיקה ואבחון תקלה</li>
 </ul>
 <p> </p>
 <h2>מה אפשר לעשות כאשר המפתח נתקע בסוויץ'?</h2>
@@ -273,7 +259,7 @@ export const page: PageData = {
 <p>חילוץ מפתח שנתקע בסוויץ' הרכב לרוב נע <strong>בין 350 - 500 ש"ח</strong> המחיר תלוי במורכבות העבודה. מנעולני רכב אף עשויים לגבות מחיר יקר יותר בעבור חילוץ מפתח מסוג צ'יפ, מפתח שנחשב מורכב יותר לחילוץ. בנוסף, קחו בחשבון שאם המפתח שנתקע ניזוק אפילו במעט, יהיה עליכם לשכפל אותו ע"י מנעולן הרכב גם כן, פעולה שתעלה לכם בין <strong>350 - 650 ש"ח נוספים.</strong></p>
 <p> </p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה להוציא מפתח שתקוע בסוויץ'?</h4><div class="faq-answer"><p>בממוצע 300 ש"ח. אבל אם המפתח נתקע בתוך הסוויץ אז יכול להיות שהסוויץ פגום וצריך לתקן אותו. המחיר של תיקון הוא בממוצע 750 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לחלץ מפתח שתקוע בסוויץ'?</h4><div class="faq-answer"><p>משך זמן העבודה משתנה בהתאם למצב. בממוצע זה 40 דקות</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי?</h4><div class="faq-answer"><p>כמובן!</p></div></div><div class="faq-item"><h4 class="faq-question">איפה אתם עובדים בארץ?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים בכל רחבי הארץ</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אבחר דווקא בכם?</h4><div class="faq-answer"><p>משום שאנחנו פשוט הכי טובים בתחום. אם תחפשו עלינו בגוגל תוכלו לקרוא המון ביקורות חיוביות. </p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו KEY4ME! החברה המובילה בארץ בתחום מנעולנות רכב, עם מאות לקוחות מרוצים ברחבי הארץ.</p></div></div></div>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה להוציא מפתח שתקוע בסוויץ'?</h4><div class="faq-answer"><p>חילוץ מפתח תקוע עולה בדרך כלל 350-500 ש"ח. אם הסוויץ' עצמו פגום וצריך תיקון, העלות בדרך כלל 650-950 ש"ח לפי הדגם - ראו את הטבלה בעמוד</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לחלץ מפתח שתקוע בסוויץ'?</h4><div class="faq-answer"><p>משך זמן העבודה משתנה בהתאם למצב. בממוצע זה 40 דקות</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי?</h4><div class="faq-answer"><p>כמובן!</p></div></div><div class="faq-item"><h4 class="faq-question">איפה אתם עובדים בארץ?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים בכל רחבי הארץ</p></div></div><div class="faq-item"><h4 class="faq-question">למה שאני אבחר דווקא בכם?</h4><div class="faq-answer"><p>משום שאנחנו פשוט הכי טובים בתחום. אם תחפשו עלינו בגוגל תוכלו לקרוא המון ביקורות חיוביות. </p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם??</h4><div class="faq-answer"><p>אנחנו KEY4ME! החברה המובילה בארץ בתחום מנעולנות רכב, עם מאות לקוחות מרוצים ברחבי הארץ.</p></div></div></div>
 <p> </p>
 <h2>עוד מאמרים שיכולים לעניין אתכם:</h2>
 <div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-8-3156" class="qw-carousel slick-carousel"><a href="/שחזור-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>שחזור מפתחות לרכב - מה התהליך וכמה עולה?</h3></div></a><a href="/שכפול-מפתחות-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>שכפול מפתח לרכב - שכפול שלט לרכב ומפתחות בפריסה ארצית</h3></div></a><a href="/תיקון-סוויץ-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2024/01/תיקון-סוויץ-לרכב-300x200.webp" class="attachment-medium size-medium wp-post-image" alt="תיקון סוויץ' לרכב" loading="lazy"></div><div class="overlay-content"><h3>תיקון/החלפת סוויץ\\' לרכב - מידע ומחירים</h3></div></a></div><div id="qw-grid-carousel-8-3156-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>`,

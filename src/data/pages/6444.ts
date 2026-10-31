@@ -40,41 +40,47 @@ export const page: PageData = {
 <li style="text-align: right;">החלפת מנעולים</li>
 <li style="text-align: right;">שכפול מפתחות</li>
 </ul>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">תוך כמה זמן אתם יכולים להגיע לפרוץ?</h4><div class="faq-answer"><p>עד חצי שעה מרגע השיחה!</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה לפרוץ כיסא של אופנוע?</h4><div class="faq-answer"><p>המחיר כמובן משתנה בהתאם לסוג האופנוע ומרחק העבודה. אבל אנחנו יכולים לומר שהמחיר הממוצע הוא 325 ש"ח</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקחת העבודה?</h4><div class="faq-answer"><p>15 דקות</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לפרוץ?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולבצע את העבודה במקום.</p><p><br></p></div></div></div>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">תוך כמה זמן אתם יכולים להגיע לפרוץ?</h4><div class="faq-answer"><p>עד חצי שעה מרגע השיחה!</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה לפרוץ כיסא של אופנוע?</h4><div class="faq-answer"><p>המחיר כמובן משתנה בהתאם לסוג האופנוע ומרחק העבודה. המחיר נע בדרך כלל בין 500 ל-900 ש"ח</p><p><br></p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקחת העבודה?</h4><div class="faq-answer"><p>15 דקות</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לפרוץ?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולבצע את העבודה במקום.</p><p><br></p></div></div></div>
 <p>&nbsp;</p>
 <h2>מחירי פריצת אופנועים</h2>
-<table data-sourcepos="7:1-11:75">
+<table>
 <tbody>
-<tr data-sourcepos="7:1-7:65">
-<th data-sourcepos="7:1-7:12">סוג הפריצה</th>
-<th data-sourcepos="7:14-7:36">טווח מחירים משוער (₪)</th>
-<th data-sourcepos="7:38-7:63">גורמים המשפיעים על המחיר</th>
+<tr>
+<th>סוג הפריצה</th>
+<th>טווח מחירים משוער (₪)</th>
+<th>גורמים המשפיעים על המחיר</th>
 </tr>
-<tr data-sourcepos="9:1-9:77">
-<td data-sourcepos="9:1-9:24"><strong>פריצת מנעול אופנוע</strong></td>
-<td data-sourcepos="9:26-9:36">300 - 500</td>
-<td data-sourcepos="9:38-9:75">סוג המנעול, שעת היום, מיקום גיאוגרפי</td>
+<tr>
+<td><strong>פריצת מנעול אופנוע</strong></td>
+<td>300 - 500</td>
+<td>סוג המנעול, שעת היום, מיקום גיאוגרפי</td>
 </tr>
-<tr data-sourcepos="10:1-10:76">
-<td data-sourcepos="10:1-10:23"><strong>פריצת ארגז אופנוע</strong></td>
-<td data-sourcepos="10:25-10:36">400 - 700</td>
-<td data-sourcepos="10:38-10:74">סוג הארגז, מורכבות המנעול, שעת היום</td>
+<tr>
+<td><strong>פריצת ארגז אופנוע</strong></td>
+<td>400 - 700</td>
+<td>סוג הארגז, מורכבות המנעול, שעת היום</td>
 </tr>
-<tr data-sourcepos="11:1-11:75">
-<td data-sourcepos="11:1-11:23"><strong>פריצת כיסא אופנוע</strong></td>
-<td data-sourcepos="11:25-11:36">500 - 900</td>
-<td data-sourcepos="11:38-11:73">סוג הכיסא, מנגנון הנעילה, שעת היום</td>
+<tr>
+<td><strong>פריצת כיסא אופנוע</strong></td>
+<td>500 - 900</td>
+<td>סוג הכיסא, מנגנון הנעילה, שעת היום</td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
+</div>
+
 <h2></h2>
 <h2>פורץ אופנועים שזמין 24/7</h2>
 <p>אנו זמינים 24 שעות ביממה, 7 ימים בשבוע, כולל סופי שבוע וחגים. כך שגם אם נתקעתם בלילה או בשעות לא שגרתיות, אנו יכולים להגיע אליכם במהירות ולפתור את הבעיה.</p>
 <p>&nbsp;</p>
 <h2>מחירים הוגנים:</h2>
-<p>אנו מציעים מחירים הוגנים לכל שירותי הפריצה שלנו. אנו מאמינים שכל אחד צריך להיות מסוגל לקבל שירות מקצועי ואמין, בלי לשלם הון עתק. פריצת כיסא אופנוע או קטנוע אינו יקר מידי ועולה בממוצע 325 ש&quot;ח. צרו איתנו קשר ונגיע עד אליכם במידי!</p>
+<p>אנו מציעים מחירים הוגנים לכל שירותי הפריצה שלנו. אנו מאמינים שכל אחד צריך להיות מסוגל לקבל שירות מקצועי ואמין, בלי לשלם הון עתק. פריצת כיסא אופנוע או קטנוע עולה בדרך כלל 500-900 ש"ח, לפי סוג הנעילה. צרו איתנו קשר ונגיע עד אליכם במיידי!</p>
 <p><img decoding="async" src="/wp-content/uploads/2024/08/טווח-מחירים.png" data-lazy-sizes="(max-width: 491px) 100vw, 491px" alt width="491" height="336" loading="lazy"></p>
 <h2></h2>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">מה המחיר של פריצת אופנוע או קטנוע לרכב?</h4><div class="faq-answer"><p>פריצת קטנוע או אופנוע עולה בממוצע 325 ש"ח. כמובן שעלות העבודה משתנה בין מרחק העבודה לסוג האופנוע.</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם???</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מוסמכים לבצע עבודות של אופנועים?</h4><div class="faq-answer"><p>בוודאי! אנחנו מוסמכים לבצע את כל סוגי העבודות כולל פריצת אופנועים וקטנועים.</p></div></div></div>`,
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">מה המחיר של פריצת אופנוע או קטנוע לרכב?</h4><div class="faq-answer"><p>פריצת קטנוע או אופנוע עולה בדרך כלל 500-900 ש"ח. כמובן שעלות העבודה משתנה בין מרחק העבודה לסוג האופנוע.</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מי אתם???</h4><div class="faq-answer"><p>אנחנו קי פור מי ! תוכלו לחפש אותנו בגוגל ולקרוא המון המלצות עלינו. אנחנו חברת מנעולנות עם מוניטין רב בשוק המנעולנות בדגש על מנעולנות רכב. אנחנו שירות נייד מה שמייחד אותנו מחברות אחרות ומאפשר לנו להגיע עד אליכם!</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מוסמכים לבצע עבודות של אופנועים?</h4><div class="faq-answer"><p>בוודאי! אנחנו מוסמכים לבצע את כל סוגי העבודות כולל פריצת אופנועים וקטנועים.</p></div></div></div>`,
 };

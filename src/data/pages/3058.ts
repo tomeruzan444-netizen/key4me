@@ -59,39 +59,39 @@ export const page: PageData = {
 <p>דלת ממד רב בריח מחיר כולל התקנה במידה ואין לכם את הדלת ואתם צריכים אותה מחירה הוא סטנדרטי. פנו למתקין דלתות ממד מקצועי להצעת מחיר מדוייקת באזורכם.</p>
 <p> </p>
 <p><strong>סידרנו לכם את המחירים בטבלה נוחה</strong></p>
-<table class="bg-bg-100 min-w-full border-separate border-spacing-0 text-sm leading-[1.88888] whitespace-normal">
-<thead class="border-b-border-100/50 border-b-[0.5px] text-left">
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>סוג העבודה</strong></th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>טווח מחירים</strong></th>
-<th class="text-text-000 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>פירוט והערות</strong></th>
+<table>
+<thead>
+<tr>
+<th><strong>סוג העבודה</strong></th>
+<th><strong>טווח מחירים</strong></th>
+<th><strong>פירוט והערות</strong></th>
 </tr>
 </thead>
 <tbody>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>התקנת דלת ממ"ד סטנדרטית (כולל דלת)</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪4,000 - ₪8,000</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">המחיר כולל דלת ממ"ד בסיסית, התקנה והובלה. המחיר גם כולל הוצאת דלת ישנה. השונות במחיר תלויה בעיצוב הדלת, חומרי הגלם ומורכבות ההתקנה. התקנת משקוף ייעודי בעלות נוספת.</td>
+<tr>
+<td><strong>התקנת דלת ממ"ד סטנדרטית (כולל דלת)</strong></td>
+<td>₪4,000 - ₪8,000</td>
+<td>המחיר כולל דלת ממ"ד בסיסית, התקנה והובלה. המחיר גם כולל הוצאת דלת ישנה. השונות במחיר תלויה בעיצוב הדלת, חומרי הגלם ומורכבות ההתקנה. התקנת משקוף ייעודי בעלות נוספת.</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>התקנת דלת ממ"ד מצופה/מעוצבת</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪4,500 - ₪8,000</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דלת ממ"ד מצופה טפט עם הובלה והתקנה עולה כ-4,500 ₪. דלתות מעוצבות עם ציפויים מיוחדים, בידוד אקוסטי משופר או עיצוב אישי. המחיר משתנה בהתאם לרמת הגימור והחומרים.</td>
+<tr>
+<td><strong>התקנת דלת ממ"ד מצופה/מעוצבת</strong></td>
+<td>₪4,500 - ₪8,000</td>
+<td>דלת ממ"ד מצופה טפט עם הובלה והתקנה עולה כ-4,500 ₪. דלתות מעוצבות עם ציפויים מיוחדים, בידוד אקוסטי משופר או עיצוב אישי. המחיר משתנה בהתאם לרמת הגימור והחומרים.</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>התקנת דלת הזזה לממ"ד</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪10,500 - ₪13,000</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דלתות הזזה לממ"ד כולל התקנה נעות בטווח זה. ההתקנה יקרה יותר בגלל הצורך בהתקנת כיס פנימי או משקוף מיוחד. חוסכת מקום ונוחה יותר לפתיחה וסגירה.</td>
+<tr>
+<td><strong>התקנת דלת הזזה לממ"ד</strong></td>
+<td>₪10,500 - ₪13,000</td>
+<td>דלתות הזזה לממ"ד כולל התקנה נעות בטווח זה. ההתקנה יקרה יותר בגלל הצורך בהתקנת כיס פנימי או משקוף מיוחד. חוסכת מקום ונוחה יותר לפתיחה וסגירה.</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>התקנת דלת פנים בממ"ד</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪1,100 - ₪4,000</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">דלת פנים בסיסית בממ"ד עולה 1,100-1,700 ₪, ודלתות איכותיות יותר עד 4,000 ₪. דלתות עץ עם ציפויים שונים (למינציה, אפוקסי). המחיר משתנה אם אין משקוף קיים. מאפשרת שימוש יומיומי בממ"ד כחדר רגיל.</td>
+<tr>
+<td><strong>התקנת דלת פנים בממ"ד</strong></td>
+<td>₪1,100 - ₪4,000</td>
+<td>דלת פנים בסיסית בממ"ד עולה 1,100-1,700 ₪, ודלתות איכותיות יותר עד 4,000 ₪. דלתות עץ עם ציפויים שונים (למינציה, אפוקסי). המחיר משתנה אם אין משקוף קיים. מאפשרת שימוש יומיומי בממ"ד כחדר רגיל.</td>
 </tr>
-<tr class="[tbody&gt;&amp;]:odd:bg-bg-500/10">
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]"><strong>התקנת דלת בלבד (ללא רכישת דלת)</strong></td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">₪600 - ₪1,000</td>
-<td class="border-t-border-100/50 [&amp;:not(:first-child)]:-x-[hsla(var(--border-100) / 0.5)] border-t-[0.5px] px-2 [&amp;:not(:first-child)]:border-l-[0.5px]">מחיר עבודת התקנה בלבד כאשר הדלת כבר נרכשה הוא כ-600 ₪. מתאים למי שרכש דלת בנפרד או מחליף דלת קיימת. כולל עבודת התקנה ללא הובלה.</td>
+<tr>
+<td><strong>התקנת דלת בלבד (ללא רכישת דלת)</strong></td>
+<td>₪600 - ₪1,000</td>
+<td>מחיר עבודת התקנה בלבד כאשר הדלת כבר נרכשה הוא כ-600 ₪. מתאים למי שרכש דלת בנפרד או מחליף דלת קיימת. כולל עבודת התקנה ללא הובלה.</td>
 </tr>
 </tbody>
 </table>
@@ -128,24 +128,10 @@ export const page: PageData = {
 </tbody>
 </table>
 <h2></h2>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -164,7 +150,7 @@ export const page: PageData = {
 <p>כשמשפצים או בונים בית יש את הצורך לתכנן היטב את חדר הממ"ד בביתכם על מנת שהוא יהיה תקני ויגן בפני מצבי חירום אחרים. ישנם לא מעט שמזלזלים מאד בחדר זה ואינם מייחסים לו חשיבות רבה כמו שצריך. יש להשקיע מחשבה רבה בתכנון החדר ובעיקר בדלת הממ"ד ששהיא מבדילה בינו לבין שאר החדרים בבית.</p>
 <p> </p>
 <h2>התקנת דלת פנים לממ"ד</h2>
-<p>המטרה המרכזית של התקנת דלת פנים לממ"ד הינה לאפשר את תפקודה התקין של הדלת במצבי חירום. כיום ניתן להזמין דלת פנימית לממ"ד מעוצבת בצורה יפה במגוון רחב של עיצובים,צורות וצבעים שונים שהופכת את הממ"ד לחדר בבית לכל דבר ועניין.</p>
+<p>המטרה המרכזית של התקנת דלת פנים לממ"ד הינה לאפשר את תפקודה התקין של הדלת במצבי חירום. כיום ניתן להזמין דלת פנימית לממ"ד מעוצבת בצורה יפה במגוון רחב של עיצובים, צורות וצבעים שונים שהופכת את הממ"ד לחדר בבית לכל דבר ועניין.</p>
 <p>חשוב לבחור חברה עם מוניטין שיש לה מגוון רחב של מחירים שונים כך ניתן לבחור את העיצוב המתאים שיתן אוירה רגועה לחדר הממ"ד שלכם אם הדלת שלכם תקולה, כמובן שניתן להזמין שירות <a href="/תיקון-דלת-ממד/">תיקון דלת ממ"ד</a>.</p>
 <p> </p>
 <h2>עליית הביקוש לדלתות ממד בעקבות מלחמת חרבות ברזל</h2>
@@ -173,7 +159,7 @@ export const page: PageData = {
 <h2>למה לבחור בקי פור מי להתקנת דלת הממ"ד שלכם?</h2>
 <p>קי פור מי הינה חברה וותיקה עם מוניטין רב בתחום המנעולנות והאבטחה. אנחנו מומחים בביצוע כל סוגי העבודות בתחום ונוכל לבצע כל עבודה על הצד הטוב ביותר. אם ברצונכם להתקין דלת ממד חדשה כולל דלת ממד רב בריח בביתכם, אל תהססו ליצור קשר עם נציגינו ותקבלו הצעת מחיר במקום עם כל פרטי העבודה.</p>
 <section data-id="07ae324" data-element_type="section">
-<section data-id="c6c6cc8" data-element_type="section">המטרה המרכזית של התקנת דלת פנים לממ"ד הינה לאפשר את תפקודה התקין של הדלת במצבי חירום. כיום ניתן להזמין דלת פנימית לממ"ד מעוצבת בצורה יפה במגוון רחב של עיצובים,צורות וצבעים שונים שהופכת את הממ"ד לחדר בבית לכל דבר ועניין.</section>
+<section data-id="c6c6cc8" data-element_type="section">המטרה המרכזית של התקנת דלת פנים לממ"ד הינה לאפשר את תפקודה התקין של הדלת במצבי חירום. כיום ניתן להזמין דלת פנימית לממ"ד מעוצבת בצורה יפה במגוון רחב של עיצובים, צורות וצבעים שונים שהופכת את הממ"ד לחדר בבית לכל דבר ועניין.</section>
 <section data-id="c6c6cc8" data-element_type="section"></section>
 <section data-id="c6c6cc8" data-element_type="section">חשוב לבחור חברה עם מוניטין שיש לה מגוון רחב של מחירים שונים כך ניתן לבחור את העיצוב המתאים שיתן אוירה רגועה לחדר הממ"ד שלכם אם הדלת שלכם תקולה, כמובן שניתן להזמין שירות <a href="/תיקון-דלת-ממד/">תיקון דלת ממ"ד</a>.</section>
 <section data-id="c6c6cc8" data-element_type="section"></section>
@@ -190,7 +176,7 @@ export const page: PageData = {
 <p><img width="401" height="389" decoding="async" class="alignnone" src="/wp-content/uploads/2024/07/hand.webp" alt loading="lazy"></p>
 <p> </p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה להתקין דלת ממד?</h4><div class="faq-answer"><p>מחיר התקנה ואספקה של דלת ממד נע בין 5-13 אלף ש"ח, בהתאם לסוג ההתקנה ולסוג הדלת</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח להתקין דלת ממ"ד</h4><div class="faq-answer"><p>משך זמן ההתקנה משתנה בהתאם לסוג הרכב. משך הזמן הממוצע להתקנה הוא בערך שעה וחצי.</p></div></div><div class="faq-item"><h4 class="faq-question">מה המחיר של דלת ממ"ד לבד?</h4><div class="faq-answer"><p>מחיר דלת מ"ד רגילה נע בין 4000 ל 8000 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לקצר דלת ממ"ד?</h4><div class="faq-answer"><p>כן אנחנו יכולים. צרו איתנו קשר להצעת מחיר בחינם.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מוסמכים להתקין דלתות ממ"ד?</h4><div class="faq-answer"><p>בוודאי, אנחנו מוסמכים ומוכשרים להתקין דלתות ממ"ד וגם דלתות רגילות.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לבוא אלי לבצע מדידות לדלת חדשה?</h4><div class="faq-answer"><p>כן.</p></div></div><div class="faq-item"><h4 class="faq-question">האם אתם עובדים בכל הארץ?</h4><div class="faq-answer"><p>כן. אנחנו עובדים עם קבלנים שיכולים להתקין דלתות ממ"ד במרכז בצפון ובדרום.</p></div></div><div class="faq-item"><h4 class="faq-question">האם ההתקנה נעשית על המשקוף הקיים בבית?</h4><div class="faq-answer"><p>כן, אך ישנם גם מקרים שלא ניתן לעשות זאת. התקנת דלת ממ"ד נעשית בדרך כלל על המשקוף הקיים אך ישנם ממ"דים שלהם לא ניתן להתקין על גבי המשקוף.</p></div></div><div class="faq-item"><h4 class="faq-question">למה הדלת של הממ"ד לא נסגרת?</h4><div class="faq-answer"><p>ייתכן שבגלל שהדלת מאוד ישנה והייתה ללא שימוש היא יצאה מכיוון ושקעה בגלל משקלה הכבד.</p></div></div><div class="faq-item"><h4 class="faq-question">האם ניתן להחליף דלת ממד?</h4><div class="faq-answer"><p>כן. במידה והדלת שלכם לא תקינה בהחלט מומלץ ואף רצוי להחליפה.</p></div></div></div>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה להתקין דלת ממד?</h4><div class="faq-answer"><p>מחיר התקנה ואספקה של דלת ממד נע בין 5-13 אלף ש"ח, בהתאם לסוג ההתקנה ולסוג הדלת</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח להתקין דלת ממ"ד</h4><div class="faq-answer"><p>משך זמן ההתקנה משתנה בהתאם לסוג הרכב. משך הזמן הממוצע להתקנה הוא בערך שעה וחצי.</p></div></div><div class="faq-item"><h4 class="faq-question">מה המחיר של דלת ממ"ד לבד?</h4><div class="faq-answer"><p>מחיר דלת מ"ד רגילה נע בין 4000 ל 8000 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לקצר דלת ממ"ד?</h4><div class="faq-answer"><p>כן אנחנו יכולים. צרו איתנו קשר להצעת מחיר בחינם.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם מוסמכים להתקין דלתות ממ"ד?</h4><div class="faq-answer"><p>בוודאי, אנחנו מוסמכים ומוכשרים להתקין דלתות ממ"ד וגם דלתות רגילות.</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לבוא אלי לבצע מדידות לדלת חדשה?</h4><div class="faq-answer"><p>כן.</p></div></div><div class="faq-item"><h4 class="faq-question">האם אתם עובדים בכל הארץ?</h4><div class="faq-answer"><p>כן. אנחנו עובדים עם קבלנים שיכולים להתקין דלתות ממ"ד במרכז בצפון ובדרום.</p></div></div><div class="faq-item"><h4 class="faq-question">האם ההתקנה נעשית על המשקוף הקיים בבית?</h4><div class="faq-answer"><p>כן, אך ישנם גם מקרים שלא ניתן לעשות זאת. התקנת דלת ממ"ד נעשית בדרך כלל על המשקוף הקיים אך ישנם ממ"דים שלהם לא ניתן להתקין על גבי המשקוף.</p></div></div><div class="faq-item"><h4 class="faq-question">למה הדלת של הממ"ד לא נסגרת?</h4><div class="faq-answer"><p>ייתכן שבגלל שהדלת מאוד ישנה והייתה ללא שימוש היא יצאה מכיוון ושקעה בגלל משקלה הכבד.</p></div></div><div class="faq-item"><h4 class="faq-question">האם ניתן להחליף דלת ממד?</h4><div class="faq-answer"><p>כן. במידה והדלת שלכם לא תקינה בהחלט מומלץ ואף רצוי להחליפה.</p></div></div><div class="faq-item"><h4 class="faq-question">איפה קונים דלת ממ"ד?</h4><div class="faq-answer"><p>אצלנו בקי פור מי אפשר גם לרכוש את דלת הממ"ד וגם לקבל את שירות ההתקנה באותה פנייה, כך שאין צורך לחפש ספק לדלת ומתקין בנפרד. אנחנו עובדים עם קבלנים מוסמכים בפריסה ארצית ומביאים דלת מתאימה למידות הפתח ולתקן הנדרש. פנו אלינו לקבלת הצעת מחיר לדלת כולל התקנה.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה דלת ממ"ד רב בריח?</h4><div class="faq-answer"><p>מחיר דלת ממ"ד עם מנגנון רב בריח דומה ברוב המקרים למחיר דלת ממ"ד סטנדרטית: 4,000-8,000 ש"ח כולל הדלת, ההובלה וההתקנה. מנגנון רב הבריח בפני עצמו אינו מייקר משמעותית את העלות, אלא אם משולב עם עיצוב מיוחד, ציפוי או משקוף ייעודי. להצעת מחיר מדויקת אנחנו צריכים לדעת את מידות הפתח ואת מצב המשקוף הקיים.</p></div></div><div class="faq-item"><h4 class="faq-question">איך מתקינים דלת ממ"ד?</h4><div class="faq-answer"><p>ההתקנה מתבצעת על ידי קבלן מוסמך. תחילה מפרקים ומוציאים את דלת הממ"ד הישנה ובודקים את מצב המשקוף הקיים, ולאחר מכן מרכיבים את דלת הפלדה החדשה על הצירים ומכווננים אותה כך שתיסגר ותיאטם במלואה. בסיום ההתקנה בודקים את תפקוד מנגנון הנעילה ואת איטום הגומי מסביב לדלת.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה דלת מקלט (דלת הדף)?</h4><div class="faq-answer"><p>דלת מקלט, המכונה גם דלת הדף, היא אותו סוג דלת פלדה אטומת גזים המשמשת גם בממ"ד ועומדת בתקן הנדרש להגנה מפני רסיסים, הדף וחדירת גזים. מחיר דלת מקלט תקנית כולל הובלה והתקנה נע בין 4,000 ל-8,000 ש"ח, ועבודת התקנה בלבד כאשר הדלת כבר ברשותכם עולה בין 600 ל-1,100 ש"ח. המחיר הסופי תלוי בגודל הפתח ובמצב המשקוף הקיים.</p></div></div></div>
 <p> </p>
 <h2>מאמרים שעשויים לעניין אותך:</h2>
 <div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-20-3057" class="qw-carousel slick-carousel"><a href="/ממד-מוכן/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="169" src="/wp-content/uploads/2024/01/ממד-מוכן-300x169.webp" class="attachment-medium size-medium wp-post-image" alt="ממד מוכן" loading="lazy"></div><div class="overlay-content"><h3>כל מה שאתם צריכים לדעת על ממ\\"ד מוכן אחרי מלחמת השביעי באוקטובר</h3></div></a><a href="/תיקון-דלתות-אש/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="271" src="/wp-content/uploads/2023/07/דלת-אש-300x271.webp" class="attachment-medium size-medium wp-post-image" alt loading="lazy"></div><div class="overlay-content"><h3>תיקון דלתות אש - המדריך המלא</h3></div></a><a href="/קיצור-דלתות-ממד/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="146" src="/wp-content/uploads/2023/11/התקנת-דלת-ממד-300x146.webp" class="attachment-medium size-medium wp-post-image" alt="התקנת דלת ממד" loading="lazy"></div><div class="overlay-content"><h3>קיצור דלתות ממ\\"ד - מה התהליך וכמה עולה?</h3></div></a></div><div id="qw-grid-carousel-20-3057-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>`,

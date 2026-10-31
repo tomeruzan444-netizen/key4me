@@ -23,7 +23,7 @@ export const page: PageData = {
 <li>הצעת מחיר בחינם</li>
 </ul>
 <p> </p>
-<p>צריכים החלפת מנעול רב בריח בדלת? אנחנו פרוסים בכל הארץ וזמינים עבורכם לכל עבודה שתצטרכו. החלפה והתקנת צילינדר רב בריח, מולטילוק,החלפת מנעול פלדלת או כל מנעול אחר שתצטרכו.</p>
+<p>צריכים החלפת מנעול רב בריח בדלת? אנחנו פרוסים בכל הארץ וזמינים עבורכם לכל עבודה שתצטרכו. החלפה והתקנת צילינדר רב בריח, מולטילוק, החלפת מנעול פלדלת או כל מנעול אחר שתצטרכו.</p>
 <p>אז מהו בכלל הצילינדר? הצילינדר היום נחשב לאחד המנעולים הנפוצים בישראל. היתרון הכי גדול של מנעול הצילינדר הינו העובדה כי במקרים בהם אתם רוצים להחליף את המפתח שלכם בדלת הבית, המשרד או החנות, אתם לא צריכים להחליף את כל המנעול , אלא רק את המפתח. אז כמה עולה להחליף מנעול ומתי אתם באמת צריכים את זה? תשארו איתנו וגלו את כל המידע כולל מחירי החלפת מנגנון רב בריח.</p>
 <p> </p>
 <h2>איך להתקין מנעול רב בריח 🪛🤔</h2>
@@ -108,24 +108,10 @@ export const page: PageData = {
 </tbody>
 </table>
 <h2></h2>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -142,7 +128,7 @@ export const page: PageData = {
 <h2>שאלות ותשובות ❓❔</h2>
 <div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה החלפת מנעול רב בריח?</h4><div class="faq-answer"><p>אז בואו נענה על השאלה כמה עולה החלפת צילינדר. החלפת מנעול רב בריח עולה בממוצע 450 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע אלי במידי להתקין מנעול רב בריח?</h4><div class="faq-answer"><p>כן! צרו איתנו קשר עכשיו ונציג של קי פור מי יגיע אליכם עוד היום.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה צילינדר רב בריח?</h4><div class="faq-answer"><p>צילינדר רב בריח לבד ללא התקנה ניתן לרכוש בערך ב 20 שקלים בכל חנות קולבו.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>כן, לכל המנעולנים שעובדים עם קי פור מי יש תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח להחליף צילינדר/ מנעול רב בריח?</h4><div class="faq-answer"><p>בערך 20 דק</p></div></div><div class="faq-item"><h4 class="faq-question">איך אני יודע אם אפשר לתקן את הצילינדר או שצריך להחליף?</h4><div class="faq-answer"><p>ראשית תוכלו לשלוח לנו תמונה של הצילינדר ואנחנו נייעץ אם אפשר לתקן או אם צריך לקנות מנעול חדש.</p></div></div><div class="faq-item"><h4 class="faq-question">המפתח לא נכנס כמו שצריך לצילינדר, מה עושים?</h4><div class="faq-answer"><p>לרוב אם המפתח לא נכנס כמו שצריך לצילינדר הבעיה היא בצילינדר ולא במפתח וצריך להחליף אותו.</p></div></div><div class="faq-item"><h4 class="faq-question">מה כלול במחיר החלפת צילינדר?</h4><div class="faq-answer"><p>מנגנון נעילה רגיל אשר מורכב משני חלקים המחוברים זה לזה - המנעול (בשפה המקצועית - מנגנון דלת), המחזיק בתוכו את הבריחים, והצילינדר שיושב בתוך המנעול ואחראי לתנועת הבריחים.</p></div></div></div>
 <p> </p>
-<h2>מאמרים​ רלוונטים</h2>
+<h2>מאמרים רלוונטיים</h2>
 <div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-22-2706" class="qw-carousel slick-carousel"><a href="/איך-להתקין-מנעול-רב-בריח/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/צילינדר-רב-בריח-חתוך-e1594545616779-300x200.webp" class="attachment-medium size-medium wp-post-image" alt loading="lazy"></div><div class="overlay-content"><h3>החלפת צילינדר רב בריח - מה התהליך וכמה עולה?</h3></div></a><a href="/מה-זה-צילינדר/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/07/החלפת-צילינדר-רב-בריח-min-300x200.webp" class="attachment-medium size-medium wp-post-image" alt="החלפת צילינדר רב בריח" loading="lazy"></div><div class="overlay-content"><h3>מהו צילינדר?</h3></div></a></div><div id="qw-grid-carousel-22-2706-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>
 <p> </p>
 <h2>מה לקוחותינו חושבים עלינו?</h2>

@@ -1,0 +1,20 @@
+# keyforme.co.il - static site (Astro build)
+
+# --- 301 redirects for legacy WordPress URLs ---
+# Old author archive -> homepage
+Redirect 301 /author/key-for-me/ /
+# Old dated permalinks (/YYYY/MM/DD/slug/) -> clean slug
+RedirectMatch 301 ^/[0-9]{4}/[0-9]{2}/[0-9]{2}/(.+)$ /$1
+
+# --- Consolidate duplicate locksmith-course page (SEO: keep ranking signals on the correct page) ---
+Redirect 301 /קורס-מנעולן/ /קורס-מנעולן-רכב/
+
+# --- Long-cache static assets (images/fonts) for faster repeat visits ---
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>

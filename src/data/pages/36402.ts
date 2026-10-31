@@ -58,31 +58,17 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
-<p><img decoding="async" title src="/wp-content/uploads/2024/08/averageprice-new-image.png" alt loading="lazy"></p><div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<p><img decoding="async" title src="/wp-content/uploads/2024/08/averageprice-new-image.png" alt loading="lazy"></p><div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
 <h2></h2>
 <h2>מחיר התקנת קודן לרכב בבת ים</h2>
-<p>אז כמובן שעלות התקנת קודן לרכב תלוי במגוון דברים כמו סוג הקודן, אופי ההתקנה (צריך קודן לנתק קודן?) ועוד. טווח המחירים נע בין 200 ל 400 שח כאשר 200 הוא טווח מחירים נמוך ו400 טווח מחירים גבוה.</p>
-<p>כמובן שלפעמים העלות יכולה להיות אפילו גבוהה יותר במקרים יוצאי דופן, אך בשורה התחתונה המחיר הממוצע להתקנת קודן לרכב הוא 300 שח. עלות העבודה גם תלויה בהחלפת לוח מקשים לקודן ועוד.</p>
+<p>אז כמובן שעלות התקנת קודן לרכב תלוי במגוון דברים כמו סוג הקודן, אופי ההתקנה (האם צריך לנתק קודן ישן?) ועוד. טווח המחירים להתקנת קודן סטנדרטי נע בדרך כלל בין 450 ל-550 ש"ח.</p>
+<p>כמובן שלפעמים העלות יכולה להיות אפילו גבוהה יותר במקרים יוצאי דופן, אך בשורה התחתונה המחיר הממוצע להתקנת קודן הוא כ-500 ש"ח, ואם צריך גם לנתק קודן ישן - בדרך כלל 600-800 ש"ח. עלות העבודה גם תלויה בהחלפת לוח מקשים לקודן ועוד.</p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2>איך פועל הקודן ברכב?</h2>
 <p>מתקינים רכיב חשמלי שנקרא “עלוקה” הרכיב הזה מתחבר לאחד מהרכיבים שאמורים לאפשר את התנעת הרכב כמו הסטרטר או האימובילייזר. כאשר אנו מכניסים קוד נכון לקודן, רכיב העלוקה נותן פקודה ומאפשר חיבור שמאפשר התנעה של הרכב.</p>

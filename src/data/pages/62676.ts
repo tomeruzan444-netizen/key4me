@@ -29,79 +29,83 @@ export const page: PageData = {
 
 
 
-<p>אני מכיר בדיוק את התחושה הזאת. עומדים ליד הרכב, מאחרים לעבודה או לכל מקום אחר, והקודן פשוט לא מזהה את המפתח או סתם החליט שהוא מפסיק לעבוד. זה קורה בדיוק ברגע הכי לא נכון, נכון? אחרי שנים של עבודה כמנעולן גם בכפר יונה והסביבה, אני יכול להגיד לכם שבעיות עם קודן לרכב הן אחת הסיבות הנפוצות ביותר לפניות שאני מקבל. וזה לא פלא - מערכת הקודן היא קו ההגנה הראשון של הרכב שלכם.</p>
+<p>אנחנו מכירים בדיוק את התחושה הזאת. עומדים ליד הרכב, מאחרים לעבודה או לכל מקום אחר, והקודן פשוט לא מזהה את המפתח או סתם החליט שהוא מפסיק לעבוד. זה קורה בדיוק ברגע הכי לא נכון, נכון? אחרי שנים של עבודה כמנעולנים גם בכפר יונה והסביבה, אנחנו יכולים להגיד לכם שבעיות עם קודן לרכב הן אחת הסיבות הנפוצות ביותר לפניות שאנחנו מקבלים. וזה לא פלא - מערכת הקודן היא קו ההגנה הראשון של הרכב שלכם.</p>
 <p> </p>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מחירון שירותי ניתוק והתקנת קודן בכפר יונה</h2>
-<div class="group relative">
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
-<thead class="bg-subtler">
+<h2 id="">מחירון שירותי ניתוק והתקנת קודן בכפר יונה</h2>
+<div>
+<div>
+<div>
+<table>
+<thead>
 <tr>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">שירות</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">טווח מחירים (ש"ח)</th>
-<th class="border-subtler p-sm break-normal border-b border-r text-left align-top">הערות</th>
+<th>שירות</th>
+<th>טווח מחירים (ש"ח)</th>
+<th>הערות</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן רגיל</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">400 - 550</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">נקודת ניתוק אחת ​</td>
+<td>ניתוק קודן רגיל</td>
+<td>400 - 550</td>
+<td>נקודת ניתוק אחת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק קודן עם כספת</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">650 - 950</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">גישה מורכבת ​</td>
+<td>ניתוק קודן עם כספת</td>
+<td>650 - 950</td>
+<td>גישה מורכבת </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ניתוק רגיל כולל התקנה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">600 - 800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">קודן חדש בסיסי ​</td>
+<td>ניתוק רגיל כולל התקנה</td>
+<td>600 - 800</td>
+<td>קודן חדש בסיסי </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">ביקור מנעולן / אבחון</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מתקזז בעבודה ​</td>
+<td>ביקור מנעולן / אבחון</td>
+<td>250</td>
+<td>מתקזז בעבודה </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תיקון קודן</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">250 - 600</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת מקשים או חיווט ​</td>
+<td>תיקון קודן</td>
+<td>250 - 600</td>
+<td>החלפת מקשים או חיווט </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">התקנת קודן חדש סטנדרטי</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">450 - 900</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל קידוד​</td>
+<td>התקנת קודן חדש סטנדרטי</td>
+<td>450 - 900</td>
+<td>כולל קידוד</td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">החלפת קודן מלאה</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">550 - 1,000</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">פירוק + התקנה ​</td>
+<td>החלפת קודן מלאה</td>
+<td>550 - 1,000</td>
+<td>פירוק + התקנה </td>
 </tr>
 </tbody>
 </table>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">אוגוסט</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">אוגוסט</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"></div>
+
 </div>
+
 </div>
 </div>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">מתי אתם צריכים את השירות שלי?</h2>
-<p><strong>במהלך השנים טיפלתי במאות מקרים של בעיות קודן בכפר יונה. הסיטואציות הנפוצות ביותר הן:</strong></p>
+<h2 id="">מתי אתם צריכים את השירות שלנו?</h2>
+<p><strong>במהלך השנים טיפלנו במאות מקרים של בעיות קודן בכפר יונה. הסיטואציות הנפוצות ביותר הן:</strong></p>
 <ul>
-<li><strong>איבדתם מפתח או שבר לכם:</strong> פתאום נשאר לכם רק מפתח אחד, ואתם חיים בפחד שגם הוא ילך לאיבוד. אני יכול לתכנת מפתח חדש על הקודן הקיים, כך שיהיו לכם גיבויים.</li>
-<li><strong style="font-size: inherit;">הקודן לא מזהה את המפתח:</strong><span style="font-size: inherit;"> המכונית מתניעה, אבל נורת הקודן מהבהבת כל הזמן. זה יכול להיות בעיה בשבב, בקורא, או בתכנות. אני מאבחן את הבעיה במקום ופותר אותה.</span></li>
+<li><strong>איבדתם מפתח או שבר לכם:</strong> פתאום נשאר לכם רק מפתח אחד, ואתם חיים בפחד שגם הוא ילך לאיבוד. אנחנו יכולים לתכנת מפתח חדש על הקודן הקיים, כך שיהיו לכם גיבויים.</li>
+<li><strong style="font-size: inherit;">הקודן לא מזהה את המפתח:</strong><span style="font-size: inherit;"> המכונית מתניעה, אבל נורת הקודן מהבהבת כל הזמן. זה יכול להיות בעיה בשבב, בקורא, או בתכנות. אנחנו מאבחנים את הבעיה במקום ופותרים אותה.</span></li>
 <li><strong style="font-size: inherit;">רכשתם רכב יד שנייה:</strong><span style="font-size: inherit;"> הבעלים הקודם נתן לכם רק מפתח אחד, או שאתם רוצים לנתק מפתחות ישנים שנשארו בידי הבעלים הקודמים. זה חכם מאוד מבחינת אבטחה.</span></li>
-<li><strong>מכרתם את הרכב:</strong> אתם רוצים להיות בטוחים שהעותק השני של המפתח שנשאר אצלכם לא יעבוד יותר. אני מנתק את המפתח הישן מהמערכת.</li>
+<li><strong>מכרתם את הרכב:</strong> אתם רוצים להיות בטוחים שהעותק השני של המפתח שנשאר אצלכם לא יעבוד יותר. אנחנו מנתקים את המפתח הישן מהמערכת.</li>
 </ul>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/01/קודן-לרכב.webp" alt width="309" height="163" loading="lazy"></p>
 <h2></h2>
-<h2 id="" class="mb-2 mt-4 font-display font-semimedium text-base first:mt-0 md:text-lg [hr+&amp;]:mt-4">איך התהליך נראה?</h2>
-<p>כשאתם מתקשרים אליי, אני קודם כל שואל כמה שאלות על הרכב - יצרן, דגם, שנה, האם יש כספת על המנוע? כל רכב הוא סיפור אחר, וההכנה חשובה.</p>
-<p>אני מגיע אליכם לכפר יונה עם כל הציוד הדרוש - מכשירי אבחון מתקדמים, מפתחות ריקים איכותיים, ותוכנות תכנות מקוריות. לא משנה אם זה טויוטה, מזדה, הונדה או כל יצרן אחר - יש לי את הכלים המתאימים.</p>
+<h2 id="">איך התהליך נראה?</h2>
+<p>כשאתם מתקשרים אלינו, אנחנו קודם כל שואלים כמה שאלות על הרכב - יצרן, דגם, שנה, האם יש כספת על המנוע? כל רכב הוא סיפור אחר, וההכנה חשובה.</p>
+<p>אנחנו מגיעים אליכם לכפר יונה עם כל הציוד הדרוש - מכשירי אבחון מתקדמים, מפתחות ריקים איכותיים, ותוכנות תכנות מקוריות. לא משנה אם זה טויוטה, מזדה, הונדה או כל יצרן אחר - יש לנו את הכלים המתאימים.</p>
 <p>התהליך עצמו די מהיר. לרוב מדובר על חיבור למחשב הרכב, קריאת הקודים הקיימים, ותכנות המפתח החדש או ניתוק הישן. זה יכול לקחת בין 20 דקות לשעה, תלוי במורכבות.</p>
 <p> </p>
 <h2>שאלות ותשובות</h2>

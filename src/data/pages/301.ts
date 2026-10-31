@@ -76,24 +76,10 @@ export const page: PageData = {
 <p> </p>
 <p> </p>
 <p><img decoding="async" src="/wp-content/uploads/2024/08/averageprice-new-image.png" alt width="615" height="158" loading="lazy"></p>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
@@ -196,46 +182,46 @@ export const page: PageData = {
 <h2></h2>
 <h2>שכפול לדגמי יונדאי</h2>
 <p style="text-align: right;"><a>יונדאי i10</a></p>
-<ul style="text-align: right;" data-sourcepos="5:1-5:11">
-<li data-sourcepos="5:1-5:11"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li data-sourcepos="6:1-6:13"><strong>סוג המפתח</strong>: דגמי i10 חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li data-sourcepos="7:1-7:1"><strong>טיפ</strong>: ודאו שהמנעולן שלכם מחזיק בציוד מתאים לתכנות מפתחות i10.</li>
+<ul style="text-align: right;">
+<li><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li><strong>סוג המפתח</strong>: דגמי i10 חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li><strong>טיפ</strong>: ודאו שהמנעולן שלכם מחזיק בציוד מתאים לתכנות מפתחות i10.</li>
 </ul>
 <p style="text-align: right;"><a>יונדאי i20</a></p>
-<ul style="text-align: right;" data-sourcepos="11:1-13:86">
-<li style="text-align: right;" data-sourcepos="11:1-11:71"><strong>שכפול מפתח</strong>: ניתן לבצע שכפול שלט לרכב יונדאי I20 או מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li style="text-align: right;" data-sourcepos="12:1-12:82"><strong>סוג המפתח</strong>: דגמי i20 חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li style="text-align: right;" data-sourcepos="13:1-13:86"><strong>טיפ</strong>: קיימות אפשרויות רבות לשכפול מפתחות i20, החל ממנעולנים ועד לחנויות מיוחדות.</li>
+<ul style="text-align: right;">
+<li style="text-align: right;"><strong>שכפול מפתח</strong>: ניתן לבצע שכפול שלט לרכב יונדאי I20 או מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li style="text-align: right;"><strong>סוג המפתח</strong>: דגמי i20 חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li style="text-align: right;"><strong>טיפ</strong>: קיימות אפשרויות רבות לשכפול מפתחות i20, החל ממנעולנים ועד לחנויות מיוחדות.</li>
 </ul>
 <p style="text-align: right;"><a>יונדאי i30 / ix35</a></p>
-<ul style="text-align: right;" data-sourcepos="17:1-20:0">
-<li data-sourcepos="17:1-17:71"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li data-sourcepos="18:1-18:82"><strong>סוג המפתח</strong>: דגמי i30/ix35 חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li data-sourcepos="19:1-20:0"><strong>טיפ</strong>: ודאו שהמנעולן שלכם מוסמך לתכנות מפתחות יונדאי.</li>
+<ul style="text-align: right;">
+<li><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li><strong>סוג המפתח</strong>: דגמי i30/ix35 חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li><strong>טיפ</strong>: ודאו שהמנעולן שלכם מוסמך לתכנות מפתחות יונדאי.</li>
 </ul>
 <p style="text-align: right;"><a>יונדאי טוסון</a></p>
-<ul style="text-align: right;" data-sourcepos="23:1-26:0">
-<li data-sourcepos="23:1-23:71"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li data-sourcepos="24:1-24:80"><strong>סוג המפתח</strong>: דגמי טוסון חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li data-sourcepos="25:1-26:0"><strong>טיפ</strong>: שכפול מפתח טוסון עשוי להיות יקר יותר בגלל טכנולוגיית "Keyless Go".</li>
+<ul style="text-align: right;">
+<li><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li><strong>סוג המפתח</strong>: דגמי טוסון חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li><strong>טיפ</strong>: שכפול מפתח טוסון עשוי להיות יקר יותר בגלל טכנולוגיית "Keyless Go".</li>
 </ul>
 <p style="text-align: right;"><a>ולוסטר</a></p>
-<ul style="text-align: right;" data-sourcepos="29:1-29:44">
-<li data-sourcepos="29:1-29:44"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li data-sourcepos="30:1-30:81"><strong>סוג המפתח</strong>: דגמי ולוסטר חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li data-sourcepos="31:1-32:0"><strong>טיפ</strong>: ודאו שהמפתח החדש יתאים למערכת ההצתה של הרכב.</li>
+<ul style="text-align: right;">
+<li><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li><strong>סוג המפתח</strong>: דגמי ולוסטר חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li><strong>טיפ</strong>: ודאו שהמפתח החדש יתאים למערכת ההצתה של הרכב.</li>
 </ul>
 <p style="text-align: right;"><a>סנטה פה</a></p>
-<ul style="text-align: right;" data-sourcepos="35:1-38:0">
-<li data-sourcepos="35:1-35:71"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li data-sourcepos="36:1-36:82"><strong>סוג המפתח</strong>: דגמי סנטה פה חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li data-sourcepos="37:1-38:0"><strong>טיפ</strong>: קיימות אפשרויות רבות לשכפול מפתחות סנטה פה, החל ממנעולנים ועד לחנויות מיוחדות.</li>
+<ul style="text-align: right;">
+<li><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li><strong>סוג המפתח</strong>: דגמי סנטה פה חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li><strong>טיפ</strong>: קיימות אפשרויות רבות לשכפול מפתחות סנטה פה, החל ממנעולנים ועד לחנויות מיוחדות.</li>
 </ul>
 <p style="text-align: right;"><a>אקסנט</a></p>
-<ul style="text-align: right;" data-sourcepos="41:1-42:30">
-<li style="text-align: right;" data-sourcepos="41:1-41:71"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
-<li style="text-align: right;" data-sourcepos="42:1-42:30"><strong>סוג המפתח</strong>: דגמי אקסנט חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
-<li style="text-align: right;" data-sourcepos="43:1-44:0"><strong>טיפ</strong>: ודאו שהמנעולן שלכם מחזיק בציוד מתאים לתכנות מפתחות אקסנט.</li>
+<ul style="text-align: right;">
+<li style="text-align: right;"><strong>שכפול מפתח</strong>: ניתן לשכפל מפתחות רגילים (ללא שלט) וגם מפתחות עם שלט.</li>
+<li style="text-align: right;"><strong>סוג המפתח</strong>: דגמי אקסנט חדשים משתמשים במפתחות "Keyless Go" עם שבב טרנספונדר.</li>
+<li style="text-align: right;"><strong>טיפ</strong>: ודאו שהמנעולן שלכם מחזיק בציוד מתאים לתכנות מפתחות אקסנט.</li>
 </ul>
 <p> </p>
 <h2>שכפול מפתחות ליונדאי לפי דגם</h2>
@@ -250,9 +236,9 @@ export const page: PageData = {
 <p>אחר כך , המחיר יכול להיות מושפע על פי הצי’פ הקיים ולפי הקושי בקידוד שלו (יותר מורכב, יותר יקר). בנוסף, יש פרמטר האם זה מפתח חכם כמו של מאזדה למשל וכמובן - האם קיים מפתח לרכב או לא.</p>
 <p> </p>
 <h2>שאלות ותשובות</h2>
-<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב יונדאי?</h4><div class="faq-answer"><p>זה תלוי בסוג ברכב, לרוב המחיר הממוצע למפתח שלט הוא 450 ש"ח</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב יונדאי?</h4><div class="faq-answer"><p>בין 10 ל 30 דק</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים של יונדאי?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב יונדאי הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div></div>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב יונדאי?</h4><div class="faq-answer"><p>מחיר שכפול מפתח ליונדאי נע בין 350 ל-1,000 ש"ח בהתאם לדגם: ברוב הדגמים הנפוצים (i10, i20, i30/ix35, אקסנט, אלנטרה, סונטה, גטס) המחיר נע סביב 350-500 ש"ח, ובדגמים מפוארים עם שלט חכם המחיר עשוי להגיע עד כ-1,000 ש"ח. בכל מקרה תקבלו מאיתנו מחיר סגור מראש בטלפון.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח לשכפל מפתח לרכב יונדאי?</h4><div class="faq-answer"><p>בין 10 ל 30 דק</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים לשכפל מפתח לכל הדגמים של יונדאי?</h4><div class="faq-answer"><p>לרוב הדגמים אנחנו יכולים לשכפל מפתח אבל לדגמים חדשים זה בעייתי וניתן לשכפל רק דרך חברת הרכב</p></div></div><div class="faq-item"><h4 class="faq-question">איך משכפלים מפתח לרכב?</h4><div class="faq-answer"><p>ראשית מעתיקים את ברזל המפתח וחותכים את הברזל החדש וככה בעצם משכפלים את הברזל. לאחר מכן מקודדים את הצ'יפ לרכב</p></div></div><div class="faq-item"><h4 class="faq-question">אתם יכולים להגיע עד אלי לשכפל אצלי בבית?</h4><div class="faq-answer"><p>כן! אנחנו שירות נייד מה שמאפשר לנו להגיע עד אליכם ולשכפל אצלכם</p></div></div><div class="faq-item"><h4 class="faq-question">באיזה אזורים בארץ אתם עובדים?</h4><div class="faq-answer"><p>יש לנו צוותים שמפוזרים במרכז בצפון ובדרום. רק צרו איתנו קשר ונגיע עד אליכם</p></div></div><div class="faq-item"><h4 class="faq-question">מפתח מקורי לרכב יונדאי הוא יקר יותר?</h4><div class="faq-answer"><p>כן. אם תרצו מפתח מקורי אז כך גם המחיר יהיה בהתאם. </p></div></div><div class="faq-item"><h4 class="faq-question">אתם ממליצים לשכפל מפתח מקורי או תחליפי?</h4><div class="faq-answer"><p>אנחנו תמיד ממליצים לשכפל מפתח תחליפי כיוון שהוא זול יותר ועובד בדיוק כמו מפתח מקורי. מה גם שמפתח מקורי כרוך בהזמנה שעלולה לקחת זמן.</p></div></div><div class="faq-item"><h4 class="faq-question">יש לכם תעודת מנעולן מוסמך?</h4><div class="faq-answer"><p>בוודאי! כל המנעולנים שעובדים עם KEY4ME בעלי תעודת מנעולן מוסמך.</p></div></div><div class="faq-item"><h4 class="faq-question">תוך כמה זמן תוכלו להגיע אלי לשכפל?</h4><div class="faq-answer"><p>תוך מספר דקות ומתי שתרצו!</p></div></div><div class="faq-item"><h4 class="faq-question">אם אני רק צריך לקודד שלט?</h4><div class="faq-answer"><p>אם אתם רק צריכים לקודד שלט נוכל להגיע אליכם ולקודד את השלט. המחיר יהיה טיפה יותר זול ממחיר שכפול.</p></div></div></div>
 <p> </p>
-<h2>שירותים רלוונטים</h2>
+<h2>שירותים רלוונטיים</h2>
 <div class="qw-grid-display qw-carousel"><div id="qw-grid-carousel-9-7714" class="qw-carousel slick-carousel"><a href="/קידוד-שלט-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>קידוד שלט לרכב החל מ 300 ש”ח</h3></div></a><a href="/שחזור-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="198" src="/wp-content/uploads/2024/02/KEY4ME-team-300x198.webp" class="attachment-medium size-medium wp-post-image" alt="צוות קי פור מי" loading="lazy"></div><div class="overlay-content"><h3>שחזור מפתחות לרכב - מה התהליך וכמה עולה?</h3></div></a><a href="/תיקון-מפתח-לרכב/" class="slick-slide qw-overlay-wrap" style="text-decoration:none;color:inherit;display:block;"><div class="thumb"><img decoding="async" width="300" height="200" src="/wp-content/uploads/2023/09/Untitled-600-×-400-px-6-300x200.webp" class="attachment-medium size-medium wp-post-image" alt="מנעולן מטעם KEY4ME" loading="lazy"></div><div class="overlay-content"><h3>תיקון מפתח לרכב</h3></div></a></div><div id="qw-grid-carousel-9-7714-arrows" class="qw-arrows"><button type="button" class="qw-next" aria-label="Next" title="Next"><svg viewbox="0 0 24 24"><path d="M9 18l6-6-6-6"></path></svg></button><button type="button" class="qw-prev" aria-label="Previous" title="Previous"><svg viewbox="0 0 24 24"><path d="M15 6l-6 6 6 6"></path></svg></button></div></div>
 <p> </p>`,
 };

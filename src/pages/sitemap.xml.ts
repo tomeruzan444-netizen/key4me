@@ -11,7 +11,9 @@ export const GET: APIRoute = () => {
   const staticUrls = ['/', '/בלוג/'];
   const urls = [
     ...staticUrls.map((u) => ({ loc: u, lastmod: undefined as string | undefined })),
-    ...dataPages.map((p) => ({ loc: p.slug, lastmod: p.modified ?? p.date })),
+    ...dataPages
+      .filter((p) => !p.noindex && !p.canonicalTo) // only indexable, canonical URLs
+      .map((p) => ({ loc: p.slug, lastmod: p.modified ?? p.date })),
   ];
 
   const body =

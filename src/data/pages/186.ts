@@ -98,12 +98,12 @@ export const page: PageData = {
 <h2></h2>
 <h2>נוכל להגיע עד אליכם לא משנה איפה אתם נמצאים!</h2>
 <ul>
-<li style="text-align: right;">תיקון דלתות בתל אביב</li>
+<li style="text-align: right;"><a href="/תיקון-דלתות-בתל-אביב/">תיקון דלתות בתל אביב</a></li>
 <li style="text-align: right;">תיקון דלתות בחיפה</li>
 <li style="text-align: right;">תיקון דלתות בראשון לציון</li>
 <li style="text-align: right;">תיקון דלתות בנתניה</li>
 <li style="text-align: right;">תיקון דלתות בקריות</li>
-<li style="text-align: right;">תיקון דלתות ברמת גן</li>
+<li style="text-align: right;"><a href="/תיקון-דלתות-ברמת-גן/">תיקון דלתות ברמת גן</a></li>
 <li style="text-align: right;">תיקון דלתות בגבעתיים</li>
 <li style="text-align: right;">תיקון דלתות בחדרה</li>
 <li style="text-align: right;">תיקון דלתות בבאר שבע</li>

@@ -62,31 +62,17 @@ export const page: PageData = {
 </tr>
 </tbody>
 </table>
-<div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 
 <p> </p>
 <h2>למה קודן לרכב הוא כל כך חשוב?</h2>
 <p>הקודן הוא למעשה המוח של מערכת האבטחה ברכב שלכם. הוא זה שמונע הפעלת הרכב ללא הקוד הנכון. אנחנו רואים מדי יום את ההבדל בין רכבים עם קודן תקין לבין אלו ללא הגנה מספקת.</p>
-<p>הסטטיסטיקות ברורות - רכב עם קודן תקין נגנב בהסתברות נמוכה משמעותית.בכפר סבא, כמו בכל העיר המרכז, גניבות רכב הן תופעה שצריך להתייחס אליה ברצינות.</p>
+<p>הסטטיסטיקות ברורות - רכב עם קודן תקין נגנב בהסתברות נמוכה משמעותית. בכפר סבא, כמו בכל העיר המרכז, גניבות רכב הן תופעה שצריך להתייחס אליה ברצינות.</p>
 <p> </p>
 <h2>התקנת קודן לרכב - התהליך המקצועי שלנו</h2>
 <p>כשאתם מגיעים אלינו להתקנת קודן לרכב, אנחנו מתחילים בבדיקה יסודית של המערכת החשמלית של הרכב.<br>
@@ -94,25 +80,25 @@ export const page: PageData = {
 ההתקנה עצמה נעשית בידי טכנאים מוסמכים עם ניסיון של שנים. אנחנו מחברים את הקודן למערכת ההצתה, מתכנתים אותו ומוודאים שהכל עובד בצורה מושלמת.<br>
 התהליך כולו לוקח בין שעה לשעתיים, תלוי במורכבות הרכב.</p>
 <p> </p>
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">ניתוק קודן לרכב - מתי זה נחוץ?</h2>
-<div data-test-render-count="1">
-<div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e">
-<div class="group relative pb-3" data-is-streaming="false">
-<div class="font-claude-response relative leading-[1.65rem] [&amp;_pre&gt;div]:bg-bg-000/50 [&amp;_pre&gt;div]:border-0.5 [&amp;_pre&gt;div]:border-border-400 [&amp;_.ignore-pre-bg&gt;div]:bg-transparent [&amp;_.standard-markdown_:is(p,blockquote,h1,h2,h3,h4,h5,h6)]:pl-2 [&amp;_.standard-markdown_:is(p,blockquote,ul,ol,h1,h2,h3,h4,h5,h6)]:pr-8 [&amp;_.progressive-markdown_:is(p,blockquote,h1,h2,h3,h4,h5,h6)]:pl-2 [&amp;_.progressive-markdown_:is(p,blockquote,ul,ol,h1,h2,h3,h4,h5,h6)]:pr-8">
-<div data-rocket-location-hash="0eb160e43d67796e3766a430925107c8">
-<div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0 standard-markdown"></div>
+<h2>ניתוק קודן לרכב - מתי זה נחוץ?</h2>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div></div>
 </div>
 </div>
-<div class="absolute bottom-0 right-2 pointer-events-none">
-<div class="rounded-lg transition min-w-max pointer-events-auto translate-x-2 translate-y-full pt-2">
-<div class="text-text-300 flex items-stretch justify-between">
-<div class="w-fit" data-state="closed">
+<div>
+<div>
+<div>
+<div class="w-fit">
 <div class="relative">
-<div class="flex items-center justify-center absolute top-0 left-0 transition-all opacity-0 scale-50">ישנם מצבים שבהם נדרש ניתוק קודן לרכב באופן דחוף.<br>
+<div>ישנם מצבים שבהם נדרש ניתוק קודן לרכב באופן דחוף.<br>
 המקרה הנפוץ ביותר? שכחתם את הקוד או שהקודן התקלקל ולא מאפשר להפעיל את הרכב. זה קורה, ואנחנו כאן בשביל זה.<br>
 אנחנו מגיעים לכל מקום בכפר סבא תוך זמן קצר. הניסיון שלנו מאפשר לנו לנתק את הקודן בצורה בטוחה, מבלי לגרום נזק למערכות הרכב.<br>
 חשוב להדגיש - ניתוק קודן לרכב צריך להיעשות רק על ידי מקצוענים. ניסיונות עצמאיים עלולים לגרום נזק חמור למערכת החשמלית.</div>
-<div data-rocket-location-hash="1d9818a179fefb9698cfc053b739ced2"></div>
+<div></div>
 </div>
 </div>
 </div>

@@ -6,11 +6,15 @@ const DOMAIN_RE = /https?:\/\/(?:www\.)?keyforme\.co\.il(\/[^"'\s)]*)?/gi;
 const SHORTCODE_RE = /\[\/?(SMCC-table-content|faq_widget|qw_image|qw_grid|qw_video|wp_menu|smartslider3|elementor-template|trustindex)[^\]]*\]/gi;
 // Junk attributes/ids left over from the WP/AI-paste migration. They do nothing
 // in the static site and only bloat the HTML, so strip them at render time.
-const CRUFT_ATTR_RE = /\s(?:data-rocket-location-hash|data-sourcepos|data-path-to-node|data-test-render-count|data-is-streaming|data-rocket-[\w-]+|data-wpr-[\w-]+)="[^"]*"/gi;
+const CRUFT_ATTR_RE = /\s(?:data-rocket-location-hash|data-sourcepos|data-path-to-node|data-test-render-count|data-is-streaming|data-state|data-index-in-node|data-rocket-[\w-]+|data-wpr-[\w-]+)="[^"]*"/gi;
 const CRUFT_ID_RE = /\sid="(?:model-response-message-content|markdown-content)[^"]*"/gi;
-// Class attributes from the AI-paste migration (Claude/markdown wrappers). Inert
-// in the static site (no Tailwind), so drop the whole attribute to de-bloat.
-const CRUFT_CLASS_RE = /\sclass="[^"]*(?:font-claude-response|standard-markdown|progressive-markdown|markdown-content|grid-cols-1 grid|group relative)[^"]*"/gi;
+// Class attributes from the AI-paste migration (Claude/markdown + Tailwind
+// wrappers). Inert in the static site (no Tailwind), so drop the whole attribute
+// to de-bloat. Matches Tailwind arbitrary syntax ([ ]) or its residue tokens;
+// none of these ever appear in the site's own kebab-case class names.
+const CRUFT_CLASS_RE = /\sclass="[^"]*(?:\[|\]|font-claude-response|standard-markdown|progressive-markdown|markdown-content|grid-cols-1 grid|group relative|bg-bg-|text-text-|-subtl|min-w-|max-w-|border-separate|border-spacing|table-auto|whitespace-normal|break-normal|break-words|overflow-x-auto|list-disc|prose-|px-sm|py-sm|p-sm|shadow-subtle|pointer-coarse|opacity-0|pointer-events-none|translate-x-|font-display)[^"]*"/gi;
+// Empty "copy / edit" toolbar left behind by the Claude UI paste (pure bloat).
+const CRUFT_COPYBTN_RE = /<div class="[^"]*pointer-coarse[^"]*">\s*(?:<div class="flex">\s*<\/div>\s*)+<\/div>/gi;
 
 // Matches the migrated interactive price-quiz block (its <script> never ran under
 // set:html, so the original was dead/broken). Replaced with a styled rebuild.
@@ -82,6 +86,7 @@ export function processContent(html: string): string {
   // Strip migration/AI-paste junk attributes & ids, and stray ";" paragraphs.
   out = out.replace(CRUFT_ATTR_RE, '');
   out = out.replace(CRUFT_ID_RE, '');
+  out = out.replace(CRUFT_COPYBTN_RE, '');
   out = out.replace(CRUFT_CLASS_RE, '');
   out = out.replace(/<p>\s*;\s*<\/p>/gi, '');
   // Remove the empty migrated table-of-contents placeholder (we render our own).
@@ -100,6 +105,16 @@ export function processContent(html: string): string {
   out = out.replace(/<(\/?)h1(\b[^>]*)>/gi, '<$1h2$2>');
   // Strip empty headings left by the migration (e.g. <h2></h2>, <h3>&nbsp;</h3>).
   out = out.replace(/<(h[1-6])\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>)*<\/\1>/gi, '');
+  // Strip empty paragraphs (WP "spacer" <p> </p> / <p>&nbsp;</p>). Paragraph
+  // spacing is uniform via CSS (.prose > * + *), so these only create random
+  // double-gaps.
+  out = out.replace(/<p\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>)*<\/p>/gi, '');
+  // Strip AI-citation spans that leaked from chat pastes: their aria-label
+  // carries source-site names (incl. competitors) and their content is only a
+  // zero-width space. After the attribute strips above they are empty spans -
+  // remove every empty span in content, then drop stray zero-width chars.
+  out = out.replace(/<span\b[^>]*>[\s​‌‍﻿]*<\/span>/gi, '');
+  out = out.replace(/[​‌‍﻿￼]/g, '');
   // Turn migrated FAQ blocks into native <details> accordions (answer hidden
   // until the question is clicked). Runs before the table wrap so a table inside
   // an answer can't confuse the closing-tag match.
@@ -146,6 +161,24 @@ export function toLocalPath(permalink: string): string {
 export function readingTime(html: string): number {
   const words = (html.replace(/<[^>]+>/g, ' ').match(/\S+/g) || []).length;
   return Math.max(1, Math.round(words / 200));
+}
+
+/** Extracts FAQ question/answer pairs from the migrated FAQ blocks, for FAQPage JSON-LD. */
+export function extractFaq(html: string): { q: string; a: string }[] {
+  if (!html) return [];
+  const strip = (s: string) => s
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'")
+    .replace(/[​‌‍﻿￼]/g, '')
+    .replace(/\s+/g, ' ').trim();
+  const out: { q: string; a: string }[] = [];
+  const re = /<div class="faq-item">\s*<h4 class="faq-question">([\s\S]*?)<\/h4>\s*<div class="faq-answer">([\s\S]*?)<\/div>\s*<\/div>/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    const q = strip(m[1]); const a = strip(m[2]);
+    if (q && a) out.push({ q, a });
+  }
+  return out;
 }
 
 export interface TocEntry { id: string; text: string; level: number }

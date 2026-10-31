@@ -1,5 +1,23 @@
 ---
 import { SITE, MAIN_NAV } from '../consts';
+import GoogleReviews from './GoogleReviews.astro';
+interface Props { lang?: 'he' | 'en'; }
+const { lang = 'he' } = Astro.props;
+// Footer CTA strings per page language (the link columns stay Hebrew - they
+// point to Hebrew pages).
+const T = lang === 'en'
+  ? {
+      ctaTitle: 'Need a locksmith right now? We are already on our way',
+      ctaText: 'Professional, reliable service at any hour - nationwide. Available 24 hours a day, 7 days a week.',
+      call: 'Call now',
+      hours: 'Available 24 hours a day, 7 days a week',
+    }
+  : {
+      ctaTitle: 'צריכים מנעולן עכשיו? אנחנו כבר בדרך אליכם',
+      ctaText: `שירות מקצועי, אמין וזמין בכל שעה - בפריסה ארצית. ${SITE.hours}.`,
+      call: 'חייגו עכשיו',
+      hours: SITE.hours,
+    };
 const year = new Date().getFullYear();
 const keys = MAIN_NAV.find((n) => n.label.includes('שכפול'))?.children?.slice(0, 8) ?? [];
 const services = MAIN_NAV.find((n) => n.label.includes('שירותי'))?.children?.slice(0, 8) ?? [];
@@ -9,10 +27,16 @@ const areas = MAIN_NAV.find((n) => n.label.includes('אזורי'))?.children ?? 
   <div class="footer__cta">
     <div class="container footer__cta-inner">
       <div>
-        <h2>צריכים מנעולן עכשיו? אנחנו כבר בדרך אליכם</h2>
-        <p>שירות מקצועי, אמין וזמין בכל שעה - בפריסה ארצית. {SITE.hours}.</p>
+        <h2>{T.ctaTitle}</h2>
+        <p>{T.ctaText}</p>
       </div>
-      <a href={`tel:${SITE.phoneMobileIntl}`} class="btn btn--primary btn--lg">חייגו עכשיו · {SITE.phoneMobile}</a>
+      <a href={`tel:${SITE.phoneMobileIntl}`} class="btn btn--urgent btn--lg">{T.call} · {SITE.phoneMobile}</a>
+    </div>
+  </div>
+
+  <div class="footer__reviews">
+    <div class="container">
+      <GoogleReviews lang={lang} variant="dark" />
     </div>
   </div>
 
@@ -24,8 +48,7 @@ const areas = MAIN_NAV.find((n) => n.label.includes('אזורי'))?.children ?? 
       <p>{SITE.description}</p>
       <div class="footer__contact">
         <a href={`tel:${SITE.phoneMobileIntl}`}>📞 {SITE.phoneMobile}</a>
-        <a href={`tel:${SITE.phoneLandlineIntl}`}>☎️ {SITE.phoneLandline}</a>
-        <span>🕒 {SITE.hours}</span>
+        <span>🕒 {T.hours}</span>
       </div>
     </div>
 
@@ -51,6 +74,7 @@ const areas = MAIN_NAV.find((n) => n.label.includes('אזורי'))?.children ?? 
         <a href="/בלוג/">בלוג</a>
         <a href="/לקוחות-ממליצים/">לקוחות ממליצים</a>
         <a href="/צרו-קשר/">צרו קשר</a>
+        <a href="https://easy.co.il/page/10117983" target="_blank" rel="noopener">הפרופיל שלנו באיזי</a>
       </nav>
     </div>
   </div>
@@ -62,6 +86,8 @@ const areas = MAIN_NAV.find((n) => n.label.includes('אזורי'))?.children ?? 
   .footer__cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 36px; flex-wrap: wrap; }
   .footer__cta h2 { color: #fff; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
   .footer__cta p { color: #b9c9da; margin-top: 8px; }
+
+  .footer__reviews { border-bottom: 1px solid rgba(255,255,255,0.08); padding-block: 44px 40px; }
 
   .footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 36px; padding-block: 56px; }
   .footer__brand img { height: 60px; width: auto; margin-bottom: 16px; background: #fff; padding: 6px; border-radius: 12px; }

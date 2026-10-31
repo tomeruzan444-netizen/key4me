@@ -19,6 +19,8 @@ const { page } = Astro.props as { page: PageData };
 const allPages = Object.values(modules)
   .map((m: any) => m.page as PageData | undefined)
   .filter((p): p is PageData => !!p)
+  // Duplicates that canonicalize elsewhere must not appear as their own nav links.
+  .filter((p) => !p.canonicalTo)
   .map((p) => ({ slug: p.slug, h1: p.h1 }));
 const navGroups = getSidebarBlocks(page.slug, allPages);
 ---
@@ -26,6 +28,7 @@ const navGroups = getSidebarBlocks(page.slug, allPages);
   metaTitle={page.metaTitle}
   metaDesc={page.metaDesc}
   canonical={page.canonical}
+  canonicalTo={page.canonicalTo}
   h1={page.h1}
   content={page.content}
   sidebar={page.sidebar}
@@ -37,4 +40,6 @@ const navGroups = getSidebarBlocks(page.slug, allPages);
   modified={page.modified}
   noindex={page.noindex}
   navGroups={navGroups}
+  lang={page.lang}
+  reviewsSlider={page.reviewsSlider}
 />

@@ -7,12 +7,13 @@ export const page: PageData = {
   metaTitle: `קורס מנעולן רכב - לימודי מנעולנות רכב - מידע ומחירים`,
   metaDesc: `קורס מנעולן רכב, איך להתחיל בכלל? במאמר זה נפרט לכם את כל מה שאתם צריכים לדעת כדי ללמוד להיות מנעולני רכב מקצועיים.`,
   canonical: `https://www.keyforme.co.il/%d7%a7%d7%95%d7%a8%d7%a1-%d7%9e%d7%a0%d7%a2%d7%95%d7%9c%d7%9f-%d7%a8%d7%9b%d7%91/`,
+  canonicalTo: `/קורס-מנעולן-רכב/`,
+  noindex: true,
   h1: `קורס מנעולן רכב - מידע מקצועי על הקורס`,
   heroImage: `/wp-content/uploads/2024/02/צוות-KEY4ME.webp`,
   heroAlt: `קורס מנעולן רכב - מידע מקצועי על הקורס`,
   sidebar: `sb-1`,
   breadcrumbs: [{ "label": `קורס מנעולן רכב - מידע מקצועי על הקורס` }],
-  noindex: false,
   content: `<h2>קורס מנעולנות רכב - פתח לעולם טכנולוגי מרתק ומלא אפשרויות</h2>
 
 <div class="custom-toc-wrapper" id="customTocWrapper" itemscope itemtype="https://schema.org/Table">

@@ -13,6 +13,7 @@ export const page: PageData = {
   sidebar: `sb-1`,
   breadcrumbs: [{ "label": `לקוחות ממליצים` }],
   noindex: false,
+  reviewsSlider: true,
   content: `<h2>לקוחות ממליצים על KEY4ME</h2>
 <p>כחברת מנעולנות אשר פועלת כבר שנים רבות בתחום צברנו מוניטין רב והמון לקוחות מרוצים. לפניכם כמה מהלקוחות שהולכים רק עם <a href="/">KEY4ME</a>. בנוסף גם תוכלו למצוא המלצות נוספות באיזי</p>
 <div class="reviews-slider">
@@ -151,13 +152,13 @@ export const page: PageData = {
 
 
 <div class="slider-dots">
-  <span class="dot active"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-  <span class="dot"></span>
-	<span class="dot"></span>
-	<span class="dot"></span>
+  
+  
+  
+  
+  
+	
+	
 </div>
 
 </div>

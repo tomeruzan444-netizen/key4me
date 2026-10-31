@@ -46,59 +46,45 @@ export const page: PageData = {
 <p><img decoding="async" src="/wp-content/uploads/2024/08/averageprice-new-image.png" data-lazy-sizes="(max-width: 615px) 100vw, 615px" alt width="615" height="158" loading="lazy"></p>
 <p> </p>
 <h2>מחירון עדכני לשכפול דודג'</h2>
-<div class="group relative">
-<div class="w-full overflow-x-auto md:max-w-[90vw] border-subtlest ring-subtlest divide-subtlest bg-transparent">
-<table class="border-subtler my-[1em] w-full table-auto border-separate border-spacing-0 border-l border-t">
+<div>
+<div>
+<table>
 <tbody>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח רגיל ללא צ'יפ</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">300-400</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לדגמים ישנים כמו ניאון ​</td>
+<td>מפתח רגיל ללא צ'יפ</td>
+<td>300-400</td>
+<td>לדגמים ישנים כמו ניאון </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח עם צ'יפ</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">400-800</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">כולל קידוד אימובילייזר ​</td>
+<td>מפתח עם צ'יפ</td>
+<td>400-800</td>
+<td>כולל קידוד אימובילייזר </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">מפתח שלט חכם</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">700-1,200</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">לדגמים כמו צ'לנג'ר, קליבר ​</td>
+<td>מפתח שלט חכם</td>
+<td>700-1,200</td>
+<td>לדגמים כמו צ'לנג'ר, קליבר </td>
 </tr>
 <tr>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r"><a href="/שחזור-מפתח-לרכב/">שחזור מלא לאחר אובדן</a></td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">1,000-2,000</td>
-<td class="px-sm border-subtler min-w-[48px] break-normal border-b border-r">תהליך מורכב עם תכנות ​</td>
+<td><a href="/שחזור-מפתח-לרכב/">שחזור מלא לאחר אובדן</a></td>
+<td>1,000-2,000</td>
+<td>תהליך מורכב עם תכנות </td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="bg-base border-subtler shadow-subtle pointer-coarse:opacity-100 right-xs absolute bottom-0 flex rounded-lg border opacity-0 transition-opacity group-hover:opacity-100 [&amp;&gt;*:not(:first-child)]:border-subtle [&amp;&gt;*:not(:first-child)]:border-l">
-<div class="flex"><div style="background-color: #fff; border: 1px solid #e0e0e0; border-radius: 12px; padding: 20px; margin: 20px 0; font-family: Arial, sans-serif;">
-  
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירים המוצגים במחירון אינם כוללים מע"מ.
-    </p>
-  </div>
-  <div style="padding: 15px; margin-bottom: 10px; background-color: #fffbf0; border-radius: 8px;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחירון מעודכן לחודש <span id="currentMonth"></span> בשנת <span id="currentYear"></span>.
-    </p>
-  </div>
-  <div style="padding: 15px; background-color: #f0f9f4; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end;">
-    <p style="margin: 0; font-size: 15px; color: #333; text-align: right;">
-      המחיר נבדק לאחרונה בחודש <span id="lastCheckedMonth"></span> <span id="lastCheckedYear"></span> על ידי צוות קי פור מי
-    </p>
-    <span style="color: #4caf50; font-size: 20px; margin-right: 10px;">✓</span>
-  </div>
+<div>
+<div class="flex"><div class="price-note">
+  <p class="price-note__muted">המחירים המוצגים במחירון אינם כוללים מע"מ.</p>
+  <p class="price-note__muted">המחירון מעודכן לחודש <span class="price-month">יולי</span> בשנת <span class="price-year">2026</span>.</p>
+  <p class="price-note__checked"><span class="price-note__check">✓</span> המחיר נבדק לאחרונה בחודש <span class="price-month">יולי</span> <span class="price-year">2026</span> על ידי צוות קי פור מי</p>
 </div>
 
 </div>
 </div>
 </div>
 <div class="flex"></div>
-<div data-rocket-location-hash="97b885b7758724e10d19fa913d5eb49e"></div>
+<div></div>
 <h2>שכפול מפתח לרכב דודג' עם קי פור מי</h2>
 <p>חברת <a href="/" rel="noopener">קי פור מי </a>היא חברה ישראלית המתמחה ב<a href="/שכפול-מפתחות-לרכב/" rel="noopener">שכפול מפתחות לרכב</a>. החברה מציעה שירות שכפול מפתח לרכב דודג' במחירים אטרקטיביים ובזמן קצר.</p>
 <p>השירות של קי פור מי כולל את השלבים הבאים:</p>
@@ -111,10 +97,13 @@ export const page: PageData = {
 <h2>יתרונות שכפול מפתח לרכב דודג' עם קי פור מי</h2>
 <p>קי פור מי מציעה מספר יתרונות בולטים בשירות שכפול מפתח לרכב דודג' שלה:</p>
 <ul>
-<li style="text-align: right;"><strong>מחיר אטרקטיבי:</strong> שירות שכפול מפתח לרכב דודג' עם קי פור מי עולה החל מ-99 ש"ח.</li>
+<li style="text-align: right;"><strong>מחיר אטרקטיבי:</strong> מחיר הוגן ושקוף שנסגר מראש בטלפון - ראו את המחירון המלא בהמשך העמוד.</li>
 <li style="text-align: right;"><strong>זמן קצר:</strong> המנעולנים של קי פור מי יכולים לשכפל מפתח לרכב דודג' בתוך זמן קצר, לרוב בתוך שעה.</li>
 <li style="text-align: right;"><strong>מקצועיות:</strong> מנעולני קי פור מי הם בעלי ניסיון רב בשכפול מפתחות לרכב, והם משתמשים במכשור מתקדם כדי להבטיח שכפול מדויק.</li>
 </ul>
 <p> </p>
-<p><strong>לסיכום, שכפול מפתח לרכב דודג' הוא פעולה חשובה שיכולה למנוע מצב שבו נותרים ללא מפתח לרכב. חברת קי פור מי מציעה שירות שכפול מפתח לרכב דודג' במחירים אטרקטיביים ובזמן קצר, תוך שימוש במכשור מתקדם ובמקצועיות גבוהה.</strong></p>`,
+<p><strong>לסיכום, שכפול מפתח לרכב דודג' הוא פעולה חשובה שיכולה למנוע מצב שבו נותרים ללא מפתח לרכב. חברת קי פור מי מציעה שירות שכפול מפתח לרכב דודג' במחירים אטרקטיביים ובזמן קצר, תוך שימוש במכשור מתקדם ובמקצועיות גבוהה.</strong></p>
+<h2>שאלות ותשובות</h2>
+<div class="faq-widget"><div class="faq-item"><h4 class="faq-question">האם אתם משכפלים מפתחות לכל דגמי דודג'?</h4><div class="faq-answer"><p>כן, אנחנו מטפלים במגוון רחב של דגמי דודג' - החל ממפתחות מכניים פשוטים לדגמים ישנים כמו ניאון, ועד שלטים חכמים לדגמים כמו צ'לנג'ר וקליבר. לכל דגם יש התאמה וקידוד ייחודי.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה עולה לשכפל מפתח לרכב דודג'?</h4><div class="faq-answer"><p>מפתח רגיל ללא צ'יפ נע בסביבות 300 עד 400 שקלים, מפתח עם צ'יפ כ-400 עד 800 שקלים, ושלט חכם יכול להגיע לכ-700 עד 1,200 שקלים. המחיר תלוי בדגם ובסוג המפתח, ונשמח לדייק לכם בטלפון 03-556-0638.</p></div></div><div class="faq-item"><h4 class="faq-question">כמה זמן לוקח שכפול מפתח לדודג'?</h4><div class="faq-answer"><p>ברוב המקרים אנחנו מסיימים את שכפול המפתח לדודג' תוך כשעה במקום. מפתח עם קידוד אימובילייזר או שלט חכם עשוי לקחת מעט יותר זמן בגלל תהליך התכנות.</p></div></div><div class="faq-item"><h4 class="faq-question">מה ההבדל בין שכפול במחרטה לשכפול בקידוד?</h4><div class="faq-answer"><p>שכפול במחרטה יוצר עותק פיזי של להב המפתח, בעוד קידוד מתכנת את הצ'יפ במפתח החדש כך שיתאים למערכת האימובילייזר של הדודג'. ברכבי דודג' מודרניים צריך את שתי הפעולות יחד כדי שהמפתח גם ייכנס וגם יניע.</p></div></div><div class="faq-item"><h4 class="faq-question">אבד לי המפתח היחיד לדודג', מה עושים?</h4><div class="faq-answer"><p>אם אין לכם אף מפתח, אנחנו מבצעים שחזור מלא שכולל הכנת מפתח חדש ותכנות שלו ישירות למחשב הרכב. זה תהליך מורכב יותר, ולכן טווח המחיר שלו גבוה יותר, בסביבות 1,000 עד 2,000 שקלים.</p></div></div><div class="faq-item"><h4 class="faq-question">האם אתם מגיעים לשכפל את מפתח הדודג' עד אליי?</h4><div class="faq-answer"><p>כן, אנחנו מגיעים עם יחידה ניידת לכל מקום שהדודג' חונה בו ומבצעים את השכפול והקידוד במקום. אין צורך להסיע את הרכב לשום מקום.</p></div></div><div class="faq-item"><h4 class="faq-question">המפתח החכם של הדודג' שלי לא מגיב, אתם מטפלים בזה?</h4><div class="faq-answer"><p>בהחלט. במקרים רבים מדובר בסוללה חלשה או בתקלה בשלט, ואנחנו יכולים לתקן או לשכפל את המפתח במקום. אנחנו בודקים גם את הרכיבים הפנימיים וגם את המעטפת החיצונית של המפתח.</p></div></div><div class="faq-item"><h4 class="faq-question">האם המפתח המשוכפל לדודג' יעבוד כמו המקורי?</h4><div class="faq-answer"><p>כן. אנחנו מוודאים שהמפתח החדש פותח את הדלתות, מניע את הרכב ומפעיל את השלט בדיוק כמו המפתח המקורי, עם כל הפונקציות הנדרשות.</p></div></div><div class="faq-item"><h4 class="faq-question">אילו פרטים כדאי להכין לפני שכפול מפתח לדודג'?</h4><div class="faq-answer"><p>אנחנו מבקשים מכם את דגם הדודג' ושנת הייצור, וכן מידע האם מדובר במפתח רגיל, מפתח עם צ'יפ או שלט חכם. הפרטים האלה עוזרים לנו להגיע עם הציוד המתאים.</p></div></div><div class="faq-item"><h4 class="faq-question">האם אתם נותנים אחריות על שכפול המפתח?</h4><div class="faq-answer"><p>כן, אנחנו עומדים מאחורי העבודה שלנו ונותנים אחריות על המפתחות שאנחנו מכינים. אם משהו לא עובד כמו שצריך, אנחנו כאן לטפל בזה.</p></div></div><div class="faq-item"><h4 class="faq-question">כדאי לשכפל מפתח נוסף לדודג' עוד לפני שאובד לי מפתח?</h4><div class="faq-answer"><p>אנחנו ממליצים על כך בחום. שכפול מפתח שני בזמן שהמפתח המקורי במצב טוב זול ופשוט בהרבה משחזור מלא לאחר אובדן, וחוסך לכם המון עוגמת נפש.</p></div></div></div>
+`,
 };
