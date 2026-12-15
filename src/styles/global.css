@@ -155,17 +155,18 @@ h3 { font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
   width: 100%; border-collapse: collapse; font-size: 0.98rem; background: #fff;
 }
 .prose .table-scroll table { margin: 0; }
-/* Price tables fit the screen width: no horizontal scroll, text wraps */
+/* Price tables fit the screen width: no horizontal scroll, words never split mid-word */
 .prose .table-scroll { overflow: visible; }
 .prose table { max-width: 100%; table-layout: auto; font-size: 1.1rem; }
-.prose th, .prose td { white-space: normal; overflow-wrap: anywhere; word-break: normal; vertical-align: top; }
+.prose th, .prose td { white-space: normal; overflow-wrap: normal; word-break: normal; vertical-align: top; }
 @media (max-width: 640px) {
-  .prose table { font-size: 1rem; }
-  .prose th, .prose td { padding: 9px 8px !important; line-height: 1.45; }
+  .prose .table-scroll { max-width: none; margin-inline: -24px; overflow-x: auto; }
+  .prose table { font-size: clamp(.82rem, 3.9vw, 1rem); }
+  .prose th, .prose td { padding: 8px 6px !important; line-height: 1.4; }
 }
 @media (max-width: 380px) {
-  .prose table { font-size: .93rem; }
-  .prose th, .prose td { padding: 8px 6px !important; }
+  .prose .table-scroll { margin-inline: -20px; }
+  .prose th, .prose td { padding: 7px 4px !important; }
 }
 
 /* FAQ accordion (migrated .faq-widget → native <details>) */
