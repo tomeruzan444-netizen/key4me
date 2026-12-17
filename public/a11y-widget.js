@@ -2,6 +2,7 @@
  * תפריט נגישות - קוד עצמאי, בלי ספריות ובלי בקשות לשרתים חיצוניים.
  * שימוש: <script src="/a11y-widget.js" data-statement="/הצהרת-נגישות/" defer></script>
  * data-statement (לא חובה): קישור לדף הצהרת הנגישות. בלי הקישור הכפתור לא מוצג.
+ * data-theme (לא חובה): "keyforme" - ירוק וכפתור עגול צף. ברירת מחדל: כחול כהה עם מסגרת כתומה, לשונית בצמוד לקצה.
  * ההגדרות נשמרות בדפדפן של הגולש (localStorage) וחלות על כל העמודים.
  */
 (function () {
@@ -13,6 +14,15 @@
   var script = document.currentScript;
   if (!script || !script.hasAttribute('data-statement')) script = document.querySelector('script[src*="a11y-widget"]') || script;
   var statementUrl = script && script.getAttribute('data-statement');
+  var THEMES = {
+    /* מפתח עכשיו: כחול כהה של האתר, מסגרת כתומה, לשונית צמודה לקצה */
+    carkeynow: { main: '#1e3a5f', dark: '#0f2740', ring: '#f97316',
+      btn: 'left:0;border-left:0;border-radius:0 10px 10px 0', panelR: '12px', headR: '9px 9px 0 0' },
+    /* קי פור מי: ירוק של האתר, כפתור עגול שצף מעט מהקצה */
+    keyforme: { main: '#15803d', dark: '#166534', ring: '#fff',
+      btn: 'left:10px;border-radius:50%', panelR: '18px', headR: '15px 15px 0 0' }
+  };
+  var T = THEMES[(script && script.getAttribute('data-theme')) || ''] || THEMES.carkeynow;
   var SCALES = [0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6];
 
   var TOGGLES = [
@@ -51,13 +61,13 @@
   var css = [
     /* כפתור ותפריט */
     '#nx-a11y,#nx-a11y *{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;letter-spacing:normal;word-spacing:normal;text-transform:none;line-height:1.3}',
-    '#nx-a11y-btn{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:2147483000;width:46px;height:46px;padding:0;margin:0;border:2px solid #fff;border-left:0;border-radius:0 10px 10px 0;background:#1d4ed8;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}',
+    '#nx-a11y-btn{position:fixed;top:50%;transform:translateY(-50%);z-index:2147483000;width:46px;height:46px;padding:0;margin:0;border:2px solid @RING@;@BTN@;background:#1d4ed8;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}',
     '#nx-a11y-btn:hover{background:#1e40af}',
     '#nx-a11y-btn:focus-visible{outline:3px solid #facc15;outline-offset:2px}',
     '#nx-a11y-btn svg{width:28px;height:28px;fill:currentColor;display:block}',
-    '#nx-a11y-panel{position:fixed;left:8px;top:50%;transform:translateY(-50%);z-index:2147483001;width:300px;max-width:calc(100vw - 16px);max-height:calc(100vh - 24px);overflow-y:auto;background:#fff;color:#111;border:2px solid #1d4ed8;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35);direction:rtl;text-align:right;font-size:15px;padding:0}',
+    '#nx-a11y-panel{position:fixed;left:8px;top:50%;transform:translateY(-50%);z-index:2147483001;width:300px;max-width:calc(100vw - 16px);max-height:calc(100vh - 24px);overflow-y:auto;background:#fff;color:#111;border:2px solid #1d4ed8;border-radius:@PR@;box-shadow:0 8px 30px rgba(0,0,0,.35);direction:rtl;text-align:right;font-size:15px;padding:0}',
     '#nx-a11y-panel[hidden]{display:none}',
-    '#nx-a11y-head{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d4ed8;color:#fff;padding:10px 14px;border-radius:9px 9px 0 0;position:sticky;top:0}',
+    '#nx-a11y-head{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#1d4ed8;color:#fff;padding:10px 14px;border-radius:@HR@;position:sticky;top:0}',
     '#nx-a11y-title{margin:0;font-size:17px;font-weight:700;color:#fff}',
     '#nx-a11y-close{background:transparent;border:2px solid #fff;color:#fff;border-radius:8px;width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer;padding:0}',
     '#nx-a11y-body{padding:12px}',
@@ -93,7 +103,8 @@
     'html.nx-motion *,html.nx-motion *::before,html.nx-motion *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}',
     'html.nx-cursor,html.nx-cursor *{cursor:' + CURSOR + '!important}',
     'html.nx-focus ' + P + ' :focus{outline:3px solid #f59e0b!important;outline-offset:2px!important;box-shadow:0 0 0 6px rgba(0,0,0,.6)!important}'
-  ].join('\n');
+  ].join('\n').replace(/#1d4ed8/g, T.main).replace(/#1e40af/g, T.dark)
+    .replace('@RING@', T.ring).replace('@BTN@', T.btn).replace('@PR@', T.panelR).replace('@HR@', T.headR);
 
   var baseBodyPx = null;
 
